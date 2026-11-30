@@ -183,16 +183,16 @@
     {
      "tarea": "Ficha de Google: posteo de esta semana",
      "quien": "M&P",
-     "fecha": "27-11",
-     "estado": "pendiente",
-     "nota": ""
+     "fecha": "30-11",
+     "estado": "terminado",
+     "nota": "Publicado el 30-11: «¿Cuánto demora vender una casa en el sector oriente?», con botón a la guía de plazo de venta."
     },
     {
      "tarea": "Informe de cierre de la semana 1",
      "quien": "M&P",
-     "fecha": "27-11",
-     "estado": "pendiente",
-     "nota": "Incluye revisión del robots de cympropiedades.cl y Search Console completo. Robots de cympropiedades.cl revisado 26-11 (M&P): sigue igual que antes del pedido a Ofinet; Bing y el buscador de ChatGPT no pueden leer las fichas (/property.asp), los demás bots de IA solo ven la portada y no declara sitemap. Se suma al informe."
+     "fecha": "30-11",
+     "estado": "terminado",
+     "nota": "Redactado el 30-11 (Google 23 al 29-11: 553 apariciones, 6 clics, posición 8,2; orgánico de noviembre 159 con teléfono; robots de cympropiedades.cl sin cambios; Ofinet sin respuesta). Queda en borradores para enviarlo a Ale."
     },
     {
      "tarea": "Acceso a Search Console de cympropiedades.cl",
@@ -462,9 +462,9 @@
     {
      "tarea": "Cuenta de TikTok @cym_propiedades con los 10 reels",
      "quien": "M&P",
-     "fecha": "Semana 1",
+     "fecha": "Semana 2",
      "estado": "pendiente",
-     "nota": "Se crea apenas lleguen el correo y el teléfono."
+     "nota": "Depende de Ale: falta el correo y el teléfono de CyM (pedidos el 24-11). Se crea el mismo día que lleguen."
     },
     {
      "tarea": "Contactos orgánicos de redes cargados en el panel cada semana",
