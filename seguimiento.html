@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<script>/* pase del área de clientes M&P: se agrega a las cargas de datos y enlaces internos */(function(){var q=null;try{q=new URLSearchParams(location.search).get('acceso');if(q)sessionStorage.setItem('myp_acceso',q);else q=sessionStorage.getItem('myp_acceso')}catch(e){}if(!q)return;function add(u){try{var x=new URL(String(u),location.href);if(x.origin!==location.origin||x.searchParams.has('acceso'))return u;x.searchParams.set('acceso',q);return x.pathname+x.search+x.hash}catch(e){return u}}var f=window.fetch;window.fetch=function(i,o){if(typeof i==='string'||i instanceof URL)i=add(i);else if(i&&i.url)i=new Request(add(i.url),i);return f.call(this,i,o)};var op=XMLHttpRequest.prototype.open;XMLHttpRequest.prototype.open=function(m,u){var a=[].slice.call(arguments);a[1]=add(u);return op.apply(this,a)};document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');if(!h||h.charAt(0)==='#'||/^(mailto|tel|javascript|https?):/i.test(h)&&new URL(a.href).origin!==location.origin)return;var n=add(a.href);if(n!==a.href)a.setAttribute('href',n)},true)})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Seguimiento CyM Propiedades</title>
