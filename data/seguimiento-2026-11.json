@@ -3721,69 +3721,69 @@
   "por_comuna": [
    {
     "comuna": "Las Condes",
-    "total": 97,
-    "con_contacto": 43,
-    "sin_contacto": 54,
-    "pct_contacto": 44,
-    "casas": 92,
+    "total": 152,
+    "con_contacto": 83,
+    "sin_contacto": 69,
+    "pct_contacto": 55,
+    "casas": 146,
     "deptos": 1,
-    "otros": 4,
+    "otros": 5,
     "top_codigos": [
      {
       "codigo": "6160",
       "n": 68
      },
      {
-      "codigo": "5835",
-      "n": 6
+      "codigo": "6045",
+      "n": 42
      },
      {
-      "codigo": "5730",
-      "n": 5
+      "codigo": "5988",
+      "n": 9
      }
     ]
    },
    {
     "comuna": "Vitacura",
-    "total": 37,
-    "con_contacto": 18,
-    "sin_contacto": 19,
-    "pct_contacto": 49,
-    "casas": 17,
+    "total": 55,
+    "con_contacto": 28,
+    "sin_contacto": 27,
+    "pct_contacto": 51,
+    "casas": 23,
     "deptos": 0,
-    "otros": 20,
+    "otros": 32,
     "top_codigos": [
      {
       "codigo": "6143",
+      "n": 12
+     },
+     {
+      "codigo": "6083",
       "n": 11
      },
      {
-      "codigo": "6089",
-      "n": 3
-     },
-     {
-      "codigo": "5871",
-      "n": 3
+      "codigo": "5729",
+      "n": 4
      }
     ]
    },
    {
     "comuna": "La Dehesa",
-    "total": 25,
-    "con_contacto": 11,
-    "sin_contacto": 14,
-    "pct_contacto": 44,
-    "casas": 15,
+    "total": 33,
+    "con_contacto": 14,
+    "sin_contacto": 19,
+    "pct_contacto": 42,
+    "casas": 16,
     "deptos": 0,
-    "otros": 10,
+    "otros": 17,
     "top_codigos": [
+     {
+      "codigo": "6165",
+      "n": 7
+     },
      {
       "codigo": "6133",
       "n": 5
-     },
-     {
-      "codigo": "6165",
-      "n": 4
      },
      {
       "codigo": "6054",
@@ -3793,21 +3793,21 @@
    },
    {
     "comuna": "Departamentos",
-    "total": 17,
-    "con_contacto": 12,
-    "sin_contacto": 5,
-    "pct_contacto": 71,
+    "total": 24,
+    "con_contacto": 16,
+    "sin_contacto": 8,
+    "pct_contacto": 67,
     "casas": 0,
-    "deptos": 17,
+    "deptos": 24,
     "otros": 0,
     "top_codigos": [
      {
-      "codigo": "6116",
-      "n": 5
+      "codigo": "6164",
+      "n": 8
      },
      {
-      "codigo": "6164",
-      "n": 3
+      "codigo": "6116",
+      "n": 5
      },
      {
       "codigo": "5832",
@@ -3817,13 +3817,13 @@
    },
    {
     "comuna": "San Carlos de Apoquindo",
-    "total": 12,
-    "con_contacto": 11,
-    "sin_contacto": 1,
-    "pct_contacto": 92,
+    "total": 15,
+    "con_contacto": 12,
+    "sin_contacto": 3,
+    "pct_contacto": 80,
     "casas": 9,
     "deptos": 0,
-    "otros": 3,
+    "otros": 6,
     "top_codigos": [
      {
       "codigo": "6014",
@@ -3861,51 +3861,68 @@
    },
    {
     "comuna": "Sin dato",
-    "total": 8,
+    "total": 10,
     "con_contacto": 5,
-    "sin_contacto": 3,
-    "pct_contacto": 62,
+    "sin_contacto": 5,
+    "pct_contacto": 50,
     "casas": 0,
     "deptos": 0,
-    "otros": 8,
-    "top_codigos": []
+    "otros": 10,
+    "top_codigos": [
+     {
+      "codigo": "6165",
+      "n": 1
+     }
+    ]
    }
   ],
   "por_tipo": [
    {
     "tipo": "Casa",
-    "total": 137,
-    "con_contacto": 64,
-    "sin_contacto": 73,
-    "pct_contacto": 47
+    "total": 198,
+    "con_contacto": 107,
+    "sin_contacto": 91,
+    "pct_contacto": 54
    },
    {
     "tipo": "Depto",
-    "total": 18,
-    "con_contacto": 12,
-    "sin_contacto": 6,
-    "pct_contacto": 67
+    "total": 25,
+    "con_contacto": 16,
+    "sin_contacto": 9,
+    "pct_contacto": 64
    },
    {
     "tipo": "Sin dato",
-    "total": 45,
-    "con_contacto": 25,
-    "sin_contacto": 20,
-    "pct_contacto": 56
+    "total": 70,
+    "con_contacto": 36,
+    "sin_contacto": 34,
+    "pct_contacto": 51
    }
   ],
-  "total": 200,
-  "con_contacto": 101,
-  "sin_contacto": 99,
-  "pct_contacto": 50,
+  "total": 293,
+  "con_contacto": 159,
+  "sin_contacto": 134,
+  "pct_contacto": 54,
   "top_codigos": [
    {
     "codigo": "6160",
     "n": 68
    },
    {
+    "codigo": "6045",
+    "n": 42
+   },
+   {
     "codigo": "6143",
+    "n": 12
+   },
+   {
+    "codigo": "6083",
     "n": 11
+   },
+   {
+    "codigo": "5988",
+    "n": 9
    },
    {
     "codigo": "6014",
@@ -3913,23 +3930,11 @@
    },
    {
     "codigo": "5835",
-    "n": 6
+    "n": 8
    },
    {
-    "codigo": "5730",
-    "n": 5
-   },
-   {
-    "codigo": "6133",
-    "n": 5
-   },
-   {
-    "codigo": "6116",
-    "n": 5
-   },
-   {
-    "codigo": "5749",
-    "n": 4
+    "codigo": "6165",
+    "n": 8
    }
   ],
   "celulares_revisar": 0,
