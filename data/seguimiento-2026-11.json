@@ -2,31 +2,31 @@
  "mes": "2026-11",
  "titulo": "Noviembre 2026",
  "desde": "2026-11-01",
- "hasta": "2026-11-29",
- "dias": 29,
- "generado": "2026-12-01T00:54:15+00:00",
+ "hasta": "2026-11-30",
+ "dias": 30,
+ "generado": "2026-12-01T12:19:23+00:00",
  "fuente": "Meta Ads (cuenta act_2505215759834007), atribución por defecto",
- "completo": false,
+ "completo": true,
  "kpi": {
-  "gasto": 1191512,
-  "leads": 406,
-  "conv_wa": 249,
-  "leads_form": 157,
-  "impresiones": 229133,
-  "clics": 6369,
-  "cpl": 2935,
-  "gasto_total": 1349142,
+  "gasto": 1249052,
+  "leads": 425,
+  "conv_wa": 260,
+  "leads_form": 165,
+  "impresiones": 236929,
+  "clics": 6590,
+  "cpl": 2939,
+  "gasto_total": 1410442,
   "directores": {
-   "gasto": 72865,
-   "leads": 71,
-   "cpl": 1026
+   "gasto": 76625,
+   "leads": 79,
+   "cpl": 970
   },
   "gasto_otros": 84765
  },
  "mes_anterior": {
   "nombre": "octubre",
-  "gasto": 1709988,
-  "leads": 463,
+  "gasto": 1827918,
+  "leads": 495,
   "cpl": 3693,
   "gasto_mes": 1827918,
   "leads_mes": 495,
@@ -35,17 +35,17 @@
  "alertas": {
   "codigos_sin_leads": 7,
   "gasto_sin_leads": 7777,
-  "gasto_whatsapp": 1191512
+  "gasto_whatsapp": 1249052
  },
  "por_campana": [
   {
-   "gasto": 356599,
-   "leads": 114,
+   "gasto": 362173,
+   "leads": 118,
    "conv_wa": 0,
-   "leads_form": 114,
-   "impresiones": 83007,
-   "clics": 2896,
-   "cpl": 3128,
+   "leads_form": 118,
+   "impresiones": 83826,
+   "clics": 2944,
+   "cpl": 3069,
    "campana": "Formulario - Vitacura",
    "comuna": "Vitacura",
    "tipo": "Formulario propiedades",
@@ -53,27 +53,13 @@
    "cpl_mes_anterior": 8744
   },
   {
-   "gasto": 238267,
-   "leads": 67,
-   "conv_wa": 67,
+   "gasto": 252200,
+   "leads": 82,
+   "conv_wa": 82,
    "leads_form": 0,
-   "impresiones": 48841,
-   "clics": 633,
-   "cpl": 3556,
-   "campana": "WhatsApp - SCA",
-   "comuna": "SCA",
-   "tipo": "WhatsApp propiedades",
-   "anuncios": 14,
-   "cpl_mes_anterior": 4463
-  },
-  {
-   "gasto": 236891,
-   "leads": 80,
-   "conv_wa": 80,
-   "leads_form": 0,
-   "impresiones": 31183,
-   "clics": 645,
-   "cpl": 2961,
+   "impresiones": 32269,
+   "clics": 666,
+   "cpl": 3076,
    "campana": "WhatsApp - Departamentos",
    "comuna": "Departamentos",
    "tipo": "WhatsApp propiedades",
@@ -81,17 +67,31 @@
    "cpl_mes_anterior": 2832
   },
   {
-   "gasto": 143007,
-   "leads": 81,
-   "conv_wa": 81,
+   "gasto": 251979,
+   "leads": 71,
+   "conv_wa": 71,
    "leads_form": 0,
-   "impresiones": 22818,
-   "clics": 768,
-   "cpl": 1766,
+   "impresiones": 51195,
+   "clics": 678,
+   "cpl": 3549,
+   "campana": "WhatsApp - SCA",
+   "comuna": "SCA",
+   "tipo": "WhatsApp propiedades",
+   "anuncios": 13,
+   "cpl_mes_anterior": 4463
+  },
+  {
+   "gasto": 153727,
+   "leads": 85,
+   "conv_wa": 85,
+   "leads_form": 0,
+   "impresiones": 23855,
+   "clics": 797,
+   "cpl": 1809,
    "campana": "WhatsApp - Las Condes",
    "comuna": "Las Condes",
    "tipo": "WhatsApp propiedades",
-   "anuncios": 15,
+   "anuncios": 14,
    "cpl_mes_anterior": 3078
   },
   {
@@ -109,13 +109,13 @@
    "cpl_mes_anterior": null
   },
   {
-   "gasto": 77331,
-   "leads": 32,
+   "gasto": 82781,
+   "leads": 36,
    "conv_wa": 0,
-   "leads_form": 32,
-   "impresiones": 14193,
-   "clics": 759,
-   "cpl": 2417,
+   "leads_form": 36,
+   "impresiones": 15151,
+   "clics": 808,
+   "cpl": 2299,
    "campana": "Formulario - La Dehesa",
    "comuna": "La Dehesa",
    "tipo": "Formulario propiedades",
@@ -123,13 +123,13 @@
    "cpl_mes_anterior": 1037
   },
   {
-   "gasto": 67209,
-   "leads": 19,
-   "conv_wa": 19,
+   "gasto": 73984,
+   "leads": 20,
+   "conv_wa": 20,
    "leads_form": 0,
-   "impresiones": 17941,
-   "clics": 209,
-   "cpl": 3537,
+   "impresiones": 19483,
+   "clics": 238,
+   "cpl": 3699,
    "campana": "WhatsApp - La Reina",
    "comuna": "La Reina",
    "tipo": "WhatsApp propiedades",
@@ -137,32 +137,32 @@
    "cpl_mes_anterior": 3970
   },
   {
-   "gasto": 37275,
-   "leads": 19,
+   "gasto": 39246,
+   "leads": 60,
    "conv_wa": 0,
-   "leads_form": 19,
-   "impresiones": 11845,
-   "clics": 319,
-   "cpl": 1962,
-   "campana": "Nuevo director Departamentos",
-   "comuna": "Departamentos",
-   "tipo": "Captación nuevo director",
-   "anuncios": 1,
-   "cpl_mes_anterior": 2602
-  },
-  {
-   "gasto": 35590,
-   "leads": 52,
-   "conv_wa": 0,
-   "leads_form": 52,
-   "impresiones": 11997,
-   "clics": 681,
-   "cpl": 684,
+   "leads_form": 60,
+   "impresiones": 13051,
+   "clics": 744,
+   "cpl": 654,
    "campana": "Nuevo director Vitacura",
    "comuna": "Vitacura",
    "tipo": "Captación nuevo director",
    "anuncios": 2,
    "cpl_mes_anterior": 1792
+  },
+  {
+   "gasto": 37379,
+   "leads": 19,
+   "conv_wa": 0,
+   "leads_form": 19,
+   "impresiones": 11887,
+   "clics": 319,
+   "cpl": 1967,
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "tipo": "Captación nuevo director",
+   "anuncios": 1,
+   "cpl_mes_anterior": 2602
   },
   {
    "gasto": 25676,
@@ -256,11 +256,11 @@
    "impresiones": 0,
    "clics": 0,
    "cpl": null,
-   "campana": "Nuevo director La Reina",
-   "comuna": "La Reina",
-   "tipo": "Captación nuevo director",
+   "campana": "PILOTO M&P agente WhatsApp 5328",
+   "comuna": "Otras / sin comuna",
+   "tipo": "Marca / otros",
    "anuncios": 1,
-   "cpl_mes_anterior": 2938
+   "cpl_mes_anterior": 3748
   },
   {
    "gasto": 0,
@@ -270,11 +270,11 @@
    "impresiones": 0,
    "clics": 0,
    "cpl": null,
-   "campana": "PILOTO M&P agente WhatsApp 5328",
-   "comuna": "Otras / sin comuna",
-   "tipo": "Marca / otros",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "tipo": "Captación nuevo director",
    "anuncios": 1,
-   "cpl_mes_anterior": 3748
+   "cpl_mes_anterior": 2938
   },
   {
    "gasto": 0,
@@ -307,128 +307,128 @@
  ],
  "por_comuna": [
   {
-   "gasto": 356599,
-   "leads": 114,
+   "gasto": 362173,
+   "leads": 118,
    "conv_wa": 0,
-   "leads_form": 114,
-   "impresiones": 83007,
-   "clics": 2896,
-   "cpl": 3128,
+   "leads_form": 118,
+   "impresiones": 83826,
+   "clics": 2944,
+   "cpl": 3069,
    "comuna": "Vitacura",
    "anuncios": 17,
    "gasto_whatsapp": 0,
    "gasto_director": 0,
    "gasto_otros": 0,
    "cpl_mes_anterior": 4304,
-   "leads_mes_anterior": 93,
-   "gasto_mes_anterior": 398629
+   "leads_mes_anterior": 99,
+   "gasto_mes_anterior": 426121
   },
   {
-   "gasto": 262567,
-   "leads": 82,
-   "conv_wa": 80,
+   "gasto": 277876,
+   "leads": 84,
+   "conv_wa": 82,
    "leads_form": 2,
-   "impresiones": 34237,
-   "clics": 755,
-   "cpl": 3202,
+   "impresiones": 35323,
+   "clics": 776,
+   "cpl": 3308,
    "comuna": "Departamentos",
    "anuncios": 20,
-   "gasto_whatsapp": 236891,
+   "gasto_whatsapp": 252200,
    "gasto_director": 0,
    "gasto_otros": 0,
    "cpl_mes_anterior": 2863,
-   "leads_mes_anterior": 90,
-   "gasto_mes_anterior": 257101
+   "leads_mes_anterior": 96,
+   "gasto_mes_anterior": 274832
   },
   {
-   "gasto": 261158,
-   "leads": 73,
-   "conv_wa": 67,
+   "gasto": 274870,
+   "leads": 77,
+   "conv_wa": 71,
    "leads_form": 6,
-   "impresiones": 53401,
-   "clics": 813,
-   "cpl": 3578,
+   "impresiones": 55755,
+   "clics": 858,
+   "cpl": 3570,
    "comuna": "SCA",
-   "anuncios": 18,
-   "gasto_whatsapp": 238267,
+   "anuncios": 17,
+   "gasto_whatsapp": 251979,
    "gasto_director": 0,
    "gasto_otros": 0,
    "cpl_mes_anterior": 4517,
-   "leads_mes_anterior": 52,
-   "gasto_mes_anterior": 236652
+   "leads_mes_anterior": 56,
+   "gasto_mes_anterior": 252973
   },
   {
-   "gasto": 163679,
-   "leads": 84,
-   "conv_wa": 81,
+   "gasto": 174399,
+   "leads": 88,
+   "conv_wa": 85,
    "leads_form": 3,
-   "impresiones": 25803,
-   "clics": 923,
-   "cpl": 1949,
+   "impresiones": 26840,
+   "clics": 952,
+   "cpl": 1982,
    "comuna": "Las Condes",
-   "anuncios": 19,
-   "gasto_whatsapp": 143007,
+   "anuncios": 18,
+   "gasto_whatsapp": 153727,
    "gasto_director": 0,
    "gasto_otros": 0,
    "cpl_mes_anterior": 3111,
-   "leads_mes_anterior": 87,
-   "gasto_mes_anterior": 270633
+   "leads_mes_anterior": 93,
+   "gasto_mes_anterior": 289297
   },
   {
-   "gasto": 77331,
-   "leads": 34,
+   "gasto": 82781,
+   "leads": 38,
    "conv_wa": 2,
-   "leads_form": 32,
-   "impresiones": 14193,
-   "clics": 759,
-   "cpl": 2274,
+   "leads_form": 36,
+   "impresiones": 15151,
+   "clics": 808,
+   "cpl": 2178,
    "comuna": "La Dehesa",
    "anuncios": 14,
    "gasto_whatsapp": 0,
    "gasto_director": 0,
    "gasto_otros": 0,
    "cpl_mes_anterior": 3843,
-   "leads_mes_anterior": 109,
-   "gasto_mes_anterior": 416990
+   "leads_mes_anterior": 116,
+   "gasto_mes_anterior": 445748
   },
   {
-   "gasto": 70178,
-   "leads": 19,
-   "conv_wa": 19,
+   "gasto": 76953,
+   "leads": 20,
+   "conv_wa": 20,
    "leads_form": 0,
-   "impresiones": 18492,
-   "clics": 223,
-   "cpl": 3694,
+   "impresiones": 20034,
+   "clics": 252,
+   "cpl": 3848,
    "comuna": "La Reina",
    "anuncios": 5,
-   "gasto_whatsapp": 67209,
+   "gasto_whatsapp": 73984,
    "gasto_director": 0,
    "gasto_otros": 0,
    "cpl_mes_anterior": 3970,
-   "leads_mes_anterior": 33,
-   "gasto_mes_anterior": 129983
+   "leads_mes_anterior": 35,
+   "gasto_mes_anterior": 138947
   }
  ],
  "directores_por_comuna": [
   {
-   "gasto": 37275,
+   "gasto": 39246,
+   "leads": 60,
+   "conv_wa": 0,
+   "leads_form": 60,
+   "impresiones": 13051,
+   "clics": 744,
+   "cpl": 654,
+   "comuna": "Vitacura"
+  },
+  {
+   "gasto": 37379,
    "leads": 19,
    "conv_wa": 0,
    "leads_form": 19,
-   "impresiones": 11845,
+   "impresiones": 11887,
    "clics": 319,
-   "cpl": 1962,
+   "cpl": 1967,
    "comuna": "Departamentos"
-  },
-  {
-   "gasto": 35590,
-   "leads": 52,
-   "conv_wa": 0,
-   "leads_form": 52,
-   "impresiones": 11997,
-   "clics": 681,
-   "cpl": 684,
-   "comuna": "Vitacura"
   },
   {
    "gasto": 0,
@@ -453,49 +453,49 @@
  ],
  "por_codigo": [
   {
-   "gasto": 67596,
-   "leads": 21,
+   "gasto": 70221,
+   "leads": 22,
    "conv_wa": 0,
-   "leads_form": 21,
-   "impresiones": 16999,
-   "clics": 603,
-   "cpl": 3219,
+   "leads_form": 22,
+   "impresiones": 17461,
+   "clics": 627,
+   "cpl": 3192,
    "codigo": "6059",
    "comuna": "Vitacura",
    "canal": "Formulario"
   },
   {
-   "gasto": 66296,
-   "leads": 26,
+   "gasto": 69245,
+   "leads": 29,
    "conv_wa": 0,
-   "leads_form": 26,
-   "impresiones": 15265,
-   "clics": 648,
-   "cpl": 2550,
+   "leads_form": 29,
+   "impresiones": 15622,
+   "clics": 672,
+   "cpl": 2388,
    "codigo": "6089",
    "comuna": "Vitacura",
    "canal": "Formulario"
   },
   {
-   "gasto": 62537,
+   "gasto": 66205,
    "leads": 12,
    "conv_wa": 11,
    "leads_form": 1,
-   "impresiones": 9024,
-   "clics": 150,
-   "cpl": 5211,
+   "impresiones": 9376,
+   "clics": 154,
+   "cpl": 5517,
    "codigo": "5832",
    "comuna": "Departamentos",
    "canal": "Formulario"
   },
   {
-   "gasto": 60198,
+   "gasto": 63361,
    "leads": 17,
    "conv_wa": 17,
    "leads_form": 0,
-   "impresiones": 17097,
-   "clics": 188,
-   "cpl": 3541,
+   "impresiones": 18086,
+   "clics": 201,
+   "cpl": 3727,
    "codigo": "5977",
    "comuna": "La Reina",
    "canal": "Formulario"
@@ -561,6 +561,18 @@
    "canal": "Formulario"
   },
   {
+   "gasto": 46703,
+   "leads": 24,
+   "conv_wa": 24,
+   "leads_form": 0,
+   "impresiones": 6488,
+   "clics": 276,
+   "cpl": 1946,
+   "codigo": "5749",
+   "comuna": "Las Condes",
+   "canal": "WhatsApp"
+  },
+  {
    "gasto": 44139,
    "leads": 9,
    "conv_wa": 8,
@@ -571,18 +583,6 @@
    "codigo": "6115",
    "comuna": "SCA",
    "canal": "Formulario"
-  },
-  {
-   "gasto": 43265,
-   "leads": 22,
-   "conv_wa": 22,
-   "leads_form": 0,
-   "impresiones": 6139,
-   "clics": 261,
-   "cpl": 1967,
-   "codigo": "5749",
-   "comuna": "Las Condes",
-   "canal": "WhatsApp"
   },
   {
    "gasto": 42625,
@@ -633,6 +633,18 @@
    "canal": "Formulario"
   },
   {
+   "gasto": 36973,
+   "leads": 15,
+   "conv_wa": 13,
+   "leads_form": 2,
+   "impresiones": 4258,
+   "clics": 162,
+   "cpl": 2465,
+   "codigo": "5835",
+   "comuna": "Las Condes",
+   "canal": "Formulario"
+  },
+  {
    "gasto": 36780,
    "leads": 16,
    "conv_wa": 16,
@@ -657,18 +669,6 @@
    "canal": "WhatsApp"
   },
   {
-   "gasto": 33465,
-   "leads": 14,
-   "conv_wa": 12,
-   "leads_form": 2,
-   "impresiones": 3942,
-   "clics": 155,
-   "cpl": 2390,
-   "codigo": "5835",
-   "comuna": "Las Condes",
-   "canal": "Formulario"
-  },
-  {
    "gasto": 31792,
    "leads": 14,
    "conv_wa": 14,
@@ -681,100 +681,124 @@
    "canal": "WhatsApp"
   },
   {
-   "gasto": 26134,
-   "leads": 6,
-   "conv_wa": 6,
+   "gasto": 29908,
+   "leads": 7,
+   "conv_wa": 7,
    "leads_form": 0,
-   "impresiones": 3250,
-   "clics": 104,
-   "cpl": 4356,
+   "impresiones": 3622,
+   "clics": 111,
+   "cpl": 4273,
    "codigo": "6118",
    "comuna": "Las Condes",
    "canal": "Formulario"
   },
   {
-   "gasto": 24958,
-   "leads": 9,
-   "conv_wa": 9,
-   "leads_form": 0,
-   "impresiones": 2919,
-   "clics": 65,
-   "cpl": 2773,
-   "codigo": "6171",
-   "comuna": "SCA",
-   "canal": "WhatsApp"
-  },
-  {
-   "gasto": 24942,
+   "gasto": 28971,
    "leads": 5,
    "conv_wa": 5,
    "leads_form": 0,
-   "impresiones": 2446,
-   "clics": 46,
-   "cpl": 4988,
+   "impresiones": 2671,
+   "clics": 51,
+   "cpl": 5794,
    "codigo": "6149",
    "comuna": "Departamentos",
    "canal": "WhatsApp"
   },
   {
-   "gasto": 24600,
-   "leads": 8,
-   "conv_wa": 8,
+   "gasto": 28378,
+   "leads": 9,
+   "conv_wa": 9,
    "leads_form": 0,
-   "impresiones": 2183,
-   "clics": 69,
-   "cpl": 3075,
+   "impresiones": 2483,
+   "clics": 75,
+   "cpl": 3153,
    "codigo": "6123",
    "comuna": "Departamentos",
    "canal": "WhatsApp"
   },
   {
-   "gasto": 23497,
+   "gasto": 28284,
+   "leads": 10,
+   "conv_wa": 10,
+   "leads_form": 0,
+   "impresiones": 3279,
+   "clics": 72,
+   "cpl": 2828,
+   "codigo": "6171",
+   "comuna": "SCA",
+   "canal": "WhatsApp"
+  },
+  {
+   "gasto": 26988,
    "leads": 3,
    "conv_wa": 3,
    "leads_form": 0,
-   "impresiones": 4036,
-   "clics": 57,
-   "cpl": 7832,
+   "impresiones": 4923,
+   "clics": 67,
+   "cpl": 8996,
    "codigo": "6021",
    "comuna": "SCA",
    "canal": "WhatsApp"
   },
   {
-   "gasto": 23398,
+   "gasto": 26850,
+   "leads": 17,
+   "conv_wa": 17,
+   "leads_form": 0,
+   "impresiones": 2067,
+   "clics": 94,
+   "cpl": 1579,
+   "codigo": "6164",
+   "comuna": "Departamentos",
+   "canal": "WhatsApp"
+  },
+  {
+   "gasto": 26817,
    "leads": 7,
    "conv_wa": 7,
    "leads_form": 0,
-   "impresiones": 2999,
-   "clics": 58,
-   "cpl": 3343,
+   "impresiones": 3399,
+   "clics": 68,
+   "cpl": 3831,
    "codigo": "6146",
    "comuna": "SCA",
    "canal": "WhatsApp"
   },
   {
-   "gasto": 23260,
-   "leads": 5,
-   "conv_wa": 5,
+   "gasto": 26736,
+   "leads": 8,
+   "conv_wa": 8,
    "leads_form": 0,
-   "impresiones": 5079,
-   "clics": 71,
-   "cpl": 4652,
+   "impresiones": 5786,
+   "clics": 89,
+   "cpl": 3342,
    "codigo": "6069",
    "comuna": "SCA",
    "canal": "WhatsApp"
   },
   {
-   "gasto": 23016,
-   "leads": 16,
-   "conv_wa": 16,
+   "gasto": 13592,
+   "leads": 3,
+   "conv_wa": 3,
    "leads_form": 0,
-   "impresiones": 1858,
-   "clics": 88,
-   "cpl": 1438,
-   "codigo": "6164",
-   "comuna": "Departamentos",
+   "impresiones": 1948,
+   "clics": 51,
+   "cpl": 4531,
+   "codigo": "6105",
+   "comuna": "La Reina",
    "canal": "WhatsApp"
+  },
+  {
+   "gasto": 11941,
+   "leads": 6,
+   "conv_wa": 0,
+   "leads_form": 6,
+   "impresiones": 1669,
+   "clics": 96,
+   "cpl": 1990,
+   "codigo": "4815",
+   "comuna": "La Dehesa",
+   "canal": "Formulario"
   },
   {
    "gasto": 11602,
@@ -801,37 +825,13 @@
    "canal": "WhatsApp"
   },
   {
-   "gasto": 9980,
-   "leads": 2,
-   "conv_wa": 2,
-   "leads_form": 0,
-   "impresiones": 1395,
-   "clics": 35,
-   "cpl": 4990,
-   "codigo": "6105",
-   "comuna": "La Reina",
-   "canal": "WhatsApp"
-  },
-  {
-   "gasto": 8829,
-   "leads": 3,
+   "gasto": 11108,
+   "leads": 5,
    "conv_wa": 0,
-   "leads_form": 3,
-   "impresiones": 1226,
-   "clics": 76,
-   "cpl": 2943,
-   "codigo": "4815",
-   "comuna": "La Dehesa",
-   "canal": "Formulario"
-  },
-  {
-   "gasto": 8770,
-   "leads": 4,
-   "conv_wa": 0,
-   "leads_form": 4,
-   "impresiones": 1282,
-   "clics": 68,
-   "cpl": 2192,
+   "leads_form": 5,
+   "impresiones": 1797,
+   "clics": 97,
+   "cpl": 2222,
    "codigo": "6133",
    "comuna": "La Dehesa",
    "canal": "Formulario"
@@ -954,6 +954,42 @@
    "cpl": null,
    "codigo": "6061",
    "comuna": "Departamentos",
+   "canal": "WhatsApp"
+  },
+  {
+   "gasto": 0,
+   "leads": 0,
+   "conv_wa": 0,
+   "leads_form": 0,
+   "impresiones": 0,
+   "clics": 0,
+   "cpl": null,
+   "codigo": "6071",
+   "comuna": "Vitacura",
+   "canal": "WhatsApp"
+  },
+  {
+   "gasto": 0,
+   "leads": 1,
+   "conv_wa": 1,
+   "leads_form": 0,
+   "impresiones": 0,
+   "clics": 0,
+   "cpl": null,
+   "codigo": "5506",
+   "comuna": "La Dehesa",
+   "canal": "WhatsApp"
+  },
+  {
+   "gasto": 0,
+   "leads": 1,
+   "conv_wa": 1,
+   "leads_form": 0,
+   "impresiones": 0,
+   "clics": 0,
+   "cpl": null,
+   "codigo": "6044",
+   "comuna": "La Dehesa",
    "canal": "WhatsApp"
   },
   {
@@ -1252,18 +1288,6 @@
    "impresiones": 0,
    "clics": 0,
    "cpl": null,
-   "codigo": "6071",
-   "comuna": "Vitacura",
-   "canal": "WhatsApp"
-  },
-  {
-   "gasto": 0,
-   "leads": 0,
-   "conv_wa": 0,
-   "leads_form": 0,
-   "impresiones": 0,
-   "clics": 0,
-   "cpl": null,
    "codigo": "5804",
    "comuna": "Vitacura",
    "canal": "WhatsApp"
@@ -1278,30 +1302,6 @@
    "cpl": null,
    "codigo": "5328",
    "comuna": "Vitacura",
-   "canal": "WhatsApp"
-  },
-  {
-   "gasto": 0,
-   "leads": 1,
-   "conv_wa": 1,
-   "leads_form": 0,
-   "impresiones": 0,
-   "clics": 0,
-   "cpl": null,
-   "codigo": "5506",
-   "comuna": "La Dehesa",
-   "canal": "WhatsApp"
-  },
-  {
-   "gasto": 0,
-   "leads": 1,
-   "conv_wa": 1,
-   "leads_form": 0,
-   "impresiones": 0,
-   "clics": 0,
-   "cpl": null,
-   "codigo": "6044",
-   "comuna": "La Dehesa",
    "canal": "WhatsApp"
   },
   {
@@ -1367,28 +1367,52 @@
  ],
  "por_codigo_canal": [
   {
-   "gasto": 67596,
-   "leads": 21,
+   "gasto": 70221,
+   "leads": 22,
    "conv_wa": 0,
-   "leads_form": 21,
-   "impresiones": 16999,
-   "clics": 603,
-   "cpl": 3219,
+   "leads_form": 22,
+   "impresiones": 17461,
+   "clics": 627,
+   "cpl": 3192,
    "codigo": "6059",
    "comuna": "Vitacura",
    "canal": "Formulario"
   },
   {
-   "gasto": 66296,
-   "leads": 26,
+   "gasto": 69245,
+   "leads": 29,
    "conv_wa": 0,
-   "leads_form": 26,
-   "impresiones": 15265,
-   "clics": 648,
-   "cpl": 2550,
+   "leads_form": 29,
+   "impresiones": 15622,
+   "clics": 672,
+   "cpl": 2388,
    "codigo": "6089",
    "comuna": "Vitacura",
    "canal": "Formulario"
+  },
+  {
+   "gasto": 61992,
+   "leads": 11,
+   "conv_wa": 11,
+   "leads_form": 0,
+   "impresiones": 8888,
+   "clics": 133,
+   "cpl": 5636,
+   "codigo": "5832",
+   "comuna": "Departamentos",
+   "canal": "WhatsApp"
+  },
+  {
+   "gasto": 60392,
+   "leads": 17,
+   "conv_wa": 17,
+   "leads_form": 0,
+   "impresiones": 17535,
+   "clics": 187,
+   "cpl": 3552,
+   "codigo": "5977",
+   "comuna": "La Reina",
+   "canal": "WhatsApp"
   },
   {
    "gasto": 59732,
@@ -1403,18 +1427,6 @@
    "canal": "Formulario"
   },
   {
-   "gasto": 58324,
-   "leads": 11,
-   "conv_wa": 11,
-   "leads_form": 0,
-   "impresiones": 8536,
-   "clics": 129,
-   "cpl": 5302,
-   "codigo": "5832",
-   "comuna": "Departamentos",
-   "canal": "WhatsApp"
-  },
-  {
    "gasto": 57967,
    "leads": 14,
    "conv_wa": 0,
@@ -1425,18 +1437,6 @@
    "codigo": "6091",
    "comuna": "Vitacura",
    "canal": "Formulario"
-  },
-  {
-   "gasto": 57229,
-   "leads": 17,
-   "conv_wa": 17,
-   "leads_form": 0,
-   "impresiones": 16546,
-   "clics": 174,
-   "cpl": 3366,
-   "codigo": "5977",
-   "comuna": "La Reina",
-   "canal": "WhatsApp"
   },
   {
    "gasto": 56926,
@@ -1475,13 +1475,13 @@
    "canal": "Formulario"
   },
   {
-   "gasto": 43265,
-   "leads": 22,
-   "conv_wa": 22,
+   "gasto": 46703,
+   "leads": 24,
+   "conv_wa": 24,
    "leads_form": 0,
-   "impresiones": 6139,
-   "clics": 261,
-   "cpl": 1967,
+   "impresiones": 6488,
+   "clics": 276,
+   "cpl": 1946,
    "codigo": "5749",
    "comuna": "Las Condes",
    "canal": "WhatsApp"
@@ -1583,112 +1583,136 @@
    "canal": "WhatsApp"
   },
   {
-   "gasto": 24958,
-   "leads": 9,
-   "conv_wa": 9,
-   "leads_form": 0,
-   "impresiones": 2919,
-   "clics": 65,
-   "cpl": 2773,
-   "codigo": "6171",
-   "comuna": "SCA",
-   "canal": "WhatsApp"
-  },
-  {
-   "gasto": 24942,
+   "gasto": 28971,
    "leads": 5,
    "conv_wa": 5,
    "leads_form": 0,
-   "impresiones": 2446,
-   "clics": 46,
-   "cpl": 4988,
+   "impresiones": 2671,
+   "clics": 51,
+   "cpl": 5794,
    "codigo": "6149",
    "comuna": "Departamentos",
    "canal": "WhatsApp"
   },
   {
-   "gasto": 24600,
-   "leads": 8,
-   "conv_wa": 8,
+   "gasto": 28378,
+   "leads": 9,
+   "conv_wa": 9,
    "leads_form": 0,
-   "impresiones": 2183,
-   "clics": 69,
-   "cpl": 3075,
+   "impresiones": 2483,
+   "clics": 75,
+   "cpl": 3153,
    "codigo": "6123",
    "comuna": "Departamentos",
    "canal": "WhatsApp"
   },
   {
-   "gasto": 23497,
+   "gasto": 28284,
+   "leads": 10,
+   "conv_wa": 10,
+   "leads_form": 0,
+   "impresiones": 3279,
+   "clics": 72,
+   "cpl": 2828,
+   "codigo": "6171",
+   "comuna": "SCA",
+   "canal": "WhatsApp"
+  },
+  {
+   "gasto": 26988,
    "leads": 3,
    "conv_wa": 3,
    "leads_form": 0,
-   "impresiones": 4036,
-   "clics": 57,
-   "cpl": 7832,
+   "impresiones": 4923,
+   "clics": 67,
+   "cpl": 8996,
    "codigo": "6021",
    "comuna": "SCA",
    "canal": "WhatsApp"
   },
   {
-   "gasto": 23398,
+   "gasto": 26916,
    "leads": 7,
    "conv_wa": 7,
    "leads_form": 0,
-   "impresiones": 2999,
-   "clics": 58,
-   "cpl": 3343,
-   "codigo": "6146",
-   "comuna": "SCA",
-   "canal": "WhatsApp"
-  },
-  {
-   "gasto": 23260,
-   "leads": 5,
-   "conv_wa": 5,
-   "leads_form": 0,
-   "impresiones": 5079,
-   "clics": 71,
-   "cpl": 4652,
-   "codigo": "6069",
-   "comuna": "SCA",
-   "canal": "WhatsApp"
-  },
-  {
-   "gasto": 23142,
-   "leads": 6,
-   "conv_wa": 6,
-   "leads_form": 0,
-   "impresiones": 2658,
-   "clics": 74,
-   "cpl": 3857,
+   "impresiones": 3030,
+   "clics": 81,
+   "cpl": 3845,
    "codigo": "6118",
    "comuna": "Las Condes",
    "canal": "WhatsApp"
   },
   {
-   "gasto": 23016,
-   "leads": 16,
-   "conv_wa": 16,
+   "gasto": 26850,
+   "leads": 17,
+   "conv_wa": 17,
    "leads_form": 0,
-   "impresiones": 1858,
-   "clics": 88,
-   "cpl": 1438,
+   "impresiones": 2067,
+   "clics": 94,
+   "cpl": 1579,
    "codigo": "6164",
    "comuna": "Departamentos",
    "canal": "WhatsApp"
   },
   {
-   "gasto": 22811,
-   "leads": 12,
-   "conv_wa": 12,
+   "gasto": 26817,
+   "leads": 7,
+   "conv_wa": 7,
    "leads_form": 0,
-   "impresiones": 2594,
+   "impresiones": 3399,
+   "clics": 68,
+   "cpl": 3831,
+   "codigo": "6146",
+   "comuna": "SCA",
+   "canal": "WhatsApp"
+  },
+  {
+   "gasto": 26736,
+   "leads": 8,
+   "conv_wa": 8,
+   "leads_form": 0,
+   "impresiones": 5786,
    "clics": 89,
-   "cpl": 1901,
+   "cpl": 3342,
+   "codigo": "6069",
+   "comuna": "SCA",
+   "canal": "WhatsApp"
+  },
+  {
+   "gasto": 26319,
+   "leads": 13,
+   "conv_wa": 13,
+   "leads_form": 0,
+   "impresiones": 2910,
+   "clics": 96,
+   "cpl": 2025,
    "codigo": "5835",
    "comuna": "Las Condes",
    "canal": "WhatsApp"
+  },
+  {
+   "gasto": 13592,
+   "leads": 3,
+   "conv_wa": 3,
+   "leads_form": 0,
+   "impresiones": 1948,
+   "clics": 51,
+   "cpl": 4531,
+   "codigo": "6105",
+   "comuna": "La Reina",
+   "canal": "WhatsApp"
+  },
+  {
+   "gasto": 11941,
+   "leads": 6,
+   "conv_wa": 0,
+   "leads_form": 6,
+   "impresiones": 1669,
+   "clics": 96,
+   "cpl": 1990,
+   "codigo": "4815",
+   "comuna": "La Dehesa",
+   "canal": "Formulario"
   },
   {
    "gasto": 11602,
@@ -1715,6 +1739,18 @@
    "canal": "WhatsApp"
   },
   {
+   "gasto": 11108,
+   "leads": 5,
+   "conv_wa": 0,
+   "leads_form": 5,
+   "impresiones": 1797,
+   "clics": 97,
+   "cpl": 2222,
+   "codigo": "6133",
+   "comuna": "La Dehesa",
+   "canal": "Formulario"
+  },
+  {
    "gasto": 10654,
    "leads": 2,
    "conv_wa": 0,
@@ -1727,18 +1763,6 @@
    "canal": "Formulario"
   },
   {
-   "gasto": 9980,
-   "leads": 2,
-   "conv_wa": 2,
-   "leads_form": 0,
-   "impresiones": 1395,
-   "clics": 35,
-   "cpl": 4990,
-   "codigo": "6105",
-   "comuna": "La Reina",
-   "canal": "WhatsApp"
-  },
-  {
    "gasto": 9296,
    "leads": 1,
    "conv_wa": 0,
@@ -1748,30 +1772,6 @@
    "cpl": 9296,
    "codigo": "6115",
    "comuna": "SCA",
-   "canal": "Formulario"
-  },
-  {
-   "gasto": 8829,
-   "leads": 3,
-   "conv_wa": 0,
-   "leads_form": 3,
-   "impresiones": 1226,
-   "clics": 76,
-   "cpl": 2943,
-   "codigo": "4815",
-   "comuna": "La Dehesa",
-   "canal": "Formulario"
-  },
-  {
-   "gasto": 8770,
-   "leads": 4,
-   "conv_wa": 0,
-   "leads_form": 4,
-   "impresiones": 1282,
-   "clics": 68,
-   "cpl": 2192,
-   "codigo": "6133",
-   "comuna": "La Dehesa",
    "canal": "Formulario"
   },
   {
@@ -1998,6 +1998,42 @@
    "impresiones": 0,
    "clics": 0,
    "cpl": null,
+   "codigo": "6071",
+   "comuna": "Vitacura",
+   "canal": "WhatsApp"
+  },
+  {
+   "gasto": 0,
+   "leads": 1,
+   "conv_wa": 1,
+   "leads_form": 0,
+   "impresiones": 0,
+   "clics": 0,
+   "cpl": null,
+   "codigo": "5506",
+   "comuna": "La Dehesa",
+   "canal": "WhatsApp"
+  },
+  {
+   "gasto": 0,
+   "leads": 1,
+   "conv_wa": 1,
+   "leads_form": 0,
+   "impresiones": 0,
+   "clics": 0,
+   "cpl": null,
+   "codigo": "6044",
+   "comuna": "La Dehesa",
+   "canal": "WhatsApp"
+  },
+  {
+   "gasto": 0,
+   "leads": 0,
+   "conv_wa": 0,
+   "leads_form": 0,
+   "impresiones": 0,
+   "clics": 0,
+   "cpl": null,
    "codigo": "5675",
    "comuna": "Vitacura",
    "canal": "WhatsApp"
@@ -2286,18 +2322,6 @@
    "impresiones": 0,
    "clics": 0,
    "cpl": null,
-   "codigo": "6071",
-   "comuna": "Vitacura",
-   "canal": "WhatsApp"
-  },
-  {
-   "gasto": 0,
-   "leads": 0,
-   "conv_wa": 0,
-   "leads_form": 0,
-   "impresiones": 0,
-   "clics": 0,
-   "cpl": null,
    "codigo": "5804",
    "comuna": "Vitacura",
    "canal": "WhatsApp"
@@ -2324,30 +2348,6 @@
    "cpl": null,
    "codigo": "5328",
    "comuna": "Vitacura",
-   "canal": "WhatsApp"
-  },
-  {
-   "gasto": 0,
-   "leads": 1,
-   "conv_wa": 1,
-   "leads_form": 0,
-   "impresiones": 0,
-   "clics": 0,
-   "cpl": null,
-   "codigo": "5506",
-   "comuna": "La Dehesa",
-   "canal": "WhatsApp"
-  },
-  {
-   "gasto": 0,
-   "leads": 1,
-   "conv_wa": 1,
-   "leads_form": 0,
-   "impresiones": 0,
-   "clics": 0,
-   "cpl": null,
-   "codigo": "6044",
-   "comuna": "La Dehesa",
    "canal": "WhatsApp"
   },
   {
@@ -2414,15 +2414,15 @@
  "canales": {
   "Formulario": {
    "total": {
-    "gasto": 506138,
-    "leads": 157,
+    "gasto": 517162,
+    "leads": 165,
     "conv_wa": 0,
-    "leads_form": 157,
-    "impresiones": 108350,
-    "clics": 4114,
-    "cpl": 3224,
+    "leads_form": 165,
+    "impresiones": 110127,
+    "clics": 4211,
+    "cpl": 3134,
     "mes_anterior": {
-     "gasto": 27702,
+     "gasto": 29613,
      "leads": 5,
      "cpl": 5923
     }
@@ -2437,21 +2437,21 @@
      "clics": 110,
      "cpl": 12838,
      "mes_anterior": {
-      "gasto": 2793,
+      "gasto": 2986,
       "leads": 0,
       "cpl": null
      }
     },
     "La Dehesa": {
-     "gasto": 77331,
-     "leads": 32,
+     "gasto": 82781,
+     "leads": 36,
      "conv_wa": 0,
-     "leads_form": 32,
-     "impresiones": 14193,
-     "clics": 759,
-     "cpl": 2417,
+     "leads_form": 36,
+     "impresiones": 15151,
+     "clics": 808,
+     "cpl": 2299,
      "mes_anterior": {
-      "gasto": 2910,
+      "gasto": 3111,
       "leads": 3,
       "cpl": 1037
      }
@@ -2475,7 +2475,7 @@
      "clics": 155,
      "cpl": 6891,
      "mes_anterior": {
-      "gasto": 2804,
+      "gasto": 2997,
       "leads": 0,
       "cpl": null
      }
@@ -2489,21 +2489,21 @@
      "clics": 180,
      "cpl": 3815,
      "mes_anterior": {
-      "gasto": 2835,
+      "gasto": 3031,
       "leads": 0,
       "cpl": null
      }
     },
     "Vitacura": {
-     "gasto": 356599,
-     "leads": 114,
+     "gasto": 362173,
+     "leads": 118,
      "conv_wa": 0,
-     "leads_form": 114,
-     "impresiones": 83007,
-     "clics": 2896,
-     "cpl": 3128,
+     "leads_form": 118,
+     "impresiones": 83826,
+     "clics": 2944,
+     "cpl": 3069,
      "mes_anterior": {
-      "gasto": 16360,
+      "gasto": 17488,
       "leads": 2,
       "cpl": 8744
      }
@@ -2650,6 +2650,11 @@
       "fecha": "2026-11-29",
       "gasto": 14613,
       "leads": 7
+     },
+     {
+      "fecha": "2026-11-30",
+      "gasto": 11024,
+      "leads": 8
      }
     ],
     "La Dehesa": [
@@ -2792,6 +2797,11 @@
       "fecha": "2026-11-29",
       "gasto": 7863,
       "leads": 3
+     },
+     {
+      "fecha": "2026-11-30",
+      "gasto": 5450,
+      "leads": 4
      }
     ],
     "Vitacura": [
@@ -2934,6 +2944,11 @@
       "fecha": "2026-11-29",
       "gasto": 6750,
       "leads": 4
+     },
+     {
+      "fecha": "2026-11-30",
+      "gasto": 5574,
+      "leads": 4
      }
     ],
     "La Reina": [
@@ -3074,6 +3089,11 @@
      },
      {
       "fecha": "2026-11-29",
+      "gasto": 0,
+      "leads": 0
+     },
+     {
+      "fecha": "2026-11-30",
       "gasto": 0,
       "leads": 0
      }
@@ -3218,6 +3238,11 @@
       "fecha": "2026-11-29",
       "gasto": 0,
       "leads": 0
+     },
+     {
+      "fecha": "2026-11-30",
+      "gasto": 0,
+      "leads": 0
      }
     ],
     "SCA": [
@@ -3358,6 +3383,11 @@
      },
      {
       "fecha": "2026-11-29",
+      "gasto": 0,
+      "leads": 0
+     },
+     {
+      "fecha": "2026-11-30",
       "gasto": 0,
       "leads": 0
      }
@@ -3502,37 +3532,42 @@
       "fecha": "2026-11-29",
       "gasto": 0,
       "leads": 0
+     },
+     {
+      "fecha": "2026-11-30",
+      "gasto": 0,
+      "leads": 0
      }
     ]
    }
   },
   "WhatsApp": {
    "total": {
-    "gasto": 685374,
-    "leads": 249,
-    "conv_wa": 249,
+    "gasto": 731890,
+    "leads": 260,
+    "conv_wa": 260,
     "leads_form": 0,
-    "impresiones": 120783,
-    "clics": 2255,
-    "cpl": 2753,
+    "impresiones": 126802,
+    "clics": 2379,
+    "cpl": 2815,
     "mes_anterior": {
-     "gasto": 1682285,
-     "leads": 458,
+     "gasto": 1798305,
+     "leads": 490,
      "cpl": 3670
     }
    },
    "por_comuna": {
     "Departamentos": {
-     "gasto": 236891,
-     "leads": 80,
-     "conv_wa": 80,
+     "gasto": 252200,
+     "leads": 82,
+     "conv_wa": 82,
      "leads_form": 0,
-     "impresiones": 31183,
-     "clics": 645,
-     "cpl": 2961,
+     "impresiones": 32269,
+     "clics": 666,
+     "cpl": 3076,
      "mes_anterior": {
-      "gasto": 254308,
-      "leads": 90,
+      "gasto": 271846,
+      "leads": 96,
       "cpl": 2832
      }
     },
@@ -3545,50 +3580,50 @@
      "clics": 0,
      "cpl": null,
      "mes_anterior": {
-      "gasto": 414080,
-      "leads": 106,
+      "gasto": 442637,
+      "leads": 113,
       "cpl": 3917
      }
     },
     "La Reina": {
-     "gasto": 67209,
-     "leads": 19,
-     "conv_wa": 19,
+     "gasto": 73984,
+     "leads": 20,
+     "conv_wa": 20,
      "leads_form": 0,
-     "impresiones": 17941,
-     "clics": 209,
-     "cpl": 3537,
+     "impresiones": 19483,
+     "clics": 238,
+     "cpl": 3699,
      "mes_anterior": {
-      "gasto": 129983,
-      "leads": 33,
+      "gasto": 138947,
+      "leads": 35,
       "cpl": 3970
      }
     },
     "Las Condes": {
-     "gasto": 143007,
-     "leads": 81,
-     "conv_wa": 81,
+     "gasto": 153727,
+     "leads": 85,
+     "conv_wa": 85,
      "leads_form": 0,
-     "impresiones": 22818,
-     "clics": 768,
-     "cpl": 1766,
+     "impresiones": 23855,
+     "clics": 797,
+     "cpl": 1809,
      "mes_anterior": {
-      "gasto": 267829,
-      "leads": 87,
+      "gasto": 286300,
+      "leads": 93,
       "cpl": 3078
      }
     },
     "SCA": {
-     "gasto": 238267,
-     "leads": 67,
-     "conv_wa": 67,
+     "gasto": 251979,
+     "leads": 71,
+     "conv_wa": 71,
      "leads_form": 0,
-     "impresiones": 48841,
-     "clics": 633,
-     "cpl": 3556,
+     "impresiones": 51195,
+     "clics": 678,
+     "cpl": 3549,
      "mes_anterior": {
-      "gasto": 233817,
-      "leads": 52,
+      "gasto": 249942,
+      "leads": 56,
       "cpl": 4463
      }
     },
@@ -3601,8 +3636,8 @@
      "clics": 0,
      "cpl": null,
      "mes_anterior": {
-      "gasto": 382270,
-      "leads": 91,
+      "gasto": 408633,
+      "leads": 97,
       "cpl": 4213
      }
     }
@@ -3748,6 +3783,11 @@
       "fecha": "2026-11-29",
       "gasto": 38207,
       "leads": 11
+     },
+     {
+      "fecha": "2026-11-30",
+      "gasto": 46516,
+      "leads": 11
      }
     ],
     "La Reina": [
@@ -3889,6 +3929,11 @@
      {
       "fecha": "2026-11-29",
       "gasto": 5580,
+      "leads": 1
+     },
+     {
+      "fecha": "2026-11-30",
+      "gasto": 6775,
       "leads": 1
      }
     ],
@@ -4032,6 +4077,11 @@
       "fecha": "2026-11-29",
       "gasto": 13359,
       "leads": 4
+     },
+     {
+      "fecha": "2026-11-30",
+      "gasto": 15309,
+      "leads": 2
      }
     ],
     "SCA": [
@@ -4173,6 +4223,11 @@
      {
       "fecha": "2026-11-29",
       "gasto": 11650,
+      "leads": 4
+     },
+     {
+      "fecha": "2026-11-30",
+      "gasto": 13712,
       "leads": 4
      }
     ],
@@ -4316,6 +4371,11 @@
       "fecha": "2026-11-29",
       "gasto": 7618,
       "leads": 2
+     },
+     {
+      "fecha": "2026-11-30",
+      "gasto": 10720,
+      "leads": 4
      }
     ]
    }
@@ -4461,6 +4521,11 @@
    "fecha": "2026-11-29",
    "gasto": 52820,
    "leads": 18
+  },
+  {
+   "fecha": "2026-11-30",
+   "gasto": 57540,
+   "leads": 19
   }
  ],
  "serie_por_comuna": {
@@ -4604,6 +4669,11 @@
     "fecha": "2026-11-29",
     "gasto": 7863,
     "leads": 3
+   },
+   {
+    "fecha": "2026-11-30",
+    "gasto": 5450,
+    "leads": 4
    }
   ],
   "Vitacura": [
@@ -4745,6 +4815,11 @@
    {
     "fecha": "2026-11-29",
     "gasto": 6750,
+    "leads": 4
+   },
+   {
+    "fecha": "2026-11-30",
+    "gasto": 5574,
     "leads": 4
    }
   ],
@@ -4888,6 +4963,11 @@
     "fecha": "2026-11-29",
     "gasto": 5580,
     "leads": 1
+   },
+   {
+    "fecha": "2026-11-30",
+    "gasto": 6775,
+    "leads": 1
    }
   ],
   "Departamentos": [
@@ -5030,6 +5110,11 @@
     "fecha": "2026-11-29",
     "gasto": 13359,
     "leads": 4
+   },
+   {
+    "fecha": "2026-11-30",
+    "gasto": 15309,
+    "leads": 2
    }
   ],
   "SCA": [
@@ -5171,6 +5256,11 @@
    {
     "fecha": "2026-11-29",
     "gasto": 11650,
+    "leads": 4
+   },
+   {
+    "fecha": "2026-11-30",
+    "gasto": 13712,
     "leads": 4
    }
   ],
@@ -5314,6 +5404,11 @@
     "fecha": "2026-11-29",
     "gasto": 7618,
     "leads": 2
+   },
+   {
+    "fecha": "2026-11-30",
+    "gasto": 10720,
+    "leads": 4
    }
   ]
  },
