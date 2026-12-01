@@ -132,11 +132,11 @@
           "nota": "Fotos reales de la oficina, el equipo y casas vendidas. Las fichas con fotos propias reciben más clics y más llamadas que las que solo tienen la foto de Street View. Falta que CyM las envíe; M&P las sube el mismo día."
         },
         {
-          "tarea": "Campaña de reseñas (62 → 150 en 90 días, unas 10 por semana)",
+          "tarea": "Campaña de reseñas (partida 62, hoy 63 → 150 en 90 días, unas 10 por semana)",
           "quien": "Ejecutivas",
           "fecha": "25-11",
           "estado": "atrasado",
-          "nota": "Pedir reseña en Google a cada cliente que compra, vende o tasa, con el enlace directo a la ficha. Las reseñas son lo que más pesa para salir en el mapa y lo que más miran ChatGPT y Gemini al recomendar una corredora. Hoy 62 (4,5★); meta 150 en 90 días, unas 10 por semana. Falta que las ejecutivas empiecen a pedirlas."
+          "nota": "Pedir reseña en Google a cada cliente que compra, vende o tasa, con el enlace directo a la ficha. Las reseñas son lo que más pesa para salir en el mapa y lo que más miran ChatGPT y Gemini al recomendar una corredora. Partimos con 62; hoy 63 (4,5★); meta 150 en 90 días, unas 10 por semana. Falta que las ejecutivas empiecen a pedirlas."
         },
         {
           "tarea": "Responder las reseñas de directoriocorredores.cl (3,4 · 13 reseñas)",
@@ -511,7 +511,7 @@
           "quien": "M&P",
           "fecha": "Nov",
           "estado": "terminado",
-          "nota": "Guías publicadas el 13, 17, 20 y 24-11, sin fallas. Las 5 «mejores corredoras» por comuna ahora viven dentro de cada comuna."
+          "nota": "Guías publicadas el 13, 17, 20, 24 y 27-11 y el 1-12, sin fallas. Las 5 «mejores corredoras» por comuna ahora viven dentro de cada comuna."
         },
         {
           "tarea": "Landing «Vender casa sector oriente» con los 10 reels de Ale",
