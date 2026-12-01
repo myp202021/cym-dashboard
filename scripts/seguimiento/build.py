@@ -319,6 +319,17 @@ def main():
     td = tot(dirs)
     kpi['directores'] = dict(gasto=td['gasto'], leads=td['leads'], cpl=td['cpl'])
     kpi['gasto_otros'] = round(sum(r['gasto'] for r in ads if r['tipo'] == 'Marca / otros'))
+    # 1 dic 2026: total de la cuenta (venta + directores + pilotos) con la misma medición, y lo que Meta suma de más si se
+    # cuentan también los resultados secundarios (conversaciones en campañas de formulario y formularios en campañas de WhatsApp)
+    pil = [r for r in ads if r['tipo'] == 'Marca / otros']
+    sec = lambda rs, campo: sum(int(r.get(campo, 0) or 0) for r in rs)
+    form_camps = [r for r in ads if r['tipo'] == 'Formulario propiedades']
+    wa_camps = [r for r in ads if r['tipo'] == 'WhatsApp propiedades']
+    kpi['cuenta'] = dict(venta=kpi['leads'], directores=td['leads'], pilotos=sum(leads(r) for r in pil),
+                         total=kpi['leads'] + td['leads'] + sum(leads(r) for r in pil),
+                         meta_suma=sec(ads, 'conv_wa') + sec(ads, 'leads_form'),
+                         wa_en_formulario=sec(form_camps, 'conv_wa'), form_en_whatsapp=sec(wa_camps, 'leads_form'),
+                         wa_en_directores=sec(dirs, 'conv_wa'))
     dias_prev = calendar.monthrange(y if m > 1 else y - 1, m - 1 if m > 1 else 12)[1]
     tp = tot(venta_prev)
     f = 1 if completo else dias / dias_prev  # mes cerrado: contra el mes anterior completo; mes en curso: mismo ritmo de días

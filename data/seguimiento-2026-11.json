@@ -22,6 +22,16 @@
    "cpl": 970
   },
   "gasto_otros": 84765,
+  "cuenta": {
+   "venta": 425,
+   "directores": 79,
+   "pilotos": 13,
+   "total": 517,
+   "meta_suma": 573,
+   "wa_en_formulario": 34,
+   "form_en_whatsapp": 18,
+   "wa_en_directores": 4
+  },
   "wa_conversaron": 64
  },
  "mes_anterior": {

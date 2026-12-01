@@ -63,6 +63,16 @@ for (const [ym, d] of Object.entries(meses)) {
   if (Math.abs(gDir - (dir.gasto || 0)) > TOL) err(donde, `inversión en directores por comuna suma ${clp(gDir)} y el total de directores es ${clp(dir.gasto || 0)}`)
   const totalPanel = gVenta + gDir + otros
   if (Math.abs(totalPanel - k.gasto_total) > TOL) err(donde, `venta ${clp(gVenta)} + directores ${clp(gDir)} + pilotos/otros ${clp(otros)} = ${clp(totalPanel)}, pero el total de la cuenta (kpi.gasto_total) es ${clp(k.gasto_total)}`)
+  // 1 dic 2026: leads de toda la cuenta = venta + directores + pilotos; lo que Meta suma de más = resultados de otro canal
+  if (k.cuenta) {
+    const cu = k.cuenta, sumaCu = cu.venta + cu.directores + cu.pilotos
+    if (cu.venta !== k.leads) err(donde, `cuenta.venta ${cu.venta} distinto de los leads de venta ${k.leads}`)
+    if (cu.directores !== ((k.directores || {}).leads || 0)) err(donde, `cuenta.directores ${cu.directores} distinto de directores ${(k.directores || {}).leads}`)
+    if (sumaCu !== cu.total) err(donde, `venta ${cu.venta} + directores ${cu.directores} + pilotos ${cu.pilotos} = ${sumaCu}, pero cuenta.total es ${cu.total}`)
+    if (cu.total + cu.wa_en_formulario + cu.form_en_whatsapp + cu.wa_en_directores !== cu.meta_suma) err(donde, `total ${cu.total} + resultados de otro canal no cuadra con lo que suma Meta (${cu.meta_suma})`)
+    const camp = d.por_campana || [], pil = camp.filter(c => c.tipo === 'Marca / otros').reduce((x, c) => x + (c.leads || 0), 0)
+    if (camp.length && pil !== cu.pilotos) err(donde, `las campañas piloto suman ${pil} leads y cuenta.pilotos es ${cu.pilotos}`)
+  }
   if (camp.length && Math.abs(suma(camp, 'gasto') - k.gasto_total) > TOL) err(donde, `las campañas suman ${clp(suma(camp, 'gasto'))} y el total de la cuenta es ${clp(k.gasto_total)}`)
   if (camp.length) {
     const otrosCamp = camp.filter(c => /otros|marca/i.test(c.tipo)).reduce((x, c) => x + c.gasto, 0)
