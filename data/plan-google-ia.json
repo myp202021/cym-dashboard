@@ -197,9 +197,9 @@
         {
           "tarea": "Acceso a Search Console de cympropiedades.cl",
           "quien": "Ofinet",
-          "fecha": "7-12",
-          "estado": "pendiente",
-          "nota": "1-12: M&P creó la propiedad, GA4 (G-JY2EPJLDN0) y Tag Manager (GTM-56PZD3T2) con christopher@ y mandó los códigos a Ofinet; falta que Ofinet los instale para verificar."
+          "fecha": "1-12",
+          "estado": "terminado",
+          "nota": "1-12: Ofinet instaló el Tag Manager GTM-56PZD3T2 (con Google Analytics 4 G-JY2EPJLDN0) y la verificación. M&P verificó la propiedad https://www.cympropiedades.cl/ en Search Console y envió el sitemap (807 páginas descubiertas). Los datos de visitas aparecen en 2 a 3 días."
         },
         {
           "tarea": "Arreglos en línea en cympropiedades.cl",
