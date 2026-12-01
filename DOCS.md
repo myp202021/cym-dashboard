@@ -107,6 +107,12 @@ CyM_Dashboard/
 - CPA: $2.000 — $8.000
 (Meta Ads, sector inmobiliario, zona oriente Santiago)
 
+## Control de cuadre (desde 1-12-2026)
+`scripts/cuadre.mjs` revisa que el panel `/seguimiento` cuadre: venta por comuna + directores + pilotos = total de la cuenta, leads por comuna = total, CPL = gasto/leads, mes anterior presente e igual a su archivo, JS inline de los HTML que compile, plan (`plan-google-ia.json`) con nota, estado terminado/pendiente/atrasado coherente con la fecha y metas iguales al Reporte SEO y GEO (`data/cifras-referencia.json`), y piloto con gasto igual a Meta y CPL = gasto/leads.
+- Corre en GitHub Actions en cada push y PR (`.github/workflows/cuadre.yml`, check «Cuadre panel CyM») y todos los días 09:30.
+- Vercel corre `node scripts/cuadre.mjs --vercel` como `ignoreCommand`: si no cuadra, **no despliega** (queda la versión anterior).
+- Local: `node scripts/cuadre.mjs` (o `--sin-red`). Tras una nueva medición del Reporte SEO y GEO: `node scripts/cuadre-referencia.mjs` y commit de `data/cifras-referencia.json`.
+
 ## Deploy
 
 - **Repo GitHub:** https://github.com/myp202021/cym-dashboard

@@ -33,5 +33,19 @@
       "gasto": 41184
     }
   ],
+  "meta": {
+    "leads": 13,
+    "formularios": 10,
+    "whatsapp": 3,
+    "fuente": "Meta Ads, campaña «PILOTO Reel Ale - Vendedores - Formulario» (seguimiento-2026-11.json): formularios + conversaciones de WhatsApp iniciadas, la medición de siempre"
+  },
+  "planilla": {
+    "leads": 9,
+    "por_reel": {
+      "terreno": 7,
+      "regularizacion": 2
+    },
+    "fuente": "Planillas de Drive de cada reel (/api/piloto-reel): dueños con datos completos, al cierre 28-11"
+  },
   "nota": "Cierre 28-11: $84.765 en 10 días, 9 leads de dueños → $9.418 por lead (compradores en noviembre: $2.939). 7 de 9 vinieron de «Terreno y casa» ($5.883 por lead) y 2 de «Lo no regularizado» ($21.791 por lead). Por plazo: 1 quiere vender lo antes posible, 2 en 3 a 6 meses y 6 solo quieren saber cuánto vale. Siguiente paso: seguimiento a los 9 con la tasación; antes de repetir, medir cuántos llegan a captación y repetir solo «Terreno y casa»."
 }

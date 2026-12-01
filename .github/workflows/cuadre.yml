@@ -1,0 +1,19 @@
+name: Cuadre panel CyM
+# Falla (check rojo) si el panel no cuadra: inversión/leads por comuna vs total, mes anterior, JS que no compila,
+# plan con estados/fechas/notas inválidas o metas distintas al Reporte SEO y GEO, piloto con leads/CPL incoherentes.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 12 * * *' # todos los días 09:30 Chile: revisa también la planilla en vivo del piloto
+jobs:
+  cuadre:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/cuadre.mjs

@@ -1,4 +1,5 @@
 {
+  "ignoreCommand": "node scripts/cuadre.mjs --vercel",
   "buildCommand": "",
   "outputDirectory": ".",
   "framework": null,

@@ -1,0 +1,59 @@
+{
+ "_nota": "Lo genera scripts/cuadre-referencia.mjs desde el Reporte SEO y GEO (no editar a mano). scripts/cuadre.mjs valida las metas de plan-google-ia.json contra estas cifras.",
+ "generado": "2026-12-01T19:30:01.638Z",
+ "reporte": {
+  "mes": "2026-11",
+  "generado": "2026-12-01T17:11:32.486Z",
+  "busquedas": 22,
+  "sin_marca": 21,
+  "top10": 1,
+  "top3_sin_marca": 0,
+  "preguntas_ia": 10,
+  "chatgpt": 2,
+  "gemini": 0,
+  "medicion_ia": "2026-11-20"
+ },
+ "metas": [
+  {
+   "metrica_contiene": "top 10 de Google",
+   "hoy": "1 de 22",
+   "denominador": 22,
+   "fuente": "Reporte SEO y GEO de CyM 2026-11 (generado 2026-12-01)"
+  },
+  {
+   "metrica_contiene": "top 3 de Google",
+   "hoy": "0 de 21",
+   "denominador": 21,
+   "fuente": "Reporte SEO y GEO de CyM 2026-11 (generado 2026-12-01)"
+  },
+  {
+   "metrica_contiene": "ChatGPT y Gemini",
+   "hoy": "2 de 20",
+   "hoy_contiene": [
+    "ChatGPT 2 de 10",
+    "Gemini 0 de 10"
+   ],
+   "denominador": 20,
+   "fecha": "20-11",
+   "fuente": "Reporte SEO y GEO de CyM 2026-11 (generado 2026-12-01)"
+  },
+  {
+   "metrica_contiene": "Reseñas en Google",
+   "hoy": "63",
+   "meta": "150",
+   "fuente": "Reporte SEO y GEO de CyM, pendientes al 2026-12-01"
+  },
+  {
+   "metrica_contiene": "Propiedades en el sitio",
+   "hoy": "804",
+   "fuente": "Reporte SEO y GEO de CyM, pendientes al 2026-12-01"
+  },
+  {
+   "metrica_contiene": "sitemap",
+   "hoy_contiene": [
+    "863"
+   ],
+   "fuente": "Reporte SEO y GEO de CyM, pendientes al 2026-12-01"
+  }
+ ]
+}
