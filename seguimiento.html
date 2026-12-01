@@ -174,12 +174,12 @@ td.rev{background:#fff7d6}
 
   <section class="canal-blq" id="blq-wa"><h2><span class="canal wa">WhatsApp</span> Campañas de WhatsApp</h2>
     <div class="sub">Campañas de venta de propiedades que abren una conversación de WhatsApp con el director (no traen datos: el teléfono queda en el chat). Leads = conversaciones iniciadas</div>
-    <div class="sub" id="wa-dest" style="margin:0 0 8px"></div><div class="kpis k4" id="kpis-wa"></div>
+    <div class="sub" id="wa-dest" style="margin:0 0 8px"></div><div class="kpis" id="kpis-wa"></div>
     <div class="chart" id="chart-wa"></div>
     <div class="tw" id="t-camp-wa"></div>
   </section>
 
-  <section id="sec-comunas"><h2>Comparación por comuna</h2><div class="sub">Formulario y WhatsApp en columnas separadas · haz clic en una comuna para filtrar todo el panel</div><div class="tw" id="t-comuna"></div></section>
+  <section id="sec-comunas"><h2>Comparación por comuna</h2><div class="sub">Formulario y WhatsApp en columnas separadas · <b>lead real</b> = formulario + WhatsApp con 2º mensaje (Meta cuenta como conversación a quien solo abre el chat) · haz clic en una comuna para filtrar todo el panel</div><div class="tw" id="t-comuna"></div></section>
 
   <section><h2>Por código de propiedad</h2><div class="sub" id="sub-codigo">Campañas de venta · en rojo los códigos con gasto y sin leads</div>
     <div class="tabs" id="f-canal-cod"></div><div class="tw" id="t-codigo"></div>
@@ -381,7 +381,11 @@ function render(){
     $(idK).innerHTML=[
       ['Gasto',clp(kk.gasto),pm?`${comp}: ${clp(pm.gasto)}`+delta(kk.gasto,pm.gasto):`sin base comparable en ${P.nombre}`],
       [unidad,num(kk.leads),pm?`${comp}: ${num(pm.leads)}`+delta(kk.leads,pm.leads):'—'],
-      ['Costo por lead',clp(kk.cpl),pm&&pm.cpl?`${P.nombre}: ${clp(pm.cpl)}`+delta(kk.cpl,pm.cpl,true):'—'],
+      ...(cn==='WhatsApp'?(()=>{const W=D.wa_conversaron||{},WA=(window.DANT&&DANT.wa_conversaron)||{},sm=o=>todas?Object.values(o).reduce((a,b)=>a+b,0):(o[C]||0),w2=sm(W),wa2=sm(WA),ga=pm?pm.gasto:null;
+        return [['Conversaron (2º mensaje)',num(w2),`de ${num(kk.leads)} iniciadas`+(window.DANT&&DANT.wa_conversaron?` · ${P.nombre}: ${num(wa2)}`+delta(w2,wa2):'')],
+                ['Costo por conversación real',w2?clp(kk.gasto/w2):'—',ga&&wa2?`${P.nombre}: ${clp(ga/wa2)}`+delta(kk.gasto/w2,ga/wa2,true):'gasto ÷ conversaron'],
+                ['Costo por conversación iniciada',clp(kk.cpl),'cómo lo informa Meta']]})()
+        :[['Costo por lead',clp(kk.cpl),pm&&pm.cpl?`${P.nombre}: ${clp(pm.cpl)}`+delta(kk.cpl,pm.cpl,true):'—']]),
       ['Clics',num(kk.clics),`${num(kk.impresiones)} impresiones`]
     ].map(([l,v,sub])=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${sub}</div></div>`).join('');
     const se=c&&c.serie[todas?'Todas':C];if(se&&se.length)chart(se,idCh);else $(idCh).innerHTML='';
@@ -400,12 +404,13 @@ function render(){
   $('sec-comunas').style.display=todas?'':'none';
   if(todas){
     const F=(CN.Formulario||{}).por_comuna||{},W=(CN.WhatsApp||{}).por_comuna||{};
-    const rows=coms.map(c=>({comuna:c,fg:(F[c]||{}).gasto||0,fl:(F[c]||{}).leads||0,fc:(F[c]||{}).cpl,wg:(W[c]||{}).gasto||0,wl:(W[c]||{}).leads||0,wc:(W[c]||{}).cpl,o:-ordCom(c)}));
+    const rows=coms.map(c=>({comuna:c,fg:(F[c]||{}).gasto||0,fl:(F[c]||{}).leads||0,fc:(F[c]||{}).cpl,wg:(W[c]||{}).gasto||0,wl:(W[c]||{}).leads||0,wc:(W[c]||{}).cpl,w2:(D.wa_conversaron||{})[c]||0,o:-ordCom(c)})).map(r=>({...r,wr:r.w2?r.wg/r.w2:null,re:r.fl+r.w2,cre:(r.fl+r.w2)?(r.fg+r.wg)/(r.fl+r.w2):null}));
+    const T2=Object.values(D.wa_conversaron||{}).reduce((a,b)=>a+b,0);
     const tf=(CN.Formulario||{}).total||{},tw=(CN.WhatsApp||{}).total||{};
     tabla($('t-comuna'),[{k:'o',t:'Comuna',n:1,f:r=>`<a data-c="${esc(r.comuna)}">${esc(r.comuna)}</a>`},
       {k:'fg',t:'Formulario · gasto',f:r=>clp(r.fg),bar:'g'},{k:'fl',t:'Formulario · leads',bar:1},{k:'fc',t:'Formulario · CPL',f:r=>pill(r.fc,r.fl,r.fg,tf.cpl||1)},
-      {k:'wg',t:'WhatsApp · gasto',f:r=>clp(r.wg),bar:'g'},{k:'wl',t:'WhatsApp · conv.',bar:1},{k:'wc',t:'WhatsApp · CPL',f:r=>pill(r.wc,r.wl,r.wg,tw.cpl||1)}],
-      rows,{sort:'o',total:{o:'Total',fg:clp(tf.gasto||0),fl:num(tf.leads||0),fc:clp(tf.cpl),wg:clp(tw.gasto||0),wl:num(tw.leads||0),wc:clp(tw.cpl)}});
+      {k:'wg',t:'WhatsApp · gasto',f:r=>clp(r.wg),bar:'g'},{k:'wl',t:'WhatsApp · iniciadas (Meta)',bar:1},{k:'w2',t:'WhatsApp · conversaron',bar:1},{k:'wr',t:'WhatsApp · costo real',f:r=>r.wr==null?'—':clp(r.wr)},{k:'re',t:'<b>Leads reales</b>',f:r=>'<b>'+num(r.re)+'</b>'},{k:'cre',t:'<b>Costo por lead real</b>',f:r=>r.cre==null?'—':'<b>'+clp(r.cre)+'</b>'}],
+      rows,{sort:'o',total:{o:'Total',fg:clp(tf.gasto||0),fl:num(tf.leads||0),fc:clp(tf.cpl),wg:clp(tw.gasto||0),wl:num(tw.leads||0),w2:num(T2),wr:T2?clp((tw.gasto||0)/T2):'—',re:num((tf.leads||0)+T2),cre:((tf.leads||0)+T2)?clp(((tf.gasto||0)+(tw.gasto||0))/((tf.leads||0)+T2)):'—'}});
     $('t-comuna').onclick=e=>{const a=e.target.closest('[data-c]');if(a){PCOM=a.dataset.c;render();window.__formPinta&&window.__formPinta();scrollTo({top:0,behavior:'smooth'})}};
   }
   // Códigos: siempre de la comuna elegida, separados por canal
