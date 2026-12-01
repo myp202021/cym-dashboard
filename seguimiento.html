@@ -159,6 +159,7 @@ td.rev{background:#fff7d6}
   <div id="v-seg">
   <div class="periodo" id="periodo">Cargando…</div>
   <div class="comsel"><b>Comuna</b><div class="tabs" id="f-pag"></div></div>
+  <section id="vs-ant" style="margin:0 0 14px"></section>
   <div class="sub" id="canal-hoy" style="margin:0 0 8px"></div>
   <div id="nota-canal"></div>
   <div class="alerta-wrap" id="alerta"></div>
@@ -356,7 +357,7 @@ function render(){
   const P=D.mes_anterior||{nombre:'mes anterior'},CN=D.canales||{};
   const coms=[...new Set(D.por_comuna.map(c=>c.comuna).concat((D.directores_por_comuna||[]).filter(r=>r.gasto>0).map(r=>r.comuna)))].filter(c=>c!==SIN).sort((a,b)=>ordCom(a)-ordCom(b));
   if(PCOM!=='Todas'&&!coms.includes(PCOM))PCOM='Todas';
-  const C=PCOM,todas=C==='Todas',enC=r=>todas||r.comuna===C;
+  const C=PCOM,todas=C==='Todas',enC=r=>todas||r.comuna===C;vsAnterior(C);
   $('f-pag').innerHTML=['Todas',...coms].map(c=>`<button class="${c===C?'on':''}" data-c="${c}">${c==='Todas'?'Todas las comunas':c}</button>`).join('');
   $('f-pag').querySelectorAll('button').forEach(b=>b.onclick=()=>{PCOM=b.dataset.c;render();window.__formPinta&&window.__formPinta()});
   $('periodo').innerHTML=`<b>${D.titulo}</b> · <b>${todas?'Todas las comunas':esc(C)}</b> · del ${fl(D.desde)} al ${fl(D.hasta)} · actualizado ${new Date(D.generado).toLocaleString('es-CL',{dateStyle:'medium',timeStyle:'short'})}`;
@@ -614,7 +615,21 @@ async function detalleVit(){
     rs.map(x=>`<tr><td class="n">${esc(x.nombre)}</td><td style="text-align:left" class="${x.estado==='Con contacto'?'est-con':'est-sin'}">${x.estado==='Con contacto'?'Con teléfono':'Sin teléfono'}</td><td style="text-align:left" class="${x.revisar?'rev':''}">${esc(x.celular)||'—'}</td><td>${esc(x.codigo)||'—'}</td><td style="text-align:left">${esc(x.tipo||'Sin dato')}</td></tr>`).join('')+'</tbody></table></div>':'<div class="sub">Sin contactos orgánicos de Vitacura este mes.</div>';
 }
 
-async function carga(mes){window.ORG_ACUM=false;D=await fetch(`/data/seguimiento-${mes}.json?v=${Date.now()}`).then(r=>r.json());render()}
+async function carga(mes){window.ORG_ACUM=false;D=await fetch(`/data/seguimiento-${mes}.json?v=${Date.now()}`).then(r=>r.json());
+  // 1 dic 2026 (Christopher): siempre comparar con el mes anterior
+  const [y,m]=mes.split('-').map(Number),pm=m===1?`${y-1}-12`:`${y}-${String(m-1).padStart(2,'0')}`;
+  window.DANT=await fetch(`/data/seguimiento-${pm}.json?v=${Date.now()}`).then(r=>r.ok?r.json():null).catch(()=>null);render()}
+function vsAnterior(C){const el=document.getElementById('vs-ant');if(!el)return;const A=window.DANT;
+  if(!A){el.innerHTML='';return}
+  const todas=C==='Todas',f=(X)=>{const pc=(X.por_comuna||[]).filter(r=>todas||r.comuna===C),dc=(X.directores_por_comuna||[]).filter(r=>todas||r.comuna===C),su=(a,k)=>a.reduce((x,r)=>x+(+r[k]||0),0);
+    const g=todas?X.kpi.gasto:su(pc,'gasto'),l=todas?X.kpi.leads:su(pc,'leads'),cl=todas?X.kpi.clics:su(pc,'clics'),im=todas?X.kpi.impresiones:su(pc,'impresiones');
+    const dg=todas?(X.kpi.directores||{}).gasto||0:su(dc,'gasto'),dl=todas?(X.kpi.directores||{}).leads||0:su(dc,'leads');
+    return {g,l,cpl:l?g/l:null,cl,im,ctr:im?cl/im*100:null,wa:todas?X.kpi.conv_wa:su(pc,'conv_wa'),fo:todas?X.kpi.leads_form:su(pc,'leads_form'),dg,dl,dcpl:dl?dg/dl:null}};
+  const a=f(A),b=f(D),$p=v=>v==null?'—':'$'+Math.round(v).toLocaleString('es-CL'),n=v=>v==null?'—':Math.round(v).toLocaleString('es-CL');
+  const va=(x,y,inv)=>{if(x==null||y==null||!x)return '<td>—</td>';const v=(y/x-1)*100,bien=inv?v<0:v>0;return `<td style="font-weight:700;color:${Math.abs(v)<0.5?'#555':bien?'#15803d':'#b91c1c'}">${v>0?'+':''}${v.toFixed(0)}%</td>`};
+  const NA=(A.mes_anterior&&D.mes_anterior?D.mes_anterior.nombre:'Mes anterior'),NB=(D.titulo||'Este mes').replace(/ 20\d\d/,'');
+  const F=[['Inversión',$p(a.g),$p(b.g),va(a.g,b.g)],['Leads',n(a.l),n(b.l),va(a.l,b.l)],['Costo por lead',$p(a.cpl),$p(b.cpl),va(a.cpl,b.cpl,1)],['  · WhatsApp',n(a.wa),n(b.wa),va(a.wa,b.wa)],['  · Formulario',n(a.fo),n(b.fo),va(a.fo,b.fo)],['Clics',n(a.cl),n(b.cl),va(a.cl,b.cl)],['Impresiones',n(a.im),n(b.im),va(a.im,b.im)],['CTR',a.ctr==null?'—':a.ctr.toFixed(2)+'%',b.ctr==null?'—':b.ctr.toFixed(2)+'%',va(a.ctr,b.ctr)],['Directores: inversión',$p(a.dg),$p(b.dg),va(a.dg,b.dg)],['Directores: leads',n(a.dl),n(b.dl),va(a.dl,b.dl)],['Directores: costo por lead',$p(a.dcpl),$p(b.dcpl),va(a.dcpl,b.dcpl,1)]];
+  el.innerHTML=`<h2>${NB} contra ${NA}${todas?'':' · '+C}</h2><div class="sub">Verde = mejora, rojo = empeora. Costo por lead: bajar es mejorar.${D.completo===false?' Ojo: el mes en curso va parcial.':''}</div><div class="tw"><table><thead><tr><th>Indicador</th><th>${NA}</th><th>${NB}</th><th>Variación</th></tr></thead><tbody>${F.map(r=>`<tr><td class="n">${r[0]}</td><td>${r[1]}</td><td><b>${r[2]}</b></td>${r[3]}</tr>`).join('')}</tbody></table></div>`}
 (async()=>{const idx=await fetch('/data/seguimiento-index.json?v='+Date.now()).then(r=>r.json());IDX=idx;const q=new URLSearchParams(location.search).get('mes');
 $('mes').innerHTML=idx.map(i=>`<option value="${i.mes}">${i.titulo}</option>`).join('');const m=q&&idx.some(i=>i.mes===q)?q:idx[0].mes;$('mes').value=m;
 const pinta=v=>{$('meses').innerHTML='<span>Mes:</span>'+idx.map(i=>`<a href="?mes=${i.mes}" data-m="${i.mes}" class="${i.mes===v?'on':''}">${i.titulo.replace(' 2026','')}${i.completo===false?'<small>en curso</small>':''}</a>`).join('');[...document.querySelectorAll('#meses a')].forEach(a=>a.onclick=e=>{e.preventDefault();cambia(a.dataset.m)})};
