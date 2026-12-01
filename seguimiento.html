@@ -74,7 +74,7 @@ tr.cero td{background:rgba(220,38,38,.05)}
 .org-row .t small{display:block;font-size:11px;color:var(--gris);font-weight:600}
 .org-row .codes{grid-column:2/4;font-size:11px;color:var(--gris);margin-top:-4px}
 @media(max-width:560px){.org-row{grid-template-columns:100px 1fr 56px}.kpi .v{font-size:22px}}
-footer{font-size:11px;color:var(--gris2);margin-top:22px;text-align:center}
+footer{font-size:11px;color:var(--gris);margin-top:22px;text-align:center}
 .tabs{display:flex;gap:6px;margin:0 0 10px 14px;flex-wrap:wrap}
 .tabs button{font-family:inherit;font-size:12px;font-weight:700;border:1px solid var(--linea);background:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;color:var(--gris)}
 .tabs button.on{background:var(--negro);color:#fff;border-color:var(--negro)}
@@ -106,7 +106,7 @@ footer{font-size:11px;color:var(--gris2);margin-top:22px;text-align:center}
 .proy p{font-size:13px;color:#374151;font-weight:500}
 .proy ul{font-size:13px;color:#374151;padding-left:18px;font-weight:500}
 .proy ul li{margin:2px 0}
-.estado{align-self:flex-start;font-size:11px;font-weight:800;border-radius:999px;padding:4px 10px;background:var(--ambar-s);color:var(--ambar)}
+.estado{align-self:flex-start;font-size:11px;font-weight:800;border-radius:999px;padding:4px 10px;background:var(--ambar-s);color:#b45309}
 .estado.ok{background:var(--verde-s);color:var(--verde)}
 .proy .ir{margin-top:auto;align-self:flex-start;background:var(--negro);color:#fff;text-decoration:none;font-weight:800;font-size:13px;border-radius:10px;padding:10px 16px}
 .proy .ir:hover{background:var(--rosa)}
@@ -339,7 +339,7 @@ function chart(serie,id='chart'){
   const W=1100,H=260,L=56,R=40,T=16,B=34,w=W-L-R,h=H-T-B,n=serie.length;
   const mg=Math.max(...serie.map(s=>s.gasto))*1.15||1,ml=Math.max(...serie.map(s=>s.leads))*1.25||1,bw=w/n;
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gasto y leads por día">`;
-  for(let i=0;i<=4;i++){const y=T+h-h*i/4;s+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#eee"/><text x="${L-8}" y="${y+4}" font-size="11" text-anchor="end" fill="#9ca3af">${clp(mg*i/4/1000).replace('$','$')}k</text><text x="${W-R+8}" y="${y+4}" font-size="11" fill="#eb3d60">${Math.round(ml*i/4)}</text>`}
+  for(let i=0;i<=4;i++){const y=T+h-h*i/4;s+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#eee"/><text x="${L-8}" y="${y+4}" font-size="11" text-anchor="end" fill="#6b7280">${clp(mg*i/4/1000).replace('$','$')}k</text><text x="${W-R+8}" y="${y+4}" font-size="11" fill="#eb3d60">${Math.round(ml*i/4)}</text>`}
   serie.forEach((d,i)=>{const bh=d.gasto/mg*h,x=L+i*bw+bw*.18;s+=`<rect x="${x}" y="${T+h-bh}" width="${bw*.64}" height="${bh}" rx="4" fill="#111" opacity=".82"><title>${fcorta(d.fecha)}: ${clp(d.gasto)} · ${d.leads} leads</title></rect><text x="${L+i*bw+bw/2}" y="${H-12}" font-size="11" text-anchor="middle" fill="#6b7280">${fcorta(d.fecha)}</text>`});
   const pts=serie.map((d,i)=>[L+i*bw+bw/2,T+h-d.leads/ml*h]);
   s+=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#eb3d60" stroke-width="3" stroke-linejoin="round"/>`;
@@ -438,7 +438,7 @@ function resumen(idx){
   $('res-kpis').innerHTML=[['Gasto meses cerrados',clp(tg),`${N(cerr[0])}–${N(cerr.at(-1))}`],['Leads meses cerrados',num(tl),`${num(tl/cerr.length)} promedio al mes`],['CPL meses cerrados',clp(tg/tl),'gasto / leads'],['Mejor CPL',clp(best.cpl),N(best)]].map(([l,v,s],i)=>`<div class="kpi ${i===1?'dest':''}"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('');
   const W=1100,H=280,L=64,R=48,T=22,B=40,w=W-L-R,h=H-T-B,n=m.length,bw=w/n,mg=Math.max(...m.map(x=>x.gasto))*1.15,ml=Math.max(...m.map(x=>x.leads))*1.25;
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gasto y leads por mes">`;
-  for(let i=0;i<=4;i++){const y=T+h-h*i/4;s+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#eee"/><text x="${L-8}" y="${y+4}" font-size="11" text-anchor="end" fill="#9ca3af">${clp(mg*i/4/1000)}k</text><text x="${W-R+8}" y="${y+4}" font-size="11" fill="#eb3d60">${Math.round(ml*i/4)}</text>`}
+  for(let i=0;i<=4;i++){const y=T+h-h*i/4;s+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#eee"/><text x="${L-8}" y="${y+4}" font-size="11" text-anchor="end" fill="#6b7280">${clp(mg*i/4/1000)}k</text><text x="${W-R+8}" y="${y+4}" font-size="11" fill="#eb3d60">${Math.round(ml*i/4)}</text>`}
   m.forEach((x,i)=>{const bh=x.gasto/mg*h,bx=L+i*bw+bw*.22;s+=`<rect x="${bx}" y="${T+h-bh}" width="${bw*.56}" height="${bh}" rx="6" fill="#111" opacity="${x.completo?.82:.35}"><title>${x.titulo}: ${clp(x.gasto)} · ${x.leads} leads · CPL ${clp(x.cpl)}</title></rect><text x="${L+i*bw+bw/2}" y="${bh>40?T+h-12:T+h-bh-8}" font-size="12" font-weight="800" text-anchor="middle" fill="${bh>40?'#fff':'#111'}">${clp(x.gasto/1000)}k</text><text x="${L+i*bw+bw/2}" y="${H-16}" font-size="12" font-weight="700" text-anchor="middle" fill="#374151">${N(x)}${x.completo?'':' (parcial)'}</text>`});
   const pts=m.map((x,i)=>[L+i*bw+bw/2,T+h-x.leads/ml*h]);
   s+=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#eb3d60" stroke-width="3" stroke-linejoin="round"/>`;
@@ -592,7 +592,7 @@ async function vitacura(){
   ].map(([l,v,s,d])=>`<div class="kpi ${d?'dest':''}"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('');
   const m=VIT_HIST.filter(x=>x.c),W=1100,H=260,L=56,R=24,T=26,B=40,w=W-L-R,h=H-T-B,n=Math.max(1,m.length),bw=w/n,mx=Math.max(1,...m.map(x=>x.c.total))*1.15;
   let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Orgánico Vitacura mes a mes">`;
-  for(let i=0;i<=4;i++){const y=T+h-h*i/4;s+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#eee"/><text x="${L-8}" y="${y+4}" font-size="11" text-anchor="end" fill="#9ca3af">${Math.round(mx*i/4)}</text>`}
+  for(let i=0;i<=4;i++){const y=T+h-h*i/4;s+=`<line x1="${L}" x2="${W-R}" y1="${y}" y2="${y}" stroke="#eee"/><text x="${L-8}" y="${y+4}" font-size="11" text-anchor="end" fill="#6b7280">${Math.round(mx*i/4)}</text>`}
   m.forEach((x,i)=>{const hc=x.c.con_contacto/mx*h,hs=x.c.sin_contacto/mx*h,bx=L+i*bw+bw*.28,ww=bw*.44;
     s+=`<rect x="${bx}" y="${T+h-hc}" width="${ww}" height="${hc}" fill="#16a34a"><title>${x.t}: ${x.c.con_contacto} contactados</title></rect><rect x="${bx}" y="${T+h-hc-hs}" width="${ww}" height="${hs}" fill="#ef4444" opacity=".55"><title>${x.t}: ${x.c.sin_contacto} sin teléfono</title></rect>`+
     `<text x="${L+i*bw+bw/2}" y="${T+h-hc-hs-8}" font-size="13" font-weight="800" text-anchor="middle" fill="#111">${x.c.total}</text><text x="${L+i*bw+bw/2}" y="${H-16}" font-size="12" font-weight="700" text-anchor="middle" fill="#374151">${x.t}${x.completo?'':' (parcial)'}</text>`});
