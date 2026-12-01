@@ -1,595 +1,595 @@
 {
- "actualizado": "2026-11-30",
- "fuente": "Manual Google e IA CyM y Manual de redes CyM (plan de 90 días, 23-11-2026 al 17-02-2027)",
- "quien": {
-  "M&P": "Muller y Pérez (cympropiedadeschile.cl, Google Ads, ficha y Bing)",
-  "Ale": "Alejandro Ceballos",
-  "Claude de Ale": "Claude desde el Mac de Alejandro",
-  "Ofinet": "Desarrollador de cympropiedades.cl",
-  "Ejecutivas": "Ejecutivas y directores"
- },
- "metas": [
-  {
-   "metrica": "Contactos orgánicos con teléfono (Instagram y Facebook)",
-   "hoy": "159 en noviembre, de 293 contactos",
-   "meta": "150 al mes",
-   "fecha": "29-11"
+  "actualizado": "2026-12-01",
+  "fuente": "Manual Google e IA CyM y Manual de redes CyM (plan de 90 días, 23-11-2026 al 17-02-2027)",
+  "quien": {
+    "M&P": "Muller y Pérez (cympropiedadeschile.cl, Google Ads, ficha y Bing)",
+    "Ale": "Alejandro Ceballos",
+    "Claude de Ale": "Claude desde el Mac de Alejandro",
+    "Ofinet": "Desarrollador de cympropiedades.cl",
+    "Ejecutivas": "Ejecutivas y directores"
   },
-  {
-   "metrica": "Búsquedas clave con CyM en el top 10 de Google",
-   "hoy": "1 de 24",
-   "meta": "12 de 24",
-   "fecha": "20-11"
-  },
-  {
-   "metrica": "Búsquedas de vendedor con CyM en el top 3",
-   "hoy": "0 de 16",
-   "meta": "16 de 16",
-   "fecha": "20-11"
-  },
-  {
-   "metrica": "Preguntas de IA donde aparece CyM",
-   "hoy": "0 de 69",
-   "meta": "23 de 69",
-   "fecha": "20-11"
-  },
-  {
-   "metrica": "Páginas de cympropiedadeschile.cl en Google (sitemap)",
-   "hoy": "868 enviadas",
-   "meta": "Todas indexadas",
-   "fecha": "24-11"
-  },
-  {
-   "metrica": "Reseñas en Google",
-   "hoy": "62 · 4,5★",
-   "meta": "150",
-   "fecha": "17-11"
-  },
-  {
-   "metrica": "Propiedades en el sitio nuevo",
-   "hoy": "814",
-   "meta": "Todas las publicadas",
-   "fecha": "24-11"
-  },
-  {
-   "metrica": "Seguidores en LinkedIn",
-   "hoy": "—",
-   "meta": "1.000",
-   "fecha": ""
-  },
-  {
-   "metrica": "Shorts en YouTube",
-   "hoy": "10",
-   "meta": "12",
-   "fecha": "24-11"
-  }
- ],
- "frentes": [
-  {
-   "nombre": "Semana 1 · 23 al 27-11 · Abrir la puerta a Google, Bing y la IA",
-   "tareas": [
+  "metas": [
     {
-     "tarea": "Ficha de Google: posteos semanales",
-     "quien": "M&P",
-     "fecha": "17-11",
-     "estado": "terminado",
-     "nota": "Posteos publicados el 13 y el 17-11."
+      "metrica": "Contactos orgánicos con teléfono (Instagram y Facebook)",
+      "hoy": "159 en noviembre, de 293 contactos",
+      "meta": "150 al mes",
+      "fecha": "29-11"
     },
     {
-     "tarea": "Medición de ChatGPT y Gemini en el reporte",
-     "quien": "M&P",
-     "fecha": "20-11",
-     "estado": "terminado",
-     "nota": "En mulleryperez.cl/cym: ChatGPT 2 de 10, Gemini 0 de 10 (20-11)."
+      "metrica": "Búsquedas clave con CyM en el top 10 de Google",
+      "hoy": "1 de 24",
+      "meta": "12 de 24",
+      "fecha": "20-11"
     },
     {
-     "tarea": "Confirmar quién maneja cada sitio",
-     "quien": "Ale + M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "cympropiedadeschile.cl lo maneja M&P (Vercel y repositorio). cympropiedades.cl lo maneja Ofinet, que no da acceso a terceros: los cambios se piden por correo."
+      "metrica": "Búsquedas de vendedor con CyM en el top 3",
+      "hoy": "0 de 16",
+      "meta": "16 de 16",
+      "fecha": "20-11"
     },
     {
-     "tarea": "Correo de arreglos a Ofinet (robots, sitemap, títulos, schema, Search Console, gracias por comuna)",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "Enviado a Kharem Suárez con copia a Ale, Javier, Rayen y Camila."
+      "metrica": "Preguntas de IA donde aparece CyM",
+      "hoy": "0 de 69",
+      "meta": "23 de 69",
+      "fecha": "20-11"
     },
     {
-     "tarea": "Bing Webmaster e IndexNow en cympropiedadeschile.cl",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "Verificado en Bing (13-11); IndexNow con 868 URL (24-11) y aviso de las 54 páginas actualizadas."
+      "metrica": "Páginas de cympropiedadeschile.cl en Google (sitemap)",
+      "hoy": "868 enviadas",
+      "meta": "Todas indexadas",
+      "fecha": "24-11"
     },
     {
-     "tarea": "Perfiles en toppropiedades.cl, 2x3.cl y chilepropiedades.cl",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "24-11, publicados por M&P: toppropiedades.cl/corredora/3618 (nombre, dirección, descripción, logo, Instagram y sitio; gratis 1 año, luego $99.990/año: cancelar o renovar antes del 24-11-2027) · 2x3.cl/profesional/cym-propiedades (perfil, fotos y descripción; solo venta, sin precios publicados; 2x3 cobra saldo por cada cliente que llega, no cargamos nada; queda noindex hasta verificar identidad con carnet de Ale) · chilepropiedades.cl: cuenta CyM validada (1 aviso gratis; sincronizar la cartera exige plan desde $3.990/mes tras 3 meses de prueba). Pagados evaluados, no por ahora: comparacorredores.cl (UF 1,20+IVA/mes + 0,8%+IVA por venta), Trovit/Mitula/Nestoria (hoy vía Proppit, con demo comercial). mercantil.com: sin opción gratis clara."
+      "metrica": "Reseñas en Google",
+      "hoy": "62 · 4,5★",
+      "meta": "150",
+      "fecha": "17-11"
     },
     {
-     "tarea": "Cuenta de registro de CyM para directorios",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "christopher+cym@mulleryperez.cl (llega al correo de Christopher). Claves en el llavero: «MyP · CyM directorios · <sitio>». 2x3.cl no acepta el +, ahí se usó contacto@mulleryperez.cl."
+      "metrica": "Propiedades en el sitio nuevo",
+      "hoy": "814",
+      "meta": "Todas las publicadas",
+      "fecha": "24-11"
     },
     {
-     "tarea": "Avance y revisión técnica del 24-11 en este panel",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "Esta pestaña."
+      "metrica": "Seguidores en LinkedIn",
+      "hoy": "—",
+      "meta": "1.000",
+      "fecha": ""
     },
     {
-     "tarea": "Ficha de Google: 10 fotos reales de la oficina y del equipo",
-     "quien": "Ale",
-     "fecha": "24-11",
-     "estado": "pendiente",
-     "nota": "Las fotos las envía CyM."
-    },
-    {
-     "tarea": "Campaña de reseñas (62 → 150 en 90 días, unas 10 por semana)",
-     "quien": "Ejecutivas",
-     "fecha": "25-11",
-     "estado": "pendiente",
-     "nota": ""
-    },
-    {
-     "tarea": "Responder las reseñas de directoriocorredores.cl (3,4 · 13 reseñas)",
-     "quien": "Ale",
-     "fecha": "25-11",
-     "estado": "pendiente",
-     "nota": "24-11: el dominio directoriocorredores.cl no existe (sin DNS). Confirmar con Ale en qué sitio están las 13 reseñas antes de reclamar."
-    },
-    {
-     "tarea": "Ofinet confirma qué arreglos entran en la entrega",
-     "quien": "Ofinet",
-     "fecha": "26-11",
-     "estado": "pendiente",
-     "nota": "Sin respuesta al 30-11. M&P insiste."
-    },
-    {
-     "tarea": "Arreglar medir.py (contar cympropiedadeschile.cl y LinkedIn)",
-     "quien": "Claude de Ale",
-     "fecha": "26-11",
-     "estado": "pendiente",
-     "nota": ""
-    },
-    {
-     "tarea": "Carnet de Ale para verificar 2x3.cl (hoy oculto para Google)",
-     "quien": "Ale",
-     "fecha": "26-11",
-     "estado": "pendiente",
-     "nota": ""
-    },
-    {
-     "tarea": "Confirmar dónde están las 13 reseñas que cita Perplexity («directoriocorredores.cl»)",
-     "quien": "Ale",
-     "fecha": "26-11",
-     "estado": "pendiente",
-     "nota": "Ese dominio no existe."
-    },
-    {
-     "tarea": "Revisar robots.txt y títulos del sitio antiguo",
-     "quien": "M&P",
-     "fecha": "27-11",
-     "estado": "terminado",
-     "nota": "Revisado 24-11 (cympropiedades.cl, lo maneja Ofinet): 1) robots.txt bloquea las fichas (/property.asp) a Bing, OAI-SearchBot (ChatGPT) y a todos los demás bots (GPTBot, ClaudeBot, Perplexity), que solo pueden ver la portada, con crawl-delay de 120 s; Google sí entra. 2) No declara sitemap (la línea está comentada y apunta a gestionypropiedad.cl, otro sitio). 3) sitemap.xml tiene 5 URL de 2019 y ninguna ficha. 4) Todas las fichas tienen el mismo título «CyM Propiedades - Corretaje de Propiedades» y la misma descripción. 5) Sin datos estructurados (schema). Pedido a Ofinet: permitir /property.asp a todos los bots, declarar un sitemap con las fichas y título por ficha (tipo + comuna + código). Va en el correo de arreglos al desarrollador."
-    },
-    {
-     "tarea": "Ficha de Google: posteo de esta semana",
-     "quien": "M&P",
-     "fecha": "30-11",
-     "estado": "terminado",
-     "nota": "Publicado el 30-11: «¿Cuánto demora vender una casa en el sector oriente?», con botón a la guía de plazo de venta."
-    },
-    {
-     "tarea": "Informe de cierre de la semana 1",
-     "quien": "M&P",
-     "fecha": "30-11",
-     "estado": "terminado",
-     "nota": "Redactado el 30-11 (Google 23 al 29-11: 553 apariciones, 6 clics, posición 8,2; orgánico de noviembre 159 con teléfono; robots de cympropiedades.cl sin cambios; Ofinet sin respuesta). Queda en borradores para enviarlo a Ale."
-    },
-    {
-     "tarea": "Acceso a Search Console de cympropiedades.cl",
-     "quien": "Ofinet",
-     "fecha": "7-12",
-     "estado": "pendiente",
-     "nota": "Pedido a Ofinet el 24-11: agregar a christopher@mulleryperez.cl como propietario o verificar el dominio."
-    },
-    {
-     "tarea": "Arreglos en línea en cympropiedades.cl",
-     "quien": "Ofinet",
-     "fecha": "7-12",
-     "estado": "pendiente",
-     "nota": "Entrega comprometida por Ofinet para el 7-12."
-    },
-    {
-     "tarea": "Códigos de conversión por comuna a Ofinet",
-     "quien": "Camila (M&P)",
-     "fecha": "7-12",
-     "estado": "pendiente",
-     "nota": "Camila envía a Ofinet los códigos de Google y Meta para cada página de gracias."
-    },
-    {
-     "tarea": "Bing Webmaster en cympropiedades.cl",
-     "quien": "Ofinet + M&P",
-     "fecha": "7-12",
-     "estado": "pendiente",
-     "nota": "Depende de Ofinet (verificación del dominio)."
+      "metrica": "Shorts en YouTube",
+      "hoy": "10",
+      "meta": "12",
+      "fecha": "24-11"
     }
-   ]
-  },
-  {
-   "nombre": "Semana 2 · 30-11 al 4-12 · Contenido que la IA pueda citar",
-   "tareas": [
+  ],
+  "frentes": [
     {
-     "tarea": "Página «Datos del mercado oriente»",
-     "quien": "M&P + Ale",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "Adelantado. En línea en /datos-mercado-oriente: precio pedido mediano, rango central, m² y dormitorios por zona y tipo (8 segmentos, 798 avisos), con datos estructurados Dataset. Se actualiza sola cada día. Sin UF/m² hasta que Ale decida. Indexación pedida en Search Console."
+      "nombre": "Semana 1 · 23 al 27-11 · Abrir la puerta a Google, Bing y la IA",
+      "tareas": [
+        {
+          "tarea": "Ficha de Google: posteos semanales",
+          "quien": "M&P",
+          "fecha": "17-11",
+          "estado": "terminado",
+          "nota": "Posteos publicados el 13 y el 17-11."
+        },
+        {
+          "tarea": "Medición de ChatGPT y Gemini en el reporte",
+          "quien": "M&P",
+          "fecha": "20-11",
+          "estado": "terminado",
+          "nota": "En mulleryperez.cl/cym: ChatGPT 2 de 10, Gemini 0 de 10 (20-11)."
+        },
+        {
+          "tarea": "Confirmar quién maneja cada sitio",
+          "quien": "Ale + M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "cympropiedadeschile.cl lo maneja M&P (Vercel y repositorio). cympropiedades.cl lo maneja Ofinet, que no da acceso a terceros: los cambios se piden por correo."
+        },
+        {
+          "tarea": "Correo de arreglos a Ofinet (robots, sitemap, títulos, schema, Search Console, gracias por comuna)",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "Enviado a Kharem Suárez con copia a Ale, Javier, Rayen y Camila."
+        },
+        {
+          "tarea": "Bing Webmaster e IndexNow en cympropiedadeschile.cl",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "Verificado en Bing (13-11); IndexNow con 868 URL (24-11) y aviso de las 54 páginas actualizadas."
+        },
+        {
+          "tarea": "Perfiles en toppropiedades.cl, 2x3.cl y chilepropiedades.cl",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "24-11, publicados por M&P: toppropiedades.cl/corredora/3618 (nombre, dirección, descripción, logo, Instagram y sitio; gratis 1 año, luego $99.990/año: cancelar o renovar antes del 24-11-2027) · 2x3.cl/profesional/cym-propiedades (perfil, fotos y descripción; solo venta, sin precios publicados; 2x3 cobra saldo por cada cliente que llega, no cargamos nada; queda noindex hasta verificar identidad con carnet de Ale) · chilepropiedades.cl: cuenta CyM validada (1 aviso gratis; sincronizar la cartera exige plan desde $3.990/mes tras 3 meses de prueba). Pagados evaluados, no por ahora: comparacorredores.cl (UF 1,20+IVA/mes + 0,8%+IVA por venta), Trovit/Mitula/Nestoria (hoy vía Proppit, con demo comercial). mercantil.com: sin opción gratis clara."
+        },
+        {
+          "tarea": "Cuenta de registro de CyM para directorios",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "christopher+cym@mulleryperez.cl (llega al correo de Christopher). Claves en el llavero: «MyP · CyM directorios · <sitio>». 2x3.cl no acepta el +, ahí se usó contacto@mulleryperez.cl."
+        },
+        {
+          "tarea": "Avance y revisión técnica del 24-11 en este panel",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "Esta pestaña."
+        },
+        {
+          "tarea": "Ficha de Google: 10 fotos reales de la oficina y del equipo",
+          "quien": "Ale",
+          "fecha": "24-11",
+          "estado": "atrasado",
+          "nota": "Las fotos las envía CyM."
+        },
+        {
+          "tarea": "Campaña de reseñas (62 → 150 en 90 días, unas 10 por semana)",
+          "quien": "Ejecutivas",
+          "fecha": "25-11",
+          "estado": "atrasado",
+          "nota": ""
+        },
+        {
+          "tarea": "Responder las reseñas de directoriocorredores.cl (3,4 · 13 reseñas)",
+          "quien": "Ale",
+          "fecha": "25-11",
+          "estado": "atrasado",
+          "nota": "24-11: el dominio directoriocorredores.cl no existe (sin DNS). Confirmar con Ale en qué sitio están las 13 reseñas antes de reclamar."
+        },
+        {
+          "tarea": "Ofinet confirma qué arreglos entran en la entrega",
+          "quien": "Ofinet",
+          "fecha": "26-11",
+          "estado": "terminado",
+          "nota": "1-12: Ofinet avisó que los ajustes solicitados ya están hechos en cympropiedades.cl."
+        },
+        {
+          "tarea": "Arreglar medir.py (contar cympropiedadeschile.cl y LinkedIn)",
+          "quien": "Claude de Ale",
+          "fecha": "26-11",
+          "estado": "atrasado",
+          "nota": ""
+        },
+        {
+          "tarea": "Carnet de Ale para verificar 2x3.cl (hoy oculto para Google)",
+          "quien": "Ale",
+          "fecha": "26-11",
+          "estado": "atrasado",
+          "nota": ""
+        },
+        {
+          "tarea": "Confirmar dónde están las 13 reseñas que cita Perplexity («directoriocorredores.cl»)",
+          "quien": "Ale",
+          "fecha": "26-11",
+          "estado": "atrasado",
+          "nota": "Ese dominio no existe."
+        },
+        {
+          "tarea": "Revisar robots.txt y títulos del sitio antiguo",
+          "quien": "M&P",
+          "fecha": "27-11",
+          "estado": "terminado",
+          "nota": "Revisado 24-11 (cympropiedades.cl, lo maneja Ofinet): 1) robots.txt bloquea las fichas (/property.asp) a Bing, OAI-SearchBot (ChatGPT) y a todos los demás bots (GPTBot, ClaudeBot, Perplexity), que solo pueden ver la portada, con crawl-delay de 120 s; Google sí entra. 2) No declara sitemap (la línea está comentada y apunta a gestionypropiedad.cl, otro sitio). 3) sitemap.xml tiene 5 URL de 2019 y ninguna ficha. 4) Todas las fichas tienen el mismo título «CyM Propiedades - Corretaje de Propiedades» y la misma descripción. 5) Sin datos estructurados (schema). Pedido a Ofinet: permitir /property.asp a todos los bots, declarar un sitemap con las fichas y título por ficha (tipo + comuna + código). Va en el correo de arreglos al desarrollador."
+        },
+        {
+          "tarea": "Ficha de Google: posteo de esta semana",
+          "quien": "M&P",
+          "fecha": "30-11",
+          "estado": "terminado",
+          "nota": "Publicado el 30-11: «¿Cuánto demora vender una casa en el sector oriente?», con botón a la guía de plazo de venta."
+        },
+        {
+          "tarea": "Informe de cierre de la semana 1",
+          "quien": "M&P",
+          "fecha": "30-11",
+          "estado": "terminado",
+          "nota": "Redactado el 30-11 (Google 23 al 29-11: 553 apariciones, 6 clics, posición 8,2; orgánico de noviembre 159 con teléfono; robots de cympropiedades.cl sin cambios; Ofinet sin respuesta). Queda en borradores para enviarlo a Ale."
+        },
+        {
+          "tarea": "Acceso a Search Console de cympropiedades.cl",
+          "quien": "Ofinet",
+          "fecha": "7-12",
+          "estado": "pendiente",
+          "nota": "1-12: M&P creó la propiedad, GA4 (G-JY2EPJLDN0) y Tag Manager (GTM-56PZD3T2) con christopher@ y mandó los códigos a Ofinet; falta que Ofinet los instale para verificar."
+        },
+        {
+          "tarea": "Arreglos en línea en cympropiedades.cl",
+          "quien": "Ofinet",
+          "fecha": "7-12",
+          "estado": "terminado",
+          "nota": "1-12: Ofinet avisó que los ajustes solicitados ya están hechos en cympropiedades.cl."
+        },
+        {
+          "tarea": "Códigos de conversión por comuna a Ofinet",
+          "quien": "Camila (M&P)",
+          "fecha": "7-12",
+          "estado": "pendiente",
+          "nota": "Camila envía a Ofinet los códigos de Google y Meta para cada página de gracias."
+        },
+        {
+          "tarea": "Bing Webmaster en cympropiedades.cl",
+          "quien": "Ofinet + M&P",
+          "fecha": "7-12",
+          "estado": "pendiente",
+          "nota": "Depende de Ofinet (verificación del dominio)."
+        }
+      ]
     },
     {
-     "tarea": "Páginas vender/tasación/comprar por comuna con datos reales de CyM",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "Avisos, precio pedido mediano, rango, m² y avisos cercanos; títulos ≤60 y descripciones 140–155."
+      "nombre": "Semana 2 · 30-11 al 4-12 · Contenido que la IA pueda citar",
+      "tareas": [
+        {
+          "tarea": "Página «Datos del mercado oriente»",
+          "quien": "M&P + Ale",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "Adelantado. En línea en /datos-mercado-oriente: precio pedido mediano, rango central, m² y dormitorios por zona y tipo (8 segmentos, 798 avisos), con datos estructurados Dataset. Se actualiza sola cada día. Sin UF/m² hasta que Ale decida. Indexación pedida en Search Console."
+        },
+        {
+          "tarea": "Páginas vender/tasación/comprar por comuna con datos reales de CyM",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "Avisos, precio pedido mediano, rango, m² y avisos cercanos; títulos ≤60 y descripciones 140–155."
+        },
+        {
+          "tarea": "Formulario de 3 datos en departamentos y tasación por comuna",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "Dirección, m² y teléfono (antes 16 campos); probado: abre WhatsApp y registra la conversión."
+        },
+        {
+          "tarea": "Páginas que compiten entre sí (/comuna vs /corredoras-de-propiedades-comuna): redirección 301",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "Adelantado. Search Console mostraba las dos páginas para «corredora de propiedades las condes». El contenido de «Mejores corredoras en {comuna}» pasó a la página de cada comuna (secciones, tabla y preguntas) y la URL antigua redirige con 301 a /{comuna}#elegir-corredora. Se mantiene la del sector oriente."
+        },
+        {
+          "tarea": "Títulos, descripciones e imagen para compartir en todas las páginas",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "24-11: en cympropiedadeschile.cl, 54 de 54 páginas con título de 60 caracteres o menos (eran 17 más largos), descripción de 140 a 155 (17 fuera de rango) e imagen para compartir (faltaba en 36). Portada: H1 «Venta de casas en el sector oriente» y bajada «12 años · +100.000 compradores · tasación sin costo» (antes «Líderes en venta», cifra sin respaldo). Verificado en línea y avisado a Bing por IndexNow."
+        },
+        {
+          "tarea": "Ranking de corredoras del sector oriente (11 corredoras, 6 criterios)",
+          "quien": "M&P",
+          "fecha": "26-11",
+          "estado": "terminado",
+          "nota": "Adelantado. En línea en /ranking-corredoras-de-propiedades-sector-oriente, enlazado desde las 10 páginas de tasación y venta por comuna."
+        },
+        {
+          "tarea": "Guía «¿Cuánto demora vender una casa en el sector oriente?»",
+          "quien": "M&P",
+          "fecha": "26-11",
+          "estado": "terminado",
+          "nota": "Adelantado. En línea en /cuanto-demora-vender-casa-sector-oriente, con la cartera de CyM por comuna."
+        },
+        {
+          "tarea": "Página de casas sobre 20.000 UF en el sector oriente",
+          "quien": "M&P",
+          "fecha": "26-11",
+          "estado": "terminado",
+          "nota": "Adelantado. En línea en /vender-casa-mas-de-20000-uf-sector-oriente."
+        },
+        {
+          "tarea": "Enlaces a las guías nuevas desde la portada y las 5 comunas, y títulos de las 817 fichas acortados",
+          "quien": "M&P",
+          "fecha": "27-11",
+          "estado": "terminado",
+          "nota": "Antes las guías nuevas no tenían enlaces internos."
+        },
+        {
+          "tarea": "Decidir y contratar herramientas de medición (SE Ranking + SE Visible, Screaming Frog)",
+          "quien": "Ale",
+          "fecha": "30-11",
+          "estado": "atrasado",
+          "nota": "Decide Ale: ≈ $116.500/mes las dos."
+        },
+        {
+          "tarea": "Plazo real de venta y 3 casas vendidas por comuna",
+          "quien": "Ale",
+          "fecha": "2-12",
+          "estado": "pendiente",
+          "nota": "Lo envía CyM; M&P lo publica."
+        },
+        {
+          "tarea": "Decidir si se publica el precio por m²",
+          "quien": "Ale",
+          "fecha": "3-12",
+          "estado": "pendiente",
+          "nota": "Decide Ale."
+        },
+        {
+          "tarea": "Estimador m² × UF/m² en las páginas de departamentos",
+          "quien": "M&P",
+          "fecha": "3-12",
+          "estado": "pendiente",
+          "nota": "Se hace apenas Ale decida."
+        }
+      ]
     },
     {
-     "tarea": "Formulario de 3 datos en departamentos y tasación por comuna",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "Dirección, m² y teléfono (antes 16 campos); probado: abre WhatsApp y registra la conversión."
+      "nombre": "Semana 3 · 7 al 11-12 · Anuncios y agregadores",
+      "tareas": [
+        {
+          "tarea": "Borrador de la campaña de Búsqueda para vendedores",
+          "quien": "M&P",
+          "fecha": "17-11",
+          "estado": "terminado",
+          "nota": "$32.000/día ≈ $960.000/mes."
+        },
+        {
+          "tarea": "Feed de propiedades listo (/feeds/propiedades.xml, 814 propiedades)",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "Formato Trovit; sirve para Mitula, Nestoria y chilepropiedades.cl."
+        },
+        {
+          "tarea": "Planilla de redirecciones (835 filas)",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "814 fichas property.asp?idPro=X → /propiedades/{comuna}/X (muestra verificada), páginas fijas, listados y fichas vendidas."
+        },
+        {
+          "tarea": "OK de presupuesto de Google Ads",
+          "quien": "Ale",
+          "fecha": "7-12",
+          "estado": "pendiente",
+          "nota": "Decide Ale."
+        },
+        {
+          "tarea": "Activar la campaña de Búsqueda",
+          "quien": "M&P",
+          "fecha": "7-12",
+          "estado": "pendiente",
+          "nota": "Con el OK de Ale."
+        },
+        {
+          "tarea": "Enviar el feed a los agregadores",
+          "quien": "M&P",
+          "fecha": "9-12",
+          "estado": "pendiente",
+          "nota": "Trovit, Mitula y Nestoria hoy se contratan vía Proppit (pagado); chilepropiedades.cl sincroniza la cartera con plan desde $3.990/mes. Decide Ale si se paga."
+        },
+        {
+          "tarea": "LinkedIn al día y ficha en Wikidata",
+          "quien": "Ale + M&P",
+          "fecha": "10-12",
+          "estado": "pendiente",
+          "nota": "Ale define el año de fundación (2013 o 2014)."
+        },
+        {
+          "tarea": "Definir destino de proyectos, paños, arriendo y «trabaja con nosotros»",
+          "quien": "Ale",
+          "fecha": "11-12",
+          "estado": "pendiente",
+          "nota": ""
+        },
+        {
+          "tarea": "Entregar la planilla a Ofinet y acordar la fecha",
+          "quien": "M&P",
+          "fecha": "11-12",
+          "estado": "pendiente",
+          "nota": ""
+        }
+      ]
     },
     {
-     "tarea": "Páginas que compiten entre sí (/comuna vs /corredoras-de-propiedades-comuna): redirección 301",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "Adelantado. Search Console mostraba las dos páginas para «corredora de propiedades las condes». El contenido de «Mejores corredoras en {comuna}» pasó a la página de cada comuna (secciones, tabla y preguntas) y la URL antigua redirige con 301 a /{comuna}#elegir-corredora. Se mantiene la del sector oriente."
+      "nombre": "Semana 4 · 14 al 18-12 · Migración y prensa",
+      "tareas": [
+        {
+          "tarea": "Decidir fecha de migración",
+          "quien": "Ale",
+          "fecha": "11-12",
+          "estado": "pendiente",
+          "nota": "Propuesta: 15-12."
+        },
+        {
+          "tarea": "Migración: cympropiedades.cl apunta a la web nueva",
+          "quien": "Ofinet + M&P",
+          "fecha": "15-12",
+          "estado": "pendiente",
+          "nota": ""
+        },
+        {
+          "tarea": "Primer informe de mercado a prensa (Emol, DF, Ex-Ante)",
+          "quien": "Ale",
+          "fecha": "17-12",
+          "estado": "pendiente",
+          "nota": ""
+        },
+        {
+          "tarea": "Medición del mes 1",
+          "quien": "M&P",
+          "fecha": "18-12",
+          "estado": "pendiente",
+          "nota": ""
+        }
+      ]
     },
     {
-     "tarea": "Títulos, descripciones e imagen para compartir en todas las páginas",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "24-11: en cympropiedadeschile.cl, 54 de 54 páginas con título de 60 caracteres o menos (eran 17 más largos), descripción de 140 a 155 (17 fuera de rango) e imagen para compartir (faltaba en 36). Portada: H1 «Venta de casas en el sector oriente» y bajada «12 años · +100.000 compradores · tasación sin costo» (antes «Líderes en venta», cifra sin respaldo). Verificado en línea y avisado a Bing por IndexNow."
+      "nombre": "Redes sociales",
+      "tareas": [
+        {
+          "tarea": "Canal de YouTube con los reels de Ale",
+          "quien": "M&P",
+          "fecha": "Semana 1",
+          "estado": "terminado",
+          "nota": "24-11: canal «CyM Propiedades» creado (youtube.com/@cym.propiedades) y los 10 reels de Ale publicados como Shorts, cada uno con título, descripción, teléfono y enlace a la página de venta de casas."
+        },
+        {
+          "tarea": "Reescribir la página de LinkedIn (hoy dice «CyM Group»)",
+          "quien": "Ale",
+          "fecha": "Semana 1",
+          "estado": "atrasado",
+          "nota": ""
+        },
+        {
+          "tarea": "Bio de Instagram: 12 años, +100.000 compradores, tasación sin costo y enlace con código de origen",
+          "quien": "Ale",
+          "fecha": "Semana 1",
+          "estado": "atrasado",
+          "nota": ""
+        },
+        {
+          "tarea": "Perfil de LinkedIn de Ale y del equipo, con 250 invitaciones",
+          "quien": "Ale + Ejecutivas",
+          "fecha": "Semana 1",
+          "estado": "atrasado",
+          "nota": ""
+        },
+        {
+          "tarea": "Correo y teléfono de CyM para crear TikTok",
+          "quien": "Ale",
+          "fecha": "Semana 1",
+          "estado": "atrasado",
+          "nota": "Pedido a Ale el 24-11."
+        },
+        {
+          "tarea": "Cuenta de TikTok @cym_propiedades con los 10 reels",
+          "quien": "M&P",
+          "fecha": "Semana 2",
+          "estado": "pendiente",
+          "nota": "Depende de Ale: falta el correo y el teléfono de CyM (pedidos el 24-11). Se crea el mismo día que lleguen."
+        },
+        {
+          "tarea": "Contactos orgánicos de redes cargados en el panel cada semana",
+          "quien": "M&P",
+          "fecha": "30-11",
+          "estado": "terminado",
+          "nota": "Semana 23 al 29-11 sumada: noviembre lleva 293 contactos, 159 con teléfono (meta 150 al mes, cumplida). Ver pestaña Orgánico."
+        },
+        {
+          "tarea": "Calendario semanal: 4 publicaciones y 5 historias",
+          "quien": "Claude de Ale",
+          "fecha": "Desde semana 2",
+          "estado": "pendiente",
+          "nota": "Ale aprueba cada texto."
+        },
+        {
+          "tarea": "Autenticar Metricool para programar todo junto",
+          "quien": "Ale",
+          "fecha": "Semana 2",
+          "estado": "pendiente",
+          "nota": ""
+        }
+      ]
     },
     {
-     "tarea": "Ranking de corredoras del sector oriente (11 corredoras, 6 criterios)",
-     "quien": "M&P",
-     "fecha": "26-11",
-     "estado": "terminado",
-     "nota": "Adelantado. En línea en /ranking-corredoras-de-propiedades-sector-oriente, enlazado desde las 10 páginas de tasación y venta por comuna."
+      "nombre": "Ya hecho (base del plan)",
+      "tareas": [
+        {
+          "tarea": "Search Console de cympropiedadeschile.cl verificado",
+          "quien": "M&P",
+          "fecha": "Nov",
+          "estado": "terminado",
+          "nota": "Revisado URL por URL el 24-11: ver «Revisión técnica»."
+        },
+        {
+          "tarea": "5 páginas de comuna, 20 páginas por servicio y comuna, 9 guías y blog martes y viernes",
+          "quien": "M&P",
+          "fecha": "Nov",
+          "estado": "terminado",
+          "nota": "Guías publicadas el 13, 17, 20 y 24-11, sin fallas. Las 5 «mejores corredoras» por comuna ahora viven dentro de cada comuna."
+        },
+        {
+          "tarea": "Landing «Vender casa sector oriente» con los 10 reels de Ale",
+          "quien": "M&P",
+          "fecha": "Nov",
+          "estado": "terminado",
+          "nota": "Revisado 24-11: los 20 archivos de video cargan bien. Indexada en Google (rastreo 19-11)."
+        },
+        {
+          "tarea": "Catálogo completo: 814 propiedades ordenadas por comuna, sin las ocultas",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "Revisado 24-11: /propiedades y las 814 fichas responden bien. Se actualiza solo cada mañana (primera corrida automática el 25-11)."
+        },
+        {
+          "tarea": "Sitemap con 868 URL enviado a Google y por IndexNow",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "Reenviado en Search Console el 24-11: Google leyó 868 páginas (antes 69). IndexNow respondió OK."
+        }
+      ]
     },
     {
-     "tarea": "Guía «¿Cuánto demora vender una casa en el sector oriente?»",
-     "quien": "M&P",
-     "fecha": "26-11",
-     "estado": "terminado",
-     "nota": "Adelantado. En línea en /cuanto-demora-vender-casa-sector-oriente, con la cartera de CyM por comuna."
-    },
-    {
-     "tarea": "Página de casas sobre 20.000 UF en el sector oriente",
-     "quien": "M&P",
-     "fecha": "26-11",
-     "estado": "terminado",
-     "nota": "Adelantado. En línea en /vender-casa-mas-de-20000-uf-sector-oriente."
-    },
-    {
-     "tarea": "Enlaces a las guías nuevas desde la portada y las 5 comunas, y títulos de las 817 fichas acortados",
-     "quien": "M&P",
-     "fecha": "27-11",
-     "estado": "terminado",
-     "nota": "Antes las guías nuevas no tenían enlaces internos."
-    },
-    {
-     "tarea": "Decidir y contratar herramientas de medición (SE Ranking + SE Visible, Screaming Frog)",
-     "quien": "Ale",
-     "fecha": "30-11",
-     "estado": "pendiente",
-     "nota": "Decide Ale: ≈ $116.500/mes las dos."
-    },
-    {
-     "tarea": "Plazo real de venta y 3 casas vendidas por comuna",
-     "quien": "Ale",
-     "fecha": "2-12",
-     "estado": "pendiente",
-     "nota": "Lo envía CyM; M&P lo publica."
-    },
-    {
-     "tarea": "Decidir si se publica el precio por m²",
-     "quien": "Ale",
-     "fecha": "3-12",
-     "estado": "pendiente",
-     "nota": "Decide Ale."
-    },
-    {
-     "tarea": "Estimador m² × UF/m² en las páginas de departamentos",
-     "quien": "M&P",
-     "fecha": "3-12",
-     "estado": "pendiente",
-     "nota": "Se hace apenas Ale decida."
+      "nombre": "Revisión técnica · 24-11",
+      "tareas": [
+        {
+          "tarea": "Las 868 URL del sitemap responden bien",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "868 de 868 con respuesta 200, título propio, canonical a sí misma, datos estructurados y sin noindex. Ningún título repetido."
+        },
+        {
+          "tarea": "Revisión URL por URL de las 70 páginas base",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "62 «Enviada e indexada»; 8 en cola. La ficha 5898 no se indexa por texto duplicado con cympropiedades.cl (se resuelve con la migración)."
+        },
+        {
+          "tarea": "Indexación pedida para /propiedades, /datos-mercado-oriente, /vitacura y /las-condes",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": ""
+        },
+        {
+          "tarea": "Acceso para Google, Bing y las IA",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "robots.txt permite Googlebot, GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot y Google-Extended. llms.txt y clave IndexNow en línea."
+        },
+        {
+          "tarea": "Visitas desde Google (últimos 30 días)",
+          "quien": "M&P",
+          "fecha": "24-11",
+          "estado": "terminado",
+          "nota": "Search Console 25-10 al 23-11: 46 páginas con impresiones, 666 impresiones y 11 clics."
+        },
+        {
+          "tarea": "Indexar las 8 páginas en cola",
+          "quien": "M&P",
+          "fecha": "4-12",
+          "estado": "pendiente",
+          "nota": "Revisar de nuevo el 27-11."
+        },
+        {
+          "tarea": "/propiedades, /datos-mercado-oriente y fichas del catálogo indexadas",
+          "quien": "M&P",
+          "fecha": "4-12",
+          "estado": "pendiente",
+          "nota": "Google aún no las rastrea (son del 24-11)."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "nombre": "Semana 3 · 7 al 11-12 · Anuncios y agregadores",
-   "tareas": [
-    {
-     "tarea": "Borrador de la campaña de Búsqueda para vendedores",
-     "quien": "M&P",
-     "fecha": "17-11",
-     "estado": "terminado",
-     "nota": "$32.000/día ≈ $960.000/mes."
-    },
-    {
-     "tarea": "Feed de propiedades listo (/feeds/propiedades.xml, 814 propiedades)",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "Formato Trovit; sirve para Mitula, Nestoria y chilepropiedades.cl."
-    },
-    {
-     "tarea": "Planilla de redirecciones (835 filas)",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "814 fichas property.asp?idPro=X → /propiedades/{comuna}/X (muestra verificada), páginas fijas, listados y fichas vendidas."
-    },
-    {
-     "tarea": "OK de presupuesto de Google Ads",
-     "quien": "Ale",
-     "fecha": "7-12",
-     "estado": "pendiente",
-     "nota": "Decide Ale."
-    },
-    {
-     "tarea": "Activar la campaña de Búsqueda",
-     "quien": "M&P",
-     "fecha": "7-12",
-     "estado": "pendiente",
-     "nota": "Con el OK de Ale."
-    },
-    {
-     "tarea": "Enviar el feed a los agregadores",
-     "quien": "M&P",
-     "fecha": "9-12",
-     "estado": "pendiente",
-     "nota": "Trovit, Mitula y Nestoria hoy se contratan vía Proppit (pagado); chilepropiedades.cl sincroniza la cartera con plan desde $3.990/mes. Decide Ale si se paga."
-    },
-    {
-     "tarea": "LinkedIn al día y ficha en Wikidata",
-     "quien": "Ale + M&P",
-     "fecha": "10-12",
-     "estado": "pendiente",
-     "nota": "Ale define el año de fundación (2013 o 2014)."
-    },
-    {
-     "tarea": "Definir destino de proyectos, paños, arriendo y «trabaja con nosotros»",
-     "quien": "Ale",
-     "fecha": "11-12",
-     "estado": "pendiente",
-     "nota": ""
-    },
-    {
-     "tarea": "Entregar la planilla a Ofinet y acordar la fecha",
-     "quien": "M&P",
-     "fecha": "11-12",
-     "estado": "pendiente",
-     "nota": ""
-    }
-   ]
-  },
-  {
-   "nombre": "Semana 4 · 14 al 18-12 · Migración y prensa",
-   "tareas": [
-    {
-     "tarea": "Decidir fecha de migración",
-     "quien": "Ale",
-     "fecha": "11-12",
-     "estado": "pendiente",
-     "nota": "Propuesta: 15-12."
-    },
-    {
-     "tarea": "Migración: cympropiedades.cl apunta a la web nueva",
-     "quien": "Ofinet + M&P",
-     "fecha": "15-12",
-     "estado": "pendiente",
-     "nota": ""
-    },
-    {
-     "tarea": "Primer informe de mercado a prensa (Emol, DF, Ex-Ante)",
-     "quien": "Ale",
-     "fecha": "17-12",
-     "estado": "pendiente",
-     "nota": ""
-    },
-    {
-     "tarea": "Medición del mes 1",
-     "quien": "M&P",
-     "fecha": "18-12",
-     "estado": "pendiente",
-     "nota": ""
-    }
-   ]
-  },
-  {
-   "nombre": "Redes sociales",
-   "tareas": [
-    {
-     "tarea": "Canal de YouTube con los reels de Ale",
-     "quien": "M&P",
-     "fecha": "Semana 1",
-     "estado": "terminado",
-     "nota": "24-11: canal «CyM Propiedades» creado (youtube.com/@cym.propiedades) y los 10 reels de Ale publicados como Shorts, cada uno con título, descripción, teléfono y enlace a la página de venta de casas."
-    },
-    {
-     "tarea": "Reescribir la página de LinkedIn (hoy dice «CyM Group»)",
-     "quien": "Ale",
-     "fecha": "Semana 1",
-     "estado": "pendiente",
-     "nota": ""
-    },
-    {
-     "tarea": "Bio de Instagram: 12 años, +100.000 compradores, tasación sin costo y enlace con código de origen",
-     "quien": "Ale",
-     "fecha": "Semana 1",
-     "estado": "pendiente",
-     "nota": ""
-    },
-    {
-     "tarea": "Perfil de LinkedIn de Ale y del equipo, con 250 invitaciones",
-     "quien": "Ale + Ejecutivas",
-     "fecha": "Semana 1",
-     "estado": "pendiente",
-     "nota": ""
-    },
-    {
-     "tarea": "Correo y teléfono de CyM para crear TikTok",
-     "quien": "Ale",
-     "fecha": "Semana 1",
-     "estado": "pendiente",
-     "nota": "Pedido a Ale el 24-11."
-    },
-    {
-     "tarea": "Cuenta de TikTok @cym_propiedades con los 10 reels",
-     "quien": "M&P",
-     "fecha": "Semana 2",
-     "estado": "pendiente",
-     "nota": "Depende de Ale: falta el correo y el teléfono de CyM (pedidos el 24-11). Se crea el mismo día que lleguen."
-    },
-    {
-     "tarea": "Contactos orgánicos de redes cargados en el panel cada semana",
-     "quien": "M&P",
-     "fecha": "30-11",
-     "estado": "terminado",
-     "nota": "Semana 23 al 29-11 sumada: noviembre lleva 293 contactos, 159 con teléfono (meta 150 al mes, cumplida). Ver pestaña Orgánico."
-    },
-    {
-     "tarea": "Calendario semanal: 4 publicaciones y 5 historias",
-     "quien": "Claude de Ale",
-     "fecha": "Desde semana 2",
-     "estado": "pendiente",
-     "nota": "Ale aprueba cada texto."
-    },
-    {
-     "tarea": "Autenticar Metricool para programar todo junto",
-     "quien": "Ale",
-     "fecha": "Semana 2",
-     "estado": "pendiente",
-     "nota": ""
-    }
-   ]
-  },
-  {
-   "nombre": "Ya hecho (base del plan)",
-   "tareas": [
-    {
-     "tarea": "Search Console de cympropiedadeschile.cl verificado",
-     "quien": "M&P",
-     "fecha": "Nov",
-     "estado": "terminado",
-     "nota": "Revisado URL por URL el 24-11: ver «Revisión técnica»."
-    },
-    {
-     "tarea": "5 páginas de comuna, 20 páginas por servicio y comuna, 9 guías y blog martes y viernes",
-     "quien": "M&P",
-     "fecha": "Nov",
-     "estado": "terminado",
-     "nota": "Guías publicadas el 13, 17, 20 y 24-11, sin fallas. Las 5 «mejores corredoras» por comuna ahora viven dentro de cada comuna."
-    },
-    {
-     "tarea": "Landing «Vender casa sector oriente» con los 10 reels de Ale",
-     "quien": "M&P",
-     "fecha": "Nov",
-     "estado": "terminado",
-     "nota": "Revisado 24-11: los 20 archivos de video cargan bien. Indexada en Google (rastreo 19-11)."
-    },
-    {
-     "tarea": "Catálogo completo: 814 propiedades ordenadas por comuna, sin las ocultas",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "Revisado 24-11: /propiedades y las 814 fichas responden bien. Se actualiza solo cada mañana (primera corrida automática el 25-11)."
-    },
-    {
-     "tarea": "Sitemap con 868 URL enviado a Google y por IndexNow",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "Reenviado en Search Console el 24-11: Google leyó 868 páginas (antes 69). IndexNow respondió OK."
-    }
-   ]
-  },
-  {
-   "nombre": "Revisión técnica · 24-11",
-   "tareas": [
-    {
-     "tarea": "Las 868 URL del sitemap responden bien",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "868 de 868 con respuesta 200, título propio, canonical a sí misma, datos estructurados y sin noindex. Ningún título repetido."
-    },
-    {
-     "tarea": "Revisión URL por URL de las 70 páginas base",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "62 «Enviada e indexada»; 8 en cola. La ficha 5898 no se indexa por texto duplicado con cympropiedades.cl (se resuelve con la migración)."
-    },
-    {
-     "tarea": "Indexación pedida para /propiedades, /datos-mercado-oriente, /vitacura y /las-condes",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": ""
-    },
-    {
-     "tarea": "Acceso para Google, Bing y las IA",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "robots.txt permite Googlebot, GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot y Google-Extended. llms.txt y clave IndexNow en línea."
-    },
-    {
-     "tarea": "Visitas desde Google (últimos 30 días)",
-     "quien": "M&P",
-     "fecha": "24-11",
-     "estado": "terminado",
-     "nota": "Search Console 25-10 al 23-11: 46 páginas con impresiones, 666 impresiones y 11 clics."
-    },
-    {
-     "tarea": "Indexar las 8 páginas en cola",
-     "quien": "M&P",
-     "fecha": "4-12",
-     "estado": "pendiente",
-     "nota": "Revisar de nuevo el 27-11."
-    },
-    {
-     "tarea": "/propiedades, /datos-mercado-oriente y fichas del catálogo indexadas",
-     "quien": "M&P",
-     "fecha": "4-12",
-     "estado": "pendiente",
-     "nota": "Google aún no las rastrea (son del 24-11)."
-    }
-   ]
-  }
- ],
- "decisiones": [
-  "Quién es la cara de CyM en LinkedIn: Alejandro, Javier Marshall o los dos",
-  "Año de fundación: LinkedIn dice 2013 y la cifra aprobada es 12 años",
-  "Dirección oficial: Av. La Dehesa 1201 of. 218 o 1844 of. 313",
-  "Publicar o no el precio por m² por sector",
-  "Contratar herramientas (≈ $170.000/mes) y presupuesto de Google Ads (≈ $960.000/mes)",
-  "Fecha de la migración a un solo dominio (propuesta 15-12)"
- ]
+  ],
+  "decisiones": [
+    "Quién es la cara de CyM en LinkedIn: Alejandro, Javier Marshall o los dos",
+    "Año de fundación: LinkedIn dice 2013 y la cifra aprobada es 12 años",
+    "Dirección oficial: Av. La Dehesa 1201 of. 218 o 1844 of. 313",
+    "Publicar o no el precio por m² por sector",
+    "Contratar herramientas (≈ $170.000/mes) y presupuesto de Google Ads (≈ $960.000/mes)",
+    "Fecha de la migración a un solo dominio (propuesta 15-12)"
+  ]
 }
