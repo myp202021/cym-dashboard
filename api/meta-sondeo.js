@@ -17,6 +17,13 @@ export const RESPUESTA_COMENTARIO = () => `¡Hola! Dame tu celular y la comuna q
 const MAX_RESPUESTAS = 5; // por revisión
 const G = 'https://graph.facebook.com/v25.0/';
 const SB = () => ({ apikey: process.env.SUPABASE_SERVICE_ROLE_KEY, Authorization: 'Bearer ' + process.env.SUPABASE_SERVICE_ROLE_KEY, 'Content-Type': 'application/json' });
+// Corre fn sobre cada elemento con a lo más n en paralelo (la versión en serie pasaba los 60 s de Vercel y daba 504).
+async function enParalelo(items, n, fn) {
+  const out = new Array(items.length); let i = 0;
+  await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => { while (i < items.length) { const k = i++; out[k] = await fn(items[k], k); } }));
+  return out;
+}
+const VENTANA_DIAS = 21; // la revisión normal mira solo las últimas 3 semanas (lo anterior ya quedó guardado y avisado)
 const normal = t => String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
 async function api(ruta, q = {}) {
@@ -32,15 +39,15 @@ async function api(ruta, q = {}) {
 async function leeMessenger(desde, errores) {
   const pag = process.env.META_PAGE_ID, out = [];
   const { data = [] } = await api(pag + '/conversations', { fields: 'updated_time,participants', limit: 25 });
-  for (const c of data.filter(c => new Date(c.updated_time) >= desde)) {
+  await enParalelo(data.filter(c => new Date(c.updated_time) >= desde), 8, async c => {
     try {
       const { data: ms = [] } = await api(c.id + '/messages', { fields: 'id,created_time,from{id,name},message', limit: 25 });
       const otro = (c.participants?.data || []).find(p => p.id !== pag);
-      if (!otro) continue;
+      if (!otro) return;
       out.push({ plataforma: 'messenger', contacto_id: otro.id, nombre: otro.name || null, origen: 'mensaje', contexto: '',
         mensajes: ms.filter(m => new Date(m.created_time) >= desde).map(m => ({ mid: m.id, fecha: m.created_time, texto: m.message || '', saliente: m.from?.id === pag })) });
     } catch (e) { errores.push(e.message); }
-  }
+  });
   return out;
 }
 async function leeComentariosFb(desde) {
@@ -70,17 +77,16 @@ async function leeDeWebhook(desde, vistos) {
   const r = await fetch(`${process.env.SUPABASE_URL}/rest/v1/meta_mensajes?cliente=eq.cym&mid=like.c_*&enviado_en=gte.${desde.toISOString()}&select=mid,plataforma,contacto_id,enviado_en,texto,raw&limit=200`, { headers: SB() });
   if (!r.ok) throw new Error('webhook ' + r.status);
   const out = [];
-  for (const f of await r.json()) {
-    if (vistos.has(f.mid)) continue;
+  await enParalelo(await r.json(), 10, async f => {
+    if (vistos.has(f.mid)) return;
     const texto = (f.texto || '').replace(/^\[comentario\] /, ''), id = f.mid.slice(2), v = f.raw || {};
-    if (!comentarioVale(texto) || !esConsulta(texto)) continue;
+    if (!comentarioVale(texto) || !esConsulta(texto)) return;
     const ig = f.plataforma === 'instagram', propia = ig ? process.env.META_IG_ID : process.env.META_PAGE_ID;
     const media = v.media?.id || v.post_id;
-    const contexto = media ? await api(media, { fields: ig ? 'caption' : 'message' }).then(m => m.caption || m.message || '').catch(() => '') : '';
-    const res = await api(id, { fields: ig ? 'replies.limit(10){id,from{id},text,timestamp}' : 'comments.limit(10){id,from{id},message,created_time}' }).then(x => ((ig ? x.replies : x.comments)?.data || []).filter(y => y.from?.id === propia)).catch(() => []);
+    const [contexto, res] = await Promise.all([media ? api(media, { fields: ig ? 'caption' : 'message' }).then(m => m.caption || m.message || '').catch(() => '') : '', api(id, { fields: ig ? 'replies.limit(10){id,from{id},text,timestamp}' : 'comments.limit(10){id,from{id},message,created_time}' }).then(x => ((ig ? x.replies : x.comments)?.data || []).filter(y => y.from?.id === propia)).catch(() => [])]);
     out.push({ plataforma: f.plataforma, contacto_id: f.contacto_id, nombre: v.from?.username || v.from?.name || null, origen: 'comentario', contexto,
       mensajes: [{ mid: f.mid, id, fecha: f.enviado_en, texto, comentario: true, respondido: res.length > 0 }, ...res.map(y => ({ mid: 'r_' + y.id, fecha: y.timestamp || y.created_time, texto: y.text || y.message, saliente: true, comentario: true }))] });
-  }
+  });
   return out;
 }
 // Qué comentarios toca contestar: con consulta, sin respuesta de CyM, entre 20 min (para dar tiempo a la automatización) y 72 h, de 8 a 22 h de Chile.
@@ -149,11 +155,12 @@ export default async function handler(req, res) {
   // Sin clave: solo dispara una revisión idempotente y responde conteos, nunca datos de personas.
   const seco = req.query.seco === '1'; // solo cuenta: no guarda ni envía
   const prueba_ = req.query.prueba === '1'; // revisa UN lead real con teléfono: correo solo a Christopher y luego borra lo guardado
-  const desde = new Date((seco || prueba_) && req.query.desde ? req.query.desde : INICIO);
+  const desde = new Date((seco || prueba_) && req.query.desde ? req.query.desde : Math.max(new Date(INICIO).getTime(), Date.now() - VENTANA_DIAS * 24 * HORA));
   const catalogo = (() => { try { return JSON.parse(readFileSync(join(process.cwd(), 'data', 'propiedades-catalogo.json'), 'utf8')).codigos || {}; } catch { return {}; } })();
   const errores = [], fuentes = {};
   const lee = async (nombre, fn) => { try { const x = await fn(); fuentes[nombre] = x.length; return x; } catch (e) { errores.push(nombre + ': ' + e.message); fuentes[nombre] = 'error'; return []; } };
-  const leidos = [...await lee('messenger', () => leeMessenger(desde, errores)), ...await lee('comentarios_fb', () => leeComentariosFb(desde)), ...await lee('comentarios_ig', () => leeComentariosIg(desde))];
+  const [lm, lf, li] = await Promise.all([lee('messenger', () => leeMessenger(desde, errores)), lee('comentarios_fb', () => leeComentariosFb(desde)), lee('comentarios_ig', () => leeComentariosIg(desde))]);
+  const leidos = [...lm, ...lf, ...li];
   const vistos = new Set(leidos.flatMap(l => l.mensajes.map(m => m.mid)));
   leidos.push(...await lee('comentarios_webhook', () => leeDeWebhook(desde, vistos)));
 
@@ -173,8 +180,8 @@ export default async function handler(req, res) {
   let contestados = 0;
   let personas = Object.values(porPersona);
   if (prueba_) personas = personas.filter(l => armaLead(l, {}, catalogo).telefono).slice(0, 1);
-  for (const l of personas) {
-    if (!l.mensajes.some(m => !m.saliente && m.texto)) continue;
+  await enParalelo(personas, 8, async l => {
+    if (!l.mensajes.some(m => !m.saliente && m.texto)) return;
     resumen.personas++;
     const primer = Math.min(...l.mensajes.filter(m => !m.saliente).map(m => new Date(m.fecha).getTime()));
     const q = `?cliente=eq.cym&plataforma=eq.${l.plataforma}&contacto_id=eq.${encodeURIComponent(l.contacto_id)}&select=*`;
@@ -183,9 +190,9 @@ export default async function handler(req, res) {
       if (dSeco.telefono) resumen.con_telefono++;
       resumen.comentarios_respondidos = (resumen.comentarios_respondidos || 0) + l.mensajes.filter(m => m.comentario && !m.saliente && m.respondido).length;
       if (!prueba.includes(l.contacto_id)) resumen.por_contestar = (resumen.por_contestar || 0) + comentariosPorContestar(dSeco, l.mensajes, ahora).length;
-      continue;
+      return;
     }
-    if (!prueba_ && prueba.includes(l.contacto_id)) continue; // cuentas de prueba: las atiende el agente por webhook
+    if (!prueba_ && prueba.includes(l.contacto_id)) return; // cuentas de prueba: las atiende el agente por webhook
     const deCuentaPrueba = prueba_;
     try {
       const rc = await fetch(process.env.SUPABASE_URL + '/rest/v1/meta_conversaciones' + q, { headers: SB() });
@@ -229,7 +236,7 @@ export default async function handler(req, res) {
         if (!previa) await fetch(process.env.SUPABASE_URL + '/rest/v1/meta_conversaciones' + q, { method: 'DELETE', headers: SB() });
       }
     } catch (e) { errores.push('lead: ' + e.message); }
-  }
+  });
   console.log('sondeo', JSON.stringify(resumen));
   res.status(200).json(resumen);
 }
