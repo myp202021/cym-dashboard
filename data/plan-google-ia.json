@@ -71,9 +71,9 @@
         {
           "tarea": "Ficha de Google: posteos semanales",
           "quien": "M&P",
-          "fecha": "17-11",
-          "estado": "terminado",
-          "nota": "Posteos publicados el 13 y el 17-11."
+          "fecha": "Cada lunes",
+          "estado": "pendiente",
+          "nota": "Tarea de todas las semanas: un posteo en la ficha de Google, porque Google premia las fichas activas y el posteo aparece al buscar «CyM Propiedades». Van 2: el 13-11 («¿Vas a vender tu casa…?», editado el 17-11 para que el botón lleve a la portada) y el 30-11 («¿Cuánto demora vender una casa…?»). Faltó la semana del 23-11. Siguiente: uno cada lunes, el próximo el 7-12."
         },
         {
           "tarea": "Medición de ChatGPT y Gemini en el reporte",
@@ -122,21 +122,21 @@
           "quien": "M&P",
           "fecha": "24-11",
           "estado": "terminado",
-          "nota": "Esta pestaña."
+          "nota": "Esta pestaña del panel: muestra el avance del plan y la revisión técnica de cympropiedadeschile.cl hecha el 24-11."
         },
         {
           "tarea": "Ficha de Google: 10 fotos reales de la oficina y del equipo",
           "quien": "Ale",
           "fecha": "24-11",
           "estado": "atrasado",
-          "nota": "Las fotos las envía CyM."
+          "nota": "Fotos reales de la oficina, el equipo y casas vendidas. Las fichas con fotos propias reciben más clics y más llamadas que las que solo tienen la foto de Street View. Falta que CyM las envíe; M&P las sube el mismo día."
         },
         {
           "tarea": "Campaña de reseñas (62 → 150 en 90 días, unas 10 por semana)",
           "quien": "Ejecutivas",
           "fecha": "25-11",
           "estado": "atrasado",
-          "nota": ""
+          "nota": "Pedir reseña en Google a cada cliente que compra, vende o tasa, con el enlace directo a la ficha. Las reseñas son lo que más pesa para salir en el mapa y lo que más miran ChatGPT y Gemini al recomendar una corredora. Hoy 62 (4,5★); meta 150 en 90 días, unas 10 por semana. Falta que las ejecutivas empiecen a pedirlas."
         },
         {
           "tarea": "Responder las reseñas de directoriocorredores.cl (3,4 · 13 reseñas)",
@@ -157,21 +157,21 @@
           "quien": "Claude de Ale",
           "fecha": "26-11",
           "estado": "atrasado",
-          "nota": ""
+          "nota": "medir.py es el script del Claude de Ale que mide en qué preguntas aparece CyM. Hoy no cuenta cympropiedadeschile.cl ni LinkedIn, así que subestima la presencia real. Lo arregla el Claude de Ale; M&P le pasa el cambio si lo pide."
         },
         {
           "tarea": "Carnet de Ale para verificar 2x3.cl (hoy oculto para Google)",
           "quien": "Ale",
           "fecha": "26-11",
           "estado": "atrasado",
-          "nota": ""
+          "nota": "2x3.cl pide verificar la identidad del corredor con el carnet antes de mostrar el perfil. Sin eso el perfil está creado (24-11) pero oculto para Google y para los compradores. Falta que Ale suba la foto del carnet."
         },
         {
           "tarea": "Confirmar dónde están las 13 reseñas que cita Perplexity («directoriocorredores.cl»)",
           "quien": "Ale",
           "fecha": "26-11",
           "estado": "atrasado",
-          "nota": "Ese dominio no existe."
+          "nota": "Perplexity dice que CyM tiene 13 reseñas con nota 3,4 en «directoriocorredores.cl», pero ese dominio no existe. Hay que confirmar con Ale en qué sitio están, porque una nota baja visible para la IA perjudica la recomendación."
         },
         {
           "tarea": "Revisar robots.txt y títulos del sitio antiguo",
@@ -295,7 +295,7 @@
           "quien": "Ale",
           "fecha": "30-11",
           "estado": "atrasado",
-          "nota": "Decide Ale: ≈ $116.500/mes las dos."
+          "nota": "SE Ranking + SE Visible miden posiciones en Google y apariciones en ChatGPT/Gemini cada semana de forma automática; Screaming Frog revisa el sitio completo. Hoy se mide a mano. Costo ≈ $116.500/mes las dos. Decide Ale."
         },
         {
           "tarea": "Plazo real de venta y 3 casas vendidas por comuna",
@@ -309,7 +309,7 @@
           "quien": "Ale",
           "fecha": "3-12",
           "estado": "pendiente",
-          "nota": "Decide Ale."
+          "nota": "Mostrar el precio por m² de cada comuna en el sitio hace que Google y la IA citen a CyM como fuente de precios. El riesgo es que el dato se use contra CyM en una negociación. Decide Ale."
         },
         {
           "tarea": "Estimador m² × UF/m² en las páginas de departamentos",
@@ -349,7 +349,7 @@
           "quien": "Ale",
           "fecha": "7-12",
           "estado": "pendiente",
-          "nota": "Decide Ale."
+          "nota": "La campaña de Búsqueda para dueños que quieren vender está armada ($32.000/día ≈ $960.000/mes). Captura a quien busca «vender casa Las Condes» o «tasación La Dehesa». Falta que Ale apruebe el monto."
         },
         {
           "tarea": "Activar la campaña de Búsqueda",
@@ -377,14 +377,14 @@
           "quien": "Ale",
           "fecha": "11-12",
           "estado": "pendiente",
-          "nota": ""
+          "nota": "El sitio antiguo tiene secciones (proyectos, paños, arriendo, «trabaja con nosotros») que no existen en la web nueva. Antes de migrar hay que decidir si se crean, se redirigen a otra página o se eliminan, para no perder visitas ni dejar enlaces rotos. Decide Ale."
         },
         {
           "tarea": "Entregar la planilla a Ofinet y acordar la fecha",
           "quien": "M&P",
           "fecha": "11-12",
           "estado": "pendiente",
-          "nota": ""
+          "nota": "La planilla tiene las 835 redirecciones de cada página antigua a su página nueva. Ofinet la necesita para configurar el dominio el día de la migración; sin ella Google perdería el historial del sitio antiguo. M&P la entrega cuando Ale cierre los destinos pendientes."
         }
       ]
     },
@@ -403,21 +403,21 @@
           "quien": "Ofinet + M&P",
           "fecha": "15-12",
           "estado": "pendiente",
-          "nota": ""
+          "nota": "El dominio principal pasa a mostrar la web nueva (hoy en cympropiedadeschile.cl), con las redirecciones de la planilla. Es el paso que junta la antigüedad del dominio con el contenido nuevo y resuelve las fichas duplicadas. Propuesta: 15-12, la ejecutan Ofinet y M&P juntos."
         },
         {
           "tarea": "Primer informe de mercado a prensa (Emol, DF, Ex-Ante)",
           "quien": "Ale",
           "fecha": "17-12",
           "estado": "pendiente",
-          "nota": ""
+          "nota": "Mandar a Emol, DF y Ex-Ante los datos de precios del sector oriente (la página «Datos del mercado oriente»). Si un medio publica citando a CyM, gana un enlace y una mención de autoridad, que es lo que hoy más le falta para que la IA la recomiende. Firma Ale como vocera."
         },
         {
           "tarea": "Medición del mes 1",
           "quien": "M&P",
           "fecha": "18-12",
           "estado": "pendiente",
-          "nota": ""
+          "nota": "Al cumplir el primer mes se vuelve a medir todo contra el punto de partida: búsquedas en el top 10 de Google, preguntas de IA donde aparece CyM, reseñas, páginas indexadas y contactos. Sirve para ver qué funcionó y ajustar el mes 2."
         }
       ]
     },
@@ -436,21 +436,21 @@
           "quien": "Ale",
           "fecha": "Semana 1",
           "estado": "atrasado",
-          "nota": ""
+          "nota": "La página de empresa en LinkedIn dice «CyM Group» y no explica qué hace CyM. ChatGPT y Gemini leen LinkedIn para describir empresas, así que hoy la confunde. Falta que Ale (administradora) la cambie con el texto propuesto."
         },
         {
           "tarea": "Bio de Instagram: 12 años, +100.000 compradores, tasación sin costo y enlace con código de origen",
           "quien": "Ale",
           "fecha": "Semana 1",
           "estado": "atrasado",
-          "nota": ""
+          "nota": "La bio es lo primero que ve quien llega por un reel. Debe decir en una línea por qué elegir CyM (12 años, +100.000 compradores, tasación sin costo) y llevar un enlace con código de origen para medir cuántos contactos vienen de Instagram. Falta que Ale la cambie."
         },
         {
           "tarea": "Perfil de LinkedIn de Ale y del equipo, con 250 invitaciones",
           "quien": "Ale + Ejecutivas",
           "fecha": "Semana 1",
           "estado": "atrasado",
-          "nota": ""
+          "nota": "Perfiles personales al día y 250 invitaciones a dueños e inversionistas del sector oriente. LinkedIn muestra más las personas que las empresas, y cada perfil enlazado a CyM refuerza la marca ante Google y la IA. Lo hacen Ale y las ejecutivas."
         },
         {
           "tarea": "Correo y teléfono de CyM para crear TikTok",
@@ -485,7 +485,7 @@
           "quien": "Ale",
           "fecha": "Semana 2",
           "estado": "pendiente",
-          "nota": ""
+          "nota": "Metricool permite programar Instagram, Facebook, LinkedIn, TikTok y la ficha de Google desde un solo lugar y medir todo junto. Solo falta que Ale inicie sesión con las cuentas de CyM para conectarlas."
         }
       ]
     },
@@ -551,7 +551,7 @@
           "quien": "M&P",
           "fecha": "24-11",
           "estado": "terminado",
-          "nota": ""
+          "nota": "Se pidió a Google, una por una en Search Console, que rastree estas páginas nuevas para que aparezcan antes en los resultados. Google decide cuándo; se revisa en la medición siguiente."
         },
         {
           "tarea": "Acceso para Google, Bing y las IA",
