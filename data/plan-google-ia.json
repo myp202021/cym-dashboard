@@ -432,11 +432,18 @@
           "nota": "24-11: canal «CyM Propiedades» creado (youtube.com/@cym.propiedades) y los 10 reels de Ale publicados como Shorts, cada uno con título, descripción, teléfono y enlace a la página de venta de casas."
         },
         {
+          "tarea": "Dar acceso de administrador de la página de LinkedIn «CyM Propiedades» a Christopher Müller (M&P)",
+          "quien": "Ale o Javier",
+          "fecha": "5-12",
+          "estado": "pendiente",
+          "nota": "La página de empresa ya existe (linkedin.com, «CyM Propiedades», Lo Barnechea, 111 seguidores, Javier figura como empleado), pero su descripción dice «CyM Group: Asesoría Inmobiliaria…» y no explica que CyM vende casas en el sector oriente. No se crea una nueva porque quedarían dos páginas y se dividirían los seguidores. Quien la administra (Ale o Javier) agrega a Christopher como administrador en «Herramientas de administración → Administrar administradores»; con eso M&P reescribe la página, sube logo y portada, y publica los reels."
+        },
+        {
           "tarea": "Reescribir la página de LinkedIn (hoy dice «CyM Group»)",
-          "quien": "Ale",
-          "fecha": "Semana 1",
-          "estado": "atrasado",
-          "nota": "La página de empresa en LinkedIn dice «CyM Group» y no explica qué hace CyM. ChatGPT y Gemini leen LinkedIn para describir empresas, así que hoy la confunde. Falta que Ale (administradora) la cambie con el texto propuesto."
+          "quien": "M&P",
+          "fecha": "Con el acceso",
+          "estado": "pendiente",
+          "nota": "La página dice «CyM Group» y no explica qué hace CyM; ChatGPT y Gemini leen LinkedIn para describir empresas. M&P la reescribe (descripción, sector, sitio cympropiedadeschile.cl, año de fundación, logo y portada) apenas tenga acceso de administrador."
         },
         {
           "tarea": "Bio de Instagram: 12 años, +100.000 compradores, tasación sin costo y enlace con código de origen",
