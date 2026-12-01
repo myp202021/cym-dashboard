@@ -1,5 +1,5 @@
 {
-  "estado": "Activa desde 18 nov 18:53 · en aprendizaje",
+  "estado": "Terminado el 28 nov",
   "campana_id": "120255516935860536",
   "desde": "18 nov",
   "hasta": "28 nov 2026",
@@ -18,20 +18,20 @@
       "planilla": "https://docs.google.com/spreadsheets/d/1dQM5pACJAfcED-hnlfQljvJ3jIBdZZDC9FWNEwbcgC8/edit"
     }
   },
-  "gasto_al": "23 nov",
+  "gasto_al": "28 nov (cierre)",
   "gasto": [
     {
       "reel": "regularizacion",
       "desde": "2026-11-18",
-      "hasta": "2026-11-23",
-      "gasto": 26821
+      "hasta": "2026-11-28",
+      "gasto": 43581
     },
     {
       "reel": "terreno",
       "desde": "2026-11-18",
-      "hasta": "2026-11-23",
-      "gasto": 24500
+      "hasta": "2026-11-28",
+      "gasto": 41184
     }
   ],
-  "nota": "Sigue en fase de aprendizaje de Meta: con 7 leads en 6 días aún no junta los resultados que necesita para estabilizar el costo; las cifras pueden moverse."
+  "nota": "Cierre 28-11: $84.765 en 10 días, 9 leads de dueños → $9.418 por lead (compradores en noviembre: $2.939). 7 de 9 vinieron de «Terreno y casa» ($5.883 por lead) y 2 de «Lo no regularizado» ($21.791 por lead). Por plazo: 1 quiere vender lo antes posible, 2 en 3 a 6 meses y 6 solo quieren saber cuánto vale. Siguiente paso: seguimiento a los 9 con la tasación; antes de repetir, medir cuántos llegan a captación y repetir solo «Terreno y casa»."
 }
