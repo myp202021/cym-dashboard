@@ -21,7 +21,8 @@
    "leads": 125,
    "cpl": 2342
   },
-  "gasto_otros": 14992
+  "gasto_otros": 14992,
+  "wa_conversaron": 101
  },
  "mes_anterior": {
   "nombre": "septiembre",
@@ -5278,5 +5279,14 @@
   ],
   "celulares_revisar": 2,
   "diferencias": []
- }
+ },
+ "wa_conversaron": {
+  "Las Condes": 4,
+  "SCA": 9,
+  "Vitacura": 33,
+  "La Dehesa": 11,
+  "Departamentos": 41,
+  "La Reina": 3
+ },
+ "wa_conversaron_fuente": "Meta: personas que mandaron un 2º mensaje (messaging_user_depth_2_message_send), consultado el 1-12-2026"
 }

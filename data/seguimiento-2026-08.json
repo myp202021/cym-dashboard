@@ -21,7 +21,8 @@
    "leads": 30,
    "cpl": 2101
   },
-  "gasto_otros": 130514
+  "gasto_otros": 130514,
+  "wa_conversaron": 86
  },
  "mes_anterior": {
   "nombre": "julio",
@@ -4149,5 +4150,14 @@
  "organico": {
   "estado": "pendiente",
   "nota": "Pendiente lista orgánica de agosto (la manda CyM los lunes)."
- }
+ },
+ "wa_conversaron": {
+  "Las Condes": 9,
+  "SCA": 17,
+  "La Reina": 1,
+  "Vitacura": 20,
+  "La Dehesa": 22,
+  "Departamentos": 17
+ },
+ "wa_conversaron_fuente": "Meta: personas que mandaron un 2º mensaje (messaging_user_depth_2_message_send), consultado el 1-12-2026"
 }
