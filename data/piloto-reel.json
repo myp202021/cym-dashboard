@@ -1,51 +1,51 @@
 {
-  "estado": "Terminado el 28 nov",
-  "campana_id": "120255516935860536",
-  "desde": "18 nov",
-  "hasta": "28 nov 2026",
-  "presupuesto_diario": 5000,
-  "dias": 10,
-  "carpeta": "https://drive.google.com/drive/folders/1P9ipv4hVaQclhtBYaARe9DtYOJurcMrA",
-  "reels": {
-    "regularizacion": {
-      "nombre": "Lo no regularizado baja el precio",
-      "zona": "Vitacura · 30 a 64 años · aviso a Alejandro",
-      "planilla": "https://docs.google.com/spreadsheets/d/1LFlaC_wgzFMGN7nAcaalLEG3PDuCSLtoACX6lVh4a3E/edit"
-    },
-    "terreno": {
-      "nombre": "Terreno y casa",
-      "zona": "Vitacura, Lo Barnechea, Las Condes · 30 a 64 años · aviso al director de la comuna",
-      "planilla": "https://docs.google.com/spreadsheets/d/1dQM5pACJAfcED-hnlfQljvJ3jIBdZZDC9FWNEwbcgC8/edit"
-    }
+ "estado": "Terminado el 28 nov",
+ "campana_id": "120255516935860536",
+ "desde": "18 nov",
+ "hasta": "28 nov 2026",
+ "presupuesto_diario": 5000,
+ "dias": 10,
+ "carpeta": "https://drive.google.com/drive/folders/1P9ipv4hVaQclhtBYaARe9DtYOJurcMrA",
+ "reels": {
+  "regularizacion": {
+   "nombre": "Lo no regularizado baja el precio",
+   "zona": "Vitacura · 30 a 64 años · aviso a Alejandro",
+   "planilla": "https://docs.google.com/spreadsheets/d/1LFlaC_wgzFMGN7nAcaalLEG3PDuCSLtoACX6lVh4a3E/edit"
   },
-  "gasto_al": "28 nov (cierre)",
-  "gasto": [
-    {
-      "reel": "regularizacion",
-      "desde": "2026-11-18",
-      "hasta": "2026-11-28",
-      "gasto": 43581
-    },
-    {
-      "reel": "terreno",
-      "desde": "2026-11-18",
-      "hasta": "2026-11-28",
-      "gasto": 41184
-    }
-  ],
-  "meta": {
-    "leads": 13,
-    "formularios": 10,
-    "whatsapp": 3,
-    "fuente": "Meta Ads, campaña «PILOTO Reel Ale - Vendedores - Formulario» (seguimiento-2026-11.json): formularios + conversaciones de WhatsApp iniciadas, la medición de siempre"
+  "terreno": {
+   "nombre": "Terreno y casa",
+   "zona": "Vitacura, Lo Barnechea, Las Condes · 30 a 64 años · aviso al director de la comuna",
+   "planilla": "https://docs.google.com/spreadsheets/d/1dQM5pACJAfcED-hnlfQljvJ3jIBdZZDC9FWNEwbcgC8/edit"
+  }
+ },
+ "gasto_al": "28 nov (cierre)",
+ "gasto": [
+  {
+   "reel": "regularizacion",
+   "desde": "2026-11-18",
+   "hasta": "2026-11-28",
+   "gasto": 43581
   },
-  "planilla": {
-    "leads": 9,
-    "por_reel": {
-      "terreno": 7,
-      "regularizacion": 2
-    },
-    "fuente": "Planillas de Drive de cada reel (/api/piloto-reel): dueños con datos completos, al cierre 28-11"
+  {
+   "reel": "terreno",
+   "desde": "2026-11-18",
+   "hasta": "2026-11-28",
+   "gasto": 41184
+  }
+ ],
+ "meta": {
+  "leads": 13,
+  "formularios": 10,
+  "whatsapp": 3,
+  "fuente": "Meta Ads, campaña «PILOTO Reel Ale - Vendedores - Formulario» (seguimiento-2026-11.json): formularios + conversaciones de WhatsApp iniciadas, la medición de siempre"
+ },
+ "planilla": {
+  "leads": 9,
+  "por_reel": {
+   "terreno": 7,
+   "regularizacion": 2
   },
-  "nota": "Cierre 28-11: $84.765 en 10 días, 9 leads de dueños → $9.418 por lead (compradores en noviembre: $2.939). 7 de 9 vinieron de «Terreno y casa» ($5.883 por lead) y 2 de «Lo no regularizado» ($21.791 por lead). Por plazo: 1 quiere vender lo antes posible, 2 en 3 a 6 meses y 6 solo quieren saber cuánto vale. Siguiente paso: seguimiento a los 9 con la tasación; antes de repetir, medir cuántos llegan a captación y repetir solo «Terreno y casa»."
+  "fuente": "Planillas de Drive de cada reel (/api/piloto-reel): dueños con datos completos, al cierre 28-11"
+ },
+ "nota": "Cierre 28-11: $84.765 en 10 días. Medido como siempre en Meta (formularios + WhatsApp iniciados): 13 leads → $6.520 por lead, contra $2.939 por lead de las campañas de compradores en noviembre (misma medición). En las planillas quedaron 9 dueños con datos completos → $9.418 por dueño: 7 de «Terreno y casa» ($5.883 cada uno) y 2 de «Lo no regularizado» ($21.791 cada uno). Por plazo: 1 quiere vender lo antes posible, 2 en 3 a 6 meses y 6 solo quieren saber cuánto vale. Siguiente paso: seguimiento a los 9 con la tasación; antes de repetir, medir cuántos llegan a captación y repetir solo «Terreno y casa»."
 }
