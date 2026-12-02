@@ -430,11 +430,10 @@ function render(){
   $('otras-camp').innerHTML=otras.length?'Otras campañas (no son venta ni búsqueda de directores): '+otras.map(c=>/^piloto reel/i.test(c.campana)?`${esc(c.campana)} ${clp(c.gasto)} (captación de propietarios, <a href="#reel-ale">ver pestaña Piloto Reel Ale</a>)`:`${esc(c.campana)} ${clp(c.gasto)}`).join(' · '):'';
   organico();
   if(!$('v-vit').classList.contains('oculto'))vitacura();
-  $('pie').textContent=`Fuente: ${D.fuente}. Leads = todo lo que Meta registra en cada campaña: conversaciones de WhatsApp iniciadas + formularios enviados (desde el 2-12-2026 también los de otro canal, igual que Meta). La búsqueda de directores («Nuevo director») y los pilotos van aparte de la venta, pero suman en el total de la cuenta. Se actualiza todos los lunes.`;
+  $('pie').textContent=`Fuente: ${D.fuente}. Leads = todo lo que Meta registra en cada campaña: conversaciones de WhatsApp iniciadas + formularios enviados, igual que los cuenta Meta. La búsqueda de directores («Nuevo director») y los pilotos van aparte de la venta, pero suman en el total de la cuenta. Se actualiza todos los lunes.`;
   leadsMeta();
 }
 // 2 dic 2026 (Christopher): leads = la cifra que muestra Meta, desagregada por tipo de campaña según su nombre
-const ANTES_2DIC={'2026-11':'517 (425 de venta + 79 de directores + 13 de pilotos)','2026-10':'624 (495 + 125 + 4)'};
 function leadsMeta(){
   const el=$('leads-meta'),cu=D.kpi.cuenta;if(!cu){el.innerHTML='';return}
   const pre=[...IDX].sort((x,y)=>y.mes.localeCompare(x.mes)).find(i=>i.mes<D.mes&&i.leads_cuenta!=null),
@@ -445,8 +444,7 @@ function leadsMeta(){
     ['Venta de casas por comuna',num(cu.venta),'campañas «WhatsApp - comuna» y «Formulario - comuna»'],
     ['Directores (reclutamiento)',num(cu.directores),'campañas «Nuevo director …»: buscan personas para trabajar'],
     [nomPil,num(cu.pilotos),pil.length?pil.map(esc).join(' · '):'sin campañas este mes']];
-  const nota=ANTES_2DIC[D.mes]?`<div class="sub" style="margin-top:6px"><b>Corrección (2-12-2026):</b> hasta el 1-12 este panel mostraba ${ANTES_2DIC[D.mes]}, porque cada campaña contaba solo el resultado de su canal. Desde hoy cuenta todo lo que registra Meta, que es la cifra válida; también cambian los leads y el costo por lead por comuna.</div>`:'';
-  el.innerHTML=`<h2>Leads de la cuenta en Meta</h2><div class="sub">${num(cu.venta)} + ${num(cu.directores)} + ${num(cu.pilotos)} = ${num(cu.total)}, lo mismo que suma Meta (Ads Manager, cuenta de CyM).${pre?` ${pre.titulo.split(' ')[0]}: ${num(pre.leads_cuenta)}.`:''}</div><div class="kpis">${k.map(([l,v,s,d])=>`<div class="kpi ${d?'dest':''}"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('')}</div>${nota}`;
+  el.innerHTML=`<h2>Leads de la cuenta en Meta</h2><div class="sub">${num(cu.venta)} + ${num(cu.directores)} + ${num(cu.pilotos)} = ${num(cu.total)}, lo mismo que suma Meta (Ads Manager, cuenta de CyM).${pre?` ${pre.titulo.split(' ')[0]}: ${num(pre.leads_cuenta)}.`:''}</div><div class="kpis">${k.map(([l,v,s,d])=>`<div class="kpi ${d?'dest':''}"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('')}</div>`;
 }
 function resumen(idx){
   const m=[...idx].sort((a,b)=>a.mes.localeCompare(b.mes)),cerr=m.filter(x=>x.completo);
