@@ -1,0 +1,82 @@
+{
+  "actualizado": "2026-10-29 08:17",
+  "codigo": "5328",
+  "propiedad": "Casa Vitacura",
+  "precio": "UF 17.500",
+  "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5328",
+  "director": "Alejandro Ceballos",
+  "presupuesto_diario": 3000,
+  "dias": 5,
+  "campana": {
+    "estado": "Activa",
+    "detalle": "Campaña propia de M&P, activa desde el 26 oct hasta el 31 oct: $3.000 diarios, Vitacura, Las Condes y Lo Barnechea, 35 a 65+, anuncio con la publicación del 18 oct y botón al WhatsApp de Rayen. Al 27 oct: 307 impresiones, 260 personas alcanzadas, 12 clics.",
+    "inicio": "2026-10-26",
+    "fin": "2026-10-31"
+  },
+  "gasto": [
+    {
+      "fecha": "2026-10-27",
+      "gasto": 3711,
+      "conversaciones": 0,
+      "leads": 0,
+      "nota": "acumulado 26 y 27 oct"
+    }
+  ],
+  "leads": [
+    {
+      "fecha": "2026-10-26 14:46",
+      "nombre": "Christopher M.",
+      "telefono": "",
+      "casa": "5328",
+      "precio": "UF 17.500",
+      "consulta": "esta semana",
+      "pago": "Crédito hipotecario",
+      "derivado_a": "Christopher (prueba)",
+      "prueba": true
+    },
+    {
+      "fecha": "2026-10-27 13:29",
+      "nombre": "Chris",
+      "telefono": "",
+      "casa": "5328",
+      "precio": "UF 17.500",
+      "consulta": "hoy",
+      "pago": "Crédito hipotecario",
+      "derivado_a": "Alejandro Ceballos (piloto) + Rayen (prueba)",
+      "prueba": true
+    },
+    {
+      "fecha": "2026-10-28 13:53",
+      "nombre": "Chris",
+      "telefono": "",
+      "casa": "5328",
+      "precio": "UF 17.500",
+      "consulta": "lalalalalalala",
+      "pago": "Contado",
+      "derivado_a": "Christopher (prueba)",
+      "prueba": true
+    },
+    {
+      "fecha": "2026-10-29 08:17",
+      "nombre": "(sin N.",
+      "telefono": "",
+      "casa": "5328",
+      "precio": "UF 17.500",
+      "consulta": "Dejó la conversación a medias: contactar igual.",
+      "pago": "",
+      "derivado_a": "Alejandro Ceballos (piloto)",
+      "prueba": false
+    },
+    {
+      "fecha": "2026-10-29 08:17",
+      "nombre": "(sin N.",
+      "telefono": "",
+      "casa": "5328",
+      "precio": "UF 17.500",
+      "consulta": "Dejó la conversación a medias: contactar igual.",
+      "pago": "",
+      "derivado_a": "Alejandro Ceballos (piloto)",
+      "prueba": false
+    }
+  ]
+}
