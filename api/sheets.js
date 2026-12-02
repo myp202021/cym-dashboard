@@ -18,6 +18,8 @@ function parseCSV(t) {
   return F;
 }
 const celda = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+// Correos y celulares escritos dentro de textos libres (comentarios, notas)
+const ocultar = v => String(v ?? '').replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '•••').replace(/(\+?\b56[\s.-]?)?\b9[\s.-]?\d{4}[\s.-]?\d{4}\b/g, '•••');
 
 export default async function handler(req, res) {
   const { sheet } = req.query;
@@ -36,7 +38,7 @@ export default async function handler(req, res) {
       const cab = (F[0] || []).map(String);
       const borrar = cab.map(k => PERSONALES.test(k));
       const nombre = cab.map(k => /full_name|nombre/i.test(k));
-      text = F.map((fila, i) => i === 0 ? fila.map(celda).join(',') : fila.map((v, j) => celda(borrar[j] ? '' : nombre[j] ? abreviar(v) : v)).join(',')).join('\n');
+      text = F.map((fila, i) => i === 0 ? fila.map(celda).join(',') : fila.map((v, j) => celda(borrar[j] ? '' : nombre[j] ? abreviar(v) : ocultar(v))).join(',')).join('\n');
     }
     // Sin caché compartida: la CDN no distingue cookies
     res.setHeader('Cache-Control', 'private, no-store');

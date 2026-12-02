@@ -51,8 +51,9 @@ export default async function handler(req, res) {
     c.contacto = 'c' + (i + 1);
     c.telefono = null;
     if (c.nombre && /\s/.test(c.nombre.trim())) c.nombre = c.nombre.trim().split(/\s+/).map(w => w[0].toUpperCase() + '.').join(' ');
-    if (c.texto) c.texto = c.texto.replace(/\+?\d[\d\s.-]{7,}\d/g, '•••');
-    if (c.consulta) c.consulta = String(c.consulta).replace(/\+?\d[\d\s.-]{7,}\d/g, '•••');
+    // 2-12-2026: también correos escritos en el texto
+    if (c.texto) c.texto = c.texto.replace(/\+?\d[\d\s.-]{7,}\d/g, '•••').replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '•••');
+    if (c.consulta) c.consulta = String(c.consulta).replace(/\+?\d[\d\s.-]{7,}\d/g, '•••').replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '•••');
   });
   const reales = lista.filter(c => !c.prueba);
   if (esCsv) {
