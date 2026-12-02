@@ -18,19 +18,29 @@
   "gasto_total": 2152396,
   "directores": {
    "gasto": 167730,
-   "leads": 107,
-   "cpl": 1568
+   "leads": 108,
+   "cpl": 1553
   },
   "gasto_otros": 229035,
-  "wa_conversaron": 76
+  "cuenta": {
+   "venta": 409,
+   "directores": 108,
+   "pilotos": 1,
+   "total": 518,
+   "meta_suma": 518,
+   "campanas_piloto": [
+    "Branding - Visitas al Perfil",
+    "Publicación de Instagram: Una alianza para hacer..."
+   ]
+  }
  },
  "mes_anterior": {
   "nombre": "agosto",
   "gasto": 1171095,
-  "leads": 309,
-  "cpl": 3790,
+  "leads": 314,
+  "cpl": 3730,
   "gasto_mes": 1171095,
-  "leads_mes": 309,
+  "leads_mes": 314,
   "dias_mes": 31
  },
  "alertas": {
@@ -65,7 +75,7 @@
    "comuna": "La Dehesa",
    "tipo": "WhatsApp propiedades",
    "anuncios": 12,
-   "cpl_mes_anterior": 4141
+   "cpl_mes_anterior": 4086
   },
   {
    "gasto": 289794,
@@ -93,7 +103,7 @@
    "comuna": "SCA",
    "tipo": "WhatsApp propiedades",
    "anuncios": 9,
-   "cpl_mes_anterior": 6540
+   "cpl_mes_anterior": 5927
   },
   {
    "gasto": 266206,
@@ -153,12 +163,12 @@
   },
   {
    "gasto": 60812,
-   "leads": 50,
-   "conv_wa": 0,
+   "leads": 51,
+   "conv_wa": 1,
    "leads_form": 50,
    "impresiones": 27557,
    "clics": 1217,
-   "cpl": 1216,
+   "cpl": 1192,
    "campana": "Nuevo director La Reina",
    "comuna": "La Reina",
    "tipo": "Captación nuevo director",
@@ -177,7 +187,7 @@
    "comuna": "La Dehesa",
    "tipo": "Captación nuevo director",
    "anuncios": 2,
-   "cpl_mes_anterior": 824
+   "cpl_mes_anterior": 797
   },
   {
    "gasto": 39836,
@@ -225,8 +235,8 @@
    "gasto_whatsapp": 415985,
    "gasto_director": 0,
    "gasto_otros": 0,
-   "cpl_mes_anterior": 4141,
-   "leads_mes_anterior": 75,
+   "cpl_mes_anterior": 4086,
+   "leads_mes_anterior": 76,
    "gasto_mes_anterior": 310560
   },
   {
@@ -259,8 +269,8 @@
    "gasto_whatsapp": 277656,
    "gasto_director": 0,
    "gasto_otros": 0,
-   "cpl_mes_anterior": 6540,
-   "leads_mes_anterior": 29,
+   "cpl_mes_anterior": 5927,
+   "leads_mes_anterior": 32,
    "gasto_mes_anterior": 189674
   },
   {
@@ -276,8 +286,8 @@
    "gasto_whatsapp": 266206,
    "gasto_director": 0,
    "gasto_otros": 0,
-   "cpl_mes_anterior": 3632,
-   "leads_mes_anterior": 47,
+   "cpl_mes_anterior": 3557,
+   "leads_mes_anterior": 48,
    "gasto_mes_anterior": 170723
   },
   {
@@ -311,12 +321,12 @@
   },
   {
    "gasto": 60812,
-   "leads": 50,
-   "conv_wa": 0,
+   "leads": 51,
+   "conv_wa": 1,
    "leads_form": 50,
    "impresiones": 27557,
    "clics": 1217,
-   "cpl": 1216,
+   "cpl": 1192,
    "comuna": "La Reina"
   },
   {
@@ -1642,8 +1652,8 @@
     "cpl": null,
     "mes_anterior": {
      "gasto": 21359,
-     "leads": 7,
-     "cpl": 3051
+     "leads": 8,
+     "cpl": 2670
     }
    },
    "por_comuna": {},
@@ -1660,8 +1670,8 @@
     "cpl": 4292,
     "mes_anterior": {
      "gasto": 1149736,
-     "leads": 302,
-     "cpl": 3807
+     "leads": 306,
+     "cpl": 3757
     }
    },
    "por_comuna": {
@@ -1689,8 +1699,8 @@
      "cpl": 6117,
      "mes_anterior": {
       "gasto": 310560,
-      "leads": 75,
-      "cpl": 4141
+      "leads": 76,
+      "cpl": 4086
      }
     },
     "La Reina": {
@@ -1731,8 +1741,8 @@
      "cpl": 3967,
      "mes_anterior": {
       "gasto": 189674,
-      "leads": 29,
-      "cpl": 6540
+      "leads": 32,
+      "cpl": 5927
      }
     },
     "Vitacura": {
@@ -4110,14 +4120,5 @@
   ],
   "celulares_revisar": 11,
   "diferencias": []
- },
- "wa_conversaron": {
-  "Las Condes": 3,
-  "SCA": 17,
-  "Vitacura": 31,
-  "La Dehesa": 12,
-  "Departamentos": 10,
-  "La Reina": 3
- },
- "wa_conversaron_fuente": "Meta: personas que mandaron un 2º mensaje (messaging_user_depth_2_message_send), consultado el 1-12-2026"
+ }
 }

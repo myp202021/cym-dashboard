@@ -158,6 +158,7 @@ td.rev{background:#fff7d6}
   <div class="meses" id="meses"></div>
   <div id="v-seg">
   <div class="periodo" id="periodo">Cargando…</div>
+  <section id="leads-meta" style="margin:0 0 14px"></section>
   <div class="comsel"><b>Comuna</b><div class="tabs" id="f-pag"></div></div>
   <section id="vs-ant" style="margin:0 0 14px"></section>
   <div class="sub" id="canal-hoy" style="margin:0 0 8px"></div>
@@ -186,7 +187,7 @@ td.rev{background:#fff7d6}
     <div class="leyenda"><span><i style="background:var(--verde)"></i>CPL bajo el promedio del canal</span><span><i style="background:var(--ambar)"></i>hasta 30% sobre el promedio</span><span><i style="background:var(--rojo)"></i>más de 30% sobre el promedio o sin leads</span></div>
   </section>
 
-  <section id="sec-dir" class="dir-blq"><h2>Búsqueda de directores (no es venta)</h2><div class="sub">Campañas de captación de personas («Nuevo director»). Van aparte: no suman gasto, leads ni CPL de venta</div><div class="kpis k3" id="dir-kpis"></div><div class="tw" id="t-dir"></div><div class="sub" id="otras-camp" style="margin-top:8px"></div></section>
+  <section id="sec-dir" class="dir-blq"><h2>Búsqueda de directores (no es venta)</h2><div class="sub">Campañas de captación de personas («Nuevo director»). Van aparte: no suman gasto, leads ni CPL de venta (sí suman en los leads de la cuenta)</div><div class="kpis k3" id="dir-kpis"></div><div class="tw" id="t-dir"></div><div class="sub" id="otras-camp" style="margin-top:8px"></div></section>
 
 
   </div>
@@ -390,8 +391,8 @@ function render(){
       {k:'leads',t:unidad,bar:1,f:r=>num(r.leads)},{k:'cpl',t:'CPL',f:r=>pill(r.cpl,r.leads,r.gasto,ref)},{k:'cpl_mes_anterior',t:'CPL '+P.nombre.slice(0,3),f:r=>clp(r.cpl_mes_anterior)}],
       camp.length?camp.map(x=>({...x,orden:x.gasto-ordCom(x.comuna)*1e12})):[{orden:0,comuna:'—',campana:'Sin campañas este mes',gasto:0,leads:0,cpl:null,cpl_mes_anterior:null}],{sort:'orden',cero:r=>r.gasto>0&&!r.leads});
   };
-  blq('Formulario','kpis-form','chart-form','t-camp-form','Leads (formularios)');
-  blq('WhatsApp','kpis-wa','chart-wa','t-camp-wa','Conversaciones (leads)');
+  blq('Formulario','kpis-form','chart-form','t-camp-form','Leads (formularios + WhatsApp)');
+  blq('WhatsApp','kpis-wa','chart-wa','t-camp-wa','Leads (WhatsApp + formularios)');
   $('nota-canal').innerHTML=notaOtro.length?'<div class="periodo" style="background:#f3f4f6;border-left:4px solid #9ca3af;padding:8px 12px;border-radius:6px">'+esc(C)+' hoy va por <b>'+ACT.join(' y ')+'</b>. Antes este mes: '+notaOtro.map(esc).join(' · ')+'.</div>':'';
   $('wa-dest').innerHTML=!todas&&ACT.includes('WhatsApp')?`Las conversaciones llegan al WhatsApp de <b>${esc(WA_DEST[C]||'la central CyM')}</b>. WhatsApp no entrega nombre ni teléfono a Meta: el dato queda en el chat del director, por eso aquí se ve gasto, conversaciones y propiedades que las generan.`:'';
   const canalHoy=coms.map(c=>`<b>${esc(c)}</b> ${activo(c).join(' + ')}`).join(' · ');
@@ -404,7 +405,7 @@ function render(){
     const tf=(CN.Formulario||{}).total||{},tw=(CN.WhatsApp||{}).total||{};
     tabla($('t-comuna'),[{k:'o',t:'Comuna',n:1,f:r=>`<a data-c="${esc(r.comuna)}">${esc(r.comuna)}</a>`},
       {k:'fg',t:'Formulario · gasto',f:r=>clp(r.fg),bar:'g'},{k:'fl',t:'Formulario · leads',bar:1},{k:'fc',t:'Formulario · CPL',f:r=>pill(r.fc,r.fl,r.fg,tf.cpl||1)},
-      {k:'wg',t:'WhatsApp · gasto',f:r=>clp(r.wg),bar:'g'},{k:'wl',t:'WhatsApp · conv.',bar:1},{k:'wc',t:'WhatsApp · CPL',f:r=>pill(r.wc,r.wl,r.wg,tw.cpl||1)}],
+      {k:'wg',t:'WhatsApp · gasto',f:r=>clp(r.wg),bar:'g'},{k:'wl',t:'WhatsApp · leads',bar:1},{k:'wc',t:'WhatsApp · CPL',f:r=>pill(r.wc,r.wl,r.wg,tw.cpl||1)}],
       rows,{sort:'o',total:{o:'Total',fg:clp(tf.gasto||0),fl:num(tf.leads||0),fc:clp(tf.cpl),wg:clp(tw.gasto||0),wl:num(tw.leads||0),wc:clp(tw.cpl)}});
     $('t-comuna').onclick=e=>{const a=e.target.closest('[data-c]');if(a){PCOM=a.dataset.c;render();window.__formPinta&&window.__formPinta();scrollTo({top:0,behavior:'smooth'})}};
   }
@@ -416,7 +417,7 @@ function render(){
   $('f-canal-cod').querySelectorAll('button').forEach(b=>b.onclick=()=>{PCAN=b.textContent;render()});
   const cods=PCC.filter(c=>c.canal===PCAN&&enC(c)),refC=cods.reduce((x,c)=>x+c.gasto,0)/Math.max(1,cods.reduce((x,c)=>x+c.leads,0));
   $('sub-codigo').textContent=`${PCAN||''} · ${todas?'todas las comunas':C} · en rojo los códigos con gasto y sin leads`;
-  tabla($('t-codigo'),[{k:'codigo',t:'Código',n:1,f:r=>`${r.codigo}<span class="tag">${r.comuna}</span>`},{k:'gasto',t:'Gasto',f:r=>clp(r.gasto),bar:'g'},{k:'clics',t:'Clics'},{k:'leads',t:PCAN==='WhatsApp'?'Conversaciones':'Leads',bar:1,f:r=>num(r.leads)},{k:'cpl',t:'CPL',f:r=>pill(r.cpl,r.leads,r.gasto,refC)}],cods.length?cods:[{codigo:'—',comuna:'',gasto:0,clics:0,leads:0,cpl:null}],{cero:r=>r.gasto>0&&!r.leads});
+  tabla($('t-codigo'),[{k:'codigo',t:'Código',n:1,f:r=>`${r.codigo}<span class="tag">${r.comuna}</span>`},{k:'gasto',t:'Gasto',f:r=>clp(r.gasto),bar:'g'},{k:'clics',t:'Clics'},{k:'leads',t:'Leads',bar:1,f:r=>num(r.leads)},{k:'cpl',t:'CPL',f:r=>pill(r.cpl,r.leads,r.gasto,refC)}],cods.length?cods:[{codigo:'—',comuna:'',gasto:0,clics:0,leads:0,cpl:null}],{cero:r=>r.gasto>0&&!r.leads});
   const sin=PCC.filter(c=>enC(c)&&c.leads===0&&c.gasto>0&&c.codigo!=='sin código'),gsin=sin.reduce((x,c)=>x+c.gasto,0);
   $('alerta').innerHTML=sin.length?`<div class="alerta">⚠ ${sin.length} código${sin.length===1?'':'s'} con gasto y sin leads${todas?'':' en '+esc(C)}: ${clp(gsin)} (${sin.map(c=>c.codigo+' '+c.canal.toLowerCase()).join(', ')}).</div>`:'';
   // Búsqueda de directores: aparte, también por comuna
@@ -424,12 +425,28 @@ function render(){
   const otras=todas?D.por_campana.filter(c=>!VENTA(c)&&c.tipo!=='Captación nuevo director'&&c.gasto>0):[];
   $('sec-dir').style.display=dirs.length||otras.length?'':'none';
   const dk=todas?D.kpi.directores:((D.directores_por_comuna||[]).find(r=>r.comuna===C)||{gasto:0,leads:0,cpl:null});
-  $('dir-kpis').innerHTML=dirs.length?[['Gasto en búsqueda de directores',clp(dk.gasto)],['Postulantes (formularios)',num(dk.leads)],['Costo por postulante',clp(dk.cpl)]].map(([l,v])=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div></div>`).join(''):'';
+  $('dir-kpis').innerHTML=dirs.length?[['Gasto en búsqueda de directores',clp(dk.gasto)],['Postulantes (formularios + WhatsApp)',num(dk.leads)],['Costo por postulante',clp(dk.cpl)]].map(([l,v])=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div></div>`).join(''):'';
   if(dirs.length)tabla($('t-dir'),[{k:'campana',t:'Campaña',n:1,f:r=>esc(r.campana)},{k:'comuna',t:'Comuna',n:1},{k:'gasto',t:'Gasto',f:r=>clp(r.gasto),bar:'g'},{k:'leads',t:'Postulantes',bar:1,f:r=>num(r.leads)},{k:'cpl',t:'Costo por postulante',f:r=>clp(r.cpl)}],dirs);else $('t-dir').innerHTML='';
   $('otras-camp').innerHTML=otras.length?'Otras campañas (no son venta ni búsqueda de directores): '+otras.map(c=>/^piloto reel/i.test(c.campana)?`${esc(c.campana)} ${clp(c.gasto)} (captación de propietarios, <a href="#reel-ale">ver pestaña Piloto Reel Ale</a>)`:`${esc(c.campana)} ${clp(c.gasto)}`).join(' · '):'';
   organico();
   if(!$('v-vit').classList.contains('oculto'))vitacura();
-  $('pie').textContent=`Fuente: ${D.fuente}. Formulario y WhatsApp se informan por separado: en campañas de formulario solo cuentan los formularios enviados y en WhatsApp solo las conversaciones iniciadas. La búsqueda de directores («Nuevo director») va aparte y no suma. Se actualiza todos los lunes.`;
+  $('pie').textContent=`Fuente: ${D.fuente}. Leads = todo lo que Meta registra en cada campaña: conversaciones de WhatsApp iniciadas + formularios enviados (desde el 2-12-2026 también los de otro canal, igual que Meta). La búsqueda de directores («Nuevo director») y los pilotos van aparte de la venta, pero suman en el total de la cuenta. Se actualiza todos los lunes.`;
+  leadsMeta();
+}
+// 2 dic 2026 (Christopher): leads = la cifra que muestra Meta, desagregada por tipo de campaña según su nombre
+const ANTES_2DIC={'2026-11':'517 (425 de venta + 79 de directores + 13 de pilotos)','2026-10':'624 (495 + 125 + 4)'};
+function leadsMeta(){
+  const el=$('leads-meta'),cu=D.kpi.cuenta;if(!cu){el.innerHTML='';return}
+  const pre=[...IDX].sort((x,y)=>y.mes.localeCompare(x.mes)).find(i=>i.mes<D.mes&&i.leads_cuenta!=null),
+        pil=(cu.campanas_piloto||[]),soloPil=pil.length&&pil.every(c=>/^piloto/i.test(c)),
+        nomPil=soloPil?'Pilotos de captación de dueños':'Pilotos y otras campañas',
+        parcial=D.completo===false?' (mes en curso, parcial)':'';
+  const k=[['Leads en Meta · '+D.titulo.split(' ')[0].toLowerCase()+parcial,num(cu.total),'conversaciones de WhatsApp + formularios de todas las campañas',1],
+    ['Venta de casas por comuna',num(cu.venta),'campañas «WhatsApp - comuna» y «Formulario - comuna»'],
+    ['Directores (reclutamiento)',num(cu.directores),'campañas «Nuevo director …»: buscan personas para trabajar'],
+    [nomPil,num(cu.pilotos),pil.length?pil.map(esc).join(' · '):'sin campañas este mes']];
+  const nota=ANTES_2DIC[D.mes]?`<div class="sub" style="margin-top:6px"><b>Corrección (2-12-2026):</b> hasta el 1-12 este panel mostraba ${ANTES_2DIC[D.mes]}, porque cada campaña contaba solo el resultado de su canal. Desde hoy cuenta todo lo que registra Meta, que es la cifra válida; también cambian los leads y el costo por lead por comuna.</div>`:'';
+  el.innerHTML=`<h2>Leads de la cuenta en Meta</h2><div class="sub">${num(cu.venta)} + ${num(cu.directores)} + ${num(cu.pilotos)} = ${num(cu.total)}, lo mismo que suma Meta (Ads Manager, cuenta de CyM).${pre?` ${pre.titulo.split(' ')[0]}: ${num(pre.leads_cuenta)}.`:''}</div><div class="kpis">${k.map(([l,v,s,d])=>`<div class="kpi ${d?'dest':''}"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('')}</div>${nota}`;
 }
 function resumen(idx){
   const m=[...idx].sort((a,b)=>a.mes.localeCompare(b.mes)),cerr=m.filter(x=>x.completo);
@@ -634,9 +651,7 @@ function vsAnterior(C){const el=document.getElementById('vs-ant');if(!el)return;
   const IA=inv(A),IB=inv(D),pa=A.kpi.gasto_otros||0,pb=D.kpi.gasto_otros||0;
   const sumI=I=>Object.values(I).reduce((a,r)=>({v:a.v+r.v,d:a.d+r.d,t:a.t+r.t,l:a.l+r.l}),{v:0,d:0,t:0,l:0}),sa=sumI(IA),sb=sumI(IB);
   const filaI=(nom,x,y,neg)=>`<tr${neg?' style="font-weight:700;border-top:2px solid #111"':''}><td class="n">${nom}</td><td>${$p(x.v)}</td><td>${$p(x.d)}</td><td><b>${$p(x.t)}</b></td><td>${$p(y.v)}</td><td>${$p(y.d)}</td><td><b>${$p(y.t)}</b></td>${va(x.t,y.t)}</tr>`;
-  // 1 dic 2026: leads de toda la cuenta (venta + directores + pilotos) con la medición de siempre, y por qué Meta muestra más
-  const cuB=D.kpi.cuenta,cuA=A.kpi.cuenta;
-  const CUL=cuB?`<div class="sub" style="margin-top:8px"><b>Leads de toda la cuenta en ${NB}: ${n(cuB.total)}</b> = ${n(cuB.venta)} de venta + ${n(cuB.directores)} de búsqueda de directores + ${n(cuB.pilotos)} de pilotos${cuA?` (${NA}: ${n(cuA.total)} = ${n(cuA.venta)} + ${n(cuA.directores)} + ${n(cuA.pilotos)})`:''}. Meta muestra ${n(cuB.meta_suma)} resultados en la cuenta porque suma también resultados de otro canal: ${n(cuB.wa_en_formulario)} conversaciones de WhatsApp en campañas de formulario, ${n(cuB.form_en_whatsapp)} formularios en campañas de WhatsApp y ${n(cuB.wa_en_directores)} conversaciones en campañas de directores. Esos no se suman aquí: cada campaña cuenta solo el resultado de su canal.</div>`:'';
+  const CUL='';
   const INV=todas?`<h2>Inversión total en Meta · ${NA} y ${NB.toLowerCase()}</h2><div class="sub">Todo lo gastado en la cuenta de CyM: venta de propiedades (formulario + WhatsApp) + búsqueda de directores + pilotos. Fuente: Meta, por campaña.</div><div class="tw"><table><thead><tr><th>Comuna</th><th>${NA.slice(0,3)} · venta</th><th>${NA.slice(0,3)} · directores</th><th>${NA.slice(0,3)} · total</th><th>${NB.slice(0,3)} · venta</th><th>${NB.slice(0,3)} · directores</th><th>${NB.slice(0,3)} · total</th><th>Var. total</th></tr></thead><tbody>${cs6.map(c=>filaI(c,IA[c],IB[c])).join('')}${filaI('Subtotal comunas',sa,sb)}<tr><td class="n">Pilotos</td><td colspan="2"></td><td><b>${$p(pa)}</b></td><td colspan="2"></td><td><b>${$p(pb)}</b></td>${va(pa,pb)}</tr>${filaI('TOTAL CUENTA',{...sa,t:sa.t+pa},{...sb,t:sb.t+pb},1)}</tbody></table></div>${CUL}<div style="height:18px"></div>`:'';
   const LC=todas?`<h2 style="margin-top:18px">Leads y costo por lead por comuna · ${NB.toLowerCase()} contra ${NA}</h2><div class="sub">Leads = conversaciones de WhatsApp + formularios (lo que se mide siempre, fuente Meta). Solo venta de propiedades.</div><div class="tw"><table><thead><tr><th>Comuna</th><th>Inversión ${NA.slice(0,3)}</th><th>Inversión ${NB.slice(0,3)}</th><th>Leads ${NA.slice(0,3)}</th><th>Leads ${NB.slice(0,3)}</th><th>Var.</th><th>CPL ${NA.slice(0,3)}</th><th>CPL ${NB.slice(0,3)}</th><th>Var.</th></tr></thead><tbody>${cs6.concat(['Total']).map(c=>{const x=c==='Total'?sa:IA[c],y=c==='Total'?sb:IB[c],cx=x.l?x.v/x.l:null,cy=y.l?y.v/y.l:null;return `<tr${c==='Total'?' style="font-weight:700;border-top:2px solid #111"':''}><td class="n">${c}</td><td>${$p(x.v)}</td><td>${$p(y.v)}</td><td>${n(x.l)}</td><td><b>${n(y.l)}</b></td>${va(x.l,y.l)}<td>${$p(cx)}</td><td><b>${$p(cy)}</b></td>${va(cx,cy,1)}</tr>`}).join('')}</tbody></table></div>`:'';
   el.innerHTML=INV+`<h2>${NB.charAt(0).toUpperCase()+NB.slice(1)} contra ${NA}${todas?'':' · '+C}</h2><div class="sub">Verde = mejora, rojo = empeora. Costo por lead: bajar es mejorar.${D.completo===false?' Ojo: el mes en curso va parcial.':''}</div><div class="tw"><table><thead><tr><th>Indicador</th><th>${NA}</th><th>${NB}</th><th>Variación</th></tr></thead><tbody>${F.map(r=>`<tr><td class="n">${r[0]}</td><td>${r[1]}</td><td><b>${r[2]}</b></td>${r[3]}</tr>`).join('')}</tbody></table></div>`+LC}

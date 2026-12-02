@@ -9,19 +9,27 @@
  "completo": true,
  "kpi": {
   "gasto": 366361,
-  "leads": 224,
-  "conv_wa": 0,
+  "leads": 232,
+  "conv_wa": 8,
   "leads_form": 224,
   "impresiones": 104627,
   "clics": 4825,
-  "cpl": 1636,
+  "cpl": 1579,
   "gasto_total": 366361,
   "directores": {
    "gasto": 0,
    "leads": 0,
    "cpl": null
   },
-  "gasto_otros": 0
+  "gasto_otros": 0,
+  "cuenta": {
+   "venta": 232,
+   "directores": 0,
+   "pilotos": 0,
+   "total": 232,
+   "meta_suma": 232,
+   "campanas_piloto": []
+  }
  },
  "mes_anterior": null,
  "alertas": {
@@ -32,12 +40,12 @@
  "por_campana": [
   {
    "gasto": 69283,
-   "leads": 42,
-   "conv_wa": 0,
+   "leads": 44,
+   "conv_wa": 2,
    "leads_form": 42,
    "impresiones": 20186,
    "clics": 961,
-   "cpl": 1650,
+   "cpl": 1575,
    "campana": "Clientes potenciales - SCA",
    "comuna": "SCA",
    "tipo": "Formulario propiedades",
@@ -46,12 +54,12 @@
   },
   {
    "gasto": 69197,
-   "leads": 17,
-   "conv_wa": 0,
+   "leads": 18,
+   "conv_wa": 1,
    "leads_form": 17,
    "impresiones": 16991,
    "clics": 488,
-   "cpl": 4070,
+   "cpl": 3844,
    "campana": "Clientes potenciales - Vitacura",
    "comuna": "Vitacura",
    "tipo": "Formulario propiedades",
@@ -74,12 +82,12 @@
   },
   {
    "gasto": 56906,
-   "leads": 89,
-   "conv_wa": 0,
+   "leads": 90,
+   "conv_wa": 1,
    "leads_form": 89,
    "impresiones": 26712,
    "clics": 1654,
-   "cpl": 639,
+   "cpl": 632,
    "campana": "Clientes potenciales - La Reina",
    "comuna": "La Reina",
    "tipo": "Formulario propiedades",
@@ -88,12 +96,12 @@
   },
   {
    "gasto": 56616,
-   "leads": 39,
-   "conv_wa": 0,
+   "leads": 43,
+   "conv_wa": 4,
    "leads_form": 39,
    "impresiones": 17521,
    "clics": 808,
-   "cpl": 1452,
+   "cpl": 1317,
    "campana": "Clientes potenciales - Las Condes",
    "comuna": "Las Condes",
    "tipo": "Formulario propiedades",
@@ -118,12 +126,12 @@
  "por_comuna": [
   {
    "gasto": 69283,
-   "leads": 42,
-   "conv_wa": 0,
+   "leads": 44,
+   "conv_wa": 2,
    "leads_form": 42,
    "impresiones": 20186,
    "clics": 961,
-   "cpl": 1650,
+   "cpl": 1575,
    "comuna": "SCA",
    "anuncios": 3,
    "gasto_whatsapp": 0,
@@ -135,12 +143,12 @@
   },
   {
    "gasto": 69197,
-   "leads": 17,
-   "conv_wa": 0,
+   "leads": 18,
+   "conv_wa": 1,
    "leads_form": 17,
    "impresiones": 16991,
    "clics": 488,
-   "cpl": 4070,
+   "cpl": 3844,
    "comuna": "Vitacura",
    "anuncios": 5,
    "gasto_whatsapp": 0,
@@ -169,12 +177,12 @@
   },
   {
    "gasto": 56906,
-   "leads": 89,
-   "conv_wa": 0,
+   "leads": 90,
+   "conv_wa": 1,
    "leads_form": 89,
    "impresiones": 26712,
    "clics": 1654,
-   "cpl": 639,
+   "cpl": 632,
    "comuna": "La Reina",
    "anuncios": 3,
    "gasto_whatsapp": 0,
@@ -186,12 +194,12 @@
   },
   {
    "gasto": 56616,
-   "leads": 39,
-   "conv_wa": 0,
+   "leads": 43,
+   "conv_wa": 4,
    "leads_form": 39,
    "impresiones": 17521,
    "clics": 808,
-   "cpl": 1452,
+   "cpl": 1317,
    "comuna": "Las Condes",
    "anuncios": 5,
    "gasto_whatsapp": 0,
@@ -223,36 +231,36 @@
  "por_codigo": [
   {
    "gasto": 63143,
-   "leads": 38,
-   "conv_wa": 0,
+   "leads": 40,
+   "conv_wa": 2,
    "leads_form": 38,
    "impresiones": 18896,
    "clics": 887,
-   "cpl": 1662,
+   "cpl": 1579,
    "codigo": "5645",
    "comuna": "SCA",
    "canal": "Formulario"
   },
   {
    "gasto": 53444,
-   "leads": 86,
-   "conv_wa": 0,
+   "leads": 87,
+   "conv_wa": 1,
    "leads_form": 86,
    "impresiones": 25931,
    "clics": 1603,
-   "cpl": 621,
+   "cpl": 614,
    "codigo": "5397",
    "comuna": "La Reina",
    "canal": "Formulario"
   },
   {
    "gasto": 46326,
-   "leads": 11,
-   "conv_wa": 0,
+   "leads": 12,
+   "conv_wa": 1,
    "leads_form": 11,
    "impresiones": 11636,
    "clics": 325,
-   "cpl": 4211,
+   "cpl": 3860,
    "codigo": "5513",
    "comuna": "Vitacura",
    "canal": "Formulario"
@@ -283,12 +291,12 @@
   },
   {
    "gasto": 30576,
-   "leads": 24,
-   "conv_wa": 0,
+   "leads": 28,
+   "conv_wa": 4,
    "leads_form": 24,
    "impresiones": 10702,
    "clics": 512,
-   "cpl": 1274,
+   "cpl": 1092,
    "codigo": "5559",
    "comuna": "Las Condes",
    "canal": "Formulario"
@@ -513,36 +521,36 @@
  "por_codigo_canal": [
   {
    "gasto": 63143,
-   "leads": 38,
-   "conv_wa": 0,
+   "leads": 40,
+   "conv_wa": 2,
    "leads_form": 38,
    "impresiones": 18896,
    "clics": 887,
-   "cpl": 1662,
+   "cpl": 1579,
    "codigo": "5645",
    "comuna": "SCA",
    "canal": "Formulario"
   },
   {
    "gasto": 53444,
-   "leads": 86,
-   "conv_wa": 0,
+   "leads": 87,
+   "conv_wa": 1,
    "leads_form": 86,
    "impresiones": 25931,
    "clics": 1603,
-   "cpl": 621,
+   "cpl": 614,
    "codigo": "5397",
    "comuna": "La Reina",
    "canal": "Formulario"
   },
   {
    "gasto": 46326,
-   "leads": 11,
-   "conv_wa": 0,
+   "leads": 12,
+   "conv_wa": 1,
    "leads_form": 11,
    "impresiones": 11636,
    "clics": 325,
-   "cpl": 4211,
+   "cpl": 3860,
    "codigo": "5513",
    "comuna": "Vitacura",
    "canal": "Formulario"
@@ -573,12 +581,12 @@
   },
   {
    "gasto": 30576,
-   "leads": 24,
-   "conv_wa": 0,
+   "leads": 28,
+   "conv_wa": 4,
    "leads_form": 24,
    "impresiones": 10702,
    "clics": 512,
-   "cpl": 1274,
+   "cpl": 1092,
    "codigo": "5559",
    "comuna": "Las Condes",
    "canal": "Formulario"
@@ -804,12 +812,12 @@
   "Formulario": {
    "total": {
     "gasto": 366361,
-    "leads": 224,
-    "conv_wa": 0,
+    "leads": 232,
+    "conv_wa": 8,
     "leads_form": 224,
     "impresiones": 104627,
     "clics": 4825,
-    "cpl": 1636,
+    "cpl": 1579,
     "mes_anterior": null
    },
    "por_comuna": {
@@ -835,42 +843,42 @@
     },
     "La Reina": {
      "gasto": 56906,
-     "leads": 89,
-     "conv_wa": 0,
+     "leads": 90,
+     "conv_wa": 1,
      "leads_form": 89,
      "impresiones": 26712,
      "clics": 1654,
-     "cpl": 639,
+     "cpl": 632,
      "mes_anterior": null
     },
     "Las Condes": {
      "gasto": 56616,
-     "leads": 39,
-     "conv_wa": 0,
+     "leads": 43,
+     "conv_wa": 4,
      "leads_form": 39,
      "impresiones": 17521,
      "clics": 808,
-     "cpl": 1452,
+     "cpl": 1317,
      "mes_anterior": null
     },
     "SCA": {
      "gasto": 69283,
-     "leads": 42,
-     "conv_wa": 0,
+     "leads": 44,
+     "conv_wa": 2,
      "leads_form": 42,
      "impresiones": 20186,
      "clics": 961,
-     "cpl": 1650,
+     "cpl": 1575,
      "mes_anterior": null
     },
     "Vitacura": {
      "gasto": 69197,
-     "leads": 17,
-     "conv_wa": 0,
+     "leads": 18,
+     "conv_wa": 1,
      "leads_form": 17,
      "impresiones": 16991,
      "clics": 488,
-     "cpl": 4070,
+     "cpl": 3844,
      "mes_anterior": null
     }
    },
@@ -889,7 +897,7 @@
      {
       "fecha": "2026-05-17",
       "gasto": 11482,
-      "leads": 10
+      "leads": 11
      },
      {
       "fecha": "2026-05-18",
@@ -899,12 +907,12 @@
      {
       "fecha": "2026-05-19",
       "gasto": 29486,
-      "leads": 14
+      "leads": 16
      },
      {
       "fecha": "2026-05-20",
       "gasto": 23049,
-      "leads": 16
+      "leads": 18
      },
      {
       "fecha": "2026-05-21",
@@ -924,17 +932,17 @@
      {
       "fecha": "2026-05-24",
       "gasto": 30022,
-      "leads": 19
+      "leads": 20
      },
      {
       "fecha": "2026-05-25",
       "gasto": 24571,
-      "leads": 14
+      "leads": 15
      },
      {
       "fecha": "2026-05-26",
       "gasto": 23705,
-      "leads": 10
+      "leads": 11
      },
      {
       "fecha": "2026-05-27",
@@ -976,7 +984,7 @@
      {
       "fecha": "2026-05-17",
       "gasto": 5891,
-      "leads": 8
+      "leads": 9
      },
      {
       "fecha": "2026-05-18",
@@ -1021,7 +1029,7 @@
      {
       "fecha": "2026-05-26",
       "gasto": 3739,
-      "leads": 0
+      "leads": 1
      },
      {
       "fecha": "2026-05-27",
@@ -1103,7 +1111,7 @@
      {
       "fecha": "2026-05-25",
       "gasto": 3949,
-      "leads": 0
+      "leads": 1
      },
      {
       "fecha": "2026-05-26",
@@ -1252,7 +1260,7 @@
      {
       "fecha": "2026-05-20",
       "gasto": 3327,
-      "leads": 8
+      "leads": 9
      },
      {
       "fecha": "2026-05-21",
@@ -1334,12 +1342,12 @@
      {
       "fecha": "2026-05-19",
       "gasto": 5497,
-      "leads": 1
+      "leads": 3
      },
      {
       "fecha": "2026-05-20",
       "gasto": 3583,
-      "leads": 2
+      "leads": 3
      },
      {
       "fecha": "2026-05-21",
@@ -1359,7 +1367,7 @@
      {
       "fecha": "2026-05-24",
       "gasto": 5063,
-      "leads": 4
+      "leads": 5
      },
      {
       "fecha": "2026-05-25",
@@ -1501,7 +1509,7 @@
   {
    "fecha": "2026-05-17",
    "gasto": 11482,
-   "leads": 10
+   "leads": 11
   },
   {
    "fecha": "2026-05-18",
@@ -1511,12 +1519,12 @@
   {
    "fecha": "2026-05-19",
    "gasto": 29486,
-   "leads": 14
+   "leads": 16
   },
   {
    "fecha": "2026-05-20",
    "gasto": 23049,
-   "leads": 16
+   "leads": 18
   },
   {
    "fecha": "2026-05-21",
@@ -1536,17 +1544,17 @@
   {
    "fecha": "2026-05-24",
    "gasto": 30022,
-   "leads": 19
+   "leads": 20
   },
   {
    "fecha": "2026-05-25",
    "gasto": 24571,
-   "leads": 14
+   "leads": 15
   },
   {
    "fecha": "2026-05-26",
    "gasto": 23705,
-   "leads": 10
+   "leads": 11
   },
   {
    "fecha": "2026-05-27",
@@ -1589,7 +1597,7 @@
    {
     "fecha": "2026-05-17",
     "gasto": 5891,
-    "leads": 8
+    "leads": 9
    },
    {
     "fecha": "2026-05-18",
@@ -1634,7 +1642,7 @@
    {
     "fecha": "2026-05-26",
     "gasto": 3739,
-    "leads": 0
+    "leads": 1
    },
    {
     "fecha": "2026-05-27",
@@ -1716,7 +1724,7 @@
    {
     "fecha": "2026-05-25",
     "gasto": 3949,
-    "leads": 0
+    "leads": 1
    },
    {
     "fecha": "2026-05-26",
@@ -1865,7 +1873,7 @@
    {
     "fecha": "2026-05-20",
     "gasto": 3327,
-    "leads": 8
+    "leads": 9
    },
    {
     "fecha": "2026-05-21",
@@ -1947,12 +1955,12 @@
    {
     "fecha": "2026-05-19",
     "gasto": 5497,
-    "leads": 1
+    "leads": 3
    },
    {
     "fecha": "2026-05-20",
     "gasto": 3583,
-    "leads": 2
+    "leads": 3
    },
    {
     "fecha": "2026-05-21",
@@ -1972,7 +1980,7 @@
    {
     "fecha": "2026-05-24",
     "gasto": 5063,
-    "leads": 4
+    "leads": 5
    },
    {
     "fecha": "2026-05-25",

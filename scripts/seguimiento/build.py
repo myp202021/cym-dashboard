@@ -57,8 +57,10 @@ def codigo(anuncio):
 # 16 nov 2026 (Christopher: "no mezcles"): cada canal cuenta SOLO su resultado. WhatsApp = conversaciones; formulario de
 # venta y búsqueda de directores = formularios. Meta reporta conversaciones sueltas en campañas de formulario y viceversa: no suman.
 def tipo_de(a): return a.get('tipo') or clasifica(a.get('campana'))[1]
-def wa_de(a): return int(a.get('conv_wa', 0)) if tipo_de(a) in ('WhatsApp propiedades', 'Marca / otros') else 0
-def form_de(a): return int(a.get('leads_form', 0)) if tipo_de(a) != 'WhatsApp propiedades' else 0
+# 2 dic 2026 (Christopher): la cifra válida es la que muestra Meta. Cada campaña cuenta TODOS sus resultados (conversaciones
+# de WhatsApp iniciadas + formularios), también los de otro canal; así el total del panel = lo que suma Meta (nov: 573).
+def wa_de(a): return int(a.get('conv_wa', 0) or 0)
+def form_de(a): return int(a.get('leads_form', 0) or 0)
 def leads(a): return wa_de(a) + form_de(a)
 
 def cargar_meta():
@@ -319,17 +321,13 @@ def main():
     td = tot(dirs)
     kpi['directores'] = dict(gasto=td['gasto'], leads=td['leads'], cpl=td['cpl'])
     kpi['gasto_otros'] = round(sum(r['gasto'] for r in ads if r['tipo'] == 'Marca / otros'))
-    # 1 dic 2026: total de la cuenta (venta + directores + pilotos) con la misma medición, y lo que Meta suma de más si se
-    # cuentan también los resultados secundarios (conversaciones en campañas de formulario y formularios en campañas de WhatsApp)
+    # 2 dic 2026 (Christopher): leads de la cuenta = lo que muestra Meta, desagregado por tipo de campaña según su nombre:
+    # comunas (venta de casas: «WhatsApp - X», «Formulario - X»), directores (reclutamiento: «Nuevo director X») y pilotos (el resto).
     pil = [r for r in ads if r['tipo'] == 'Marca / otros']
-    sec = lambda rs, campo: sum(int(r.get(campo, 0) or 0) for r in rs)
-    form_camps = [r for r in ads if r['tipo'] == 'Formulario propiedades']
-    wa_camps = [r for r in ads if r['tipo'] == 'WhatsApp propiedades']
     kpi['cuenta'] = dict(venta=kpi['leads'], directores=td['leads'], pilotos=sum(leads(r) for r in pil),
                          total=kpi['leads'] + td['leads'] + sum(leads(r) for r in pil),
-                         meta_suma=sec(ads, 'conv_wa') + sec(ads, 'leads_form'),
-                         wa_en_formulario=sec(form_camps, 'conv_wa'), form_en_whatsapp=sec(wa_camps, 'leads_form'),
-                         wa_en_directores=sec(dirs, 'conv_wa'))
+                         meta_suma=sum(int(r.get('conv_wa', 0) or 0) + int(r.get('leads_form', 0) or 0) for r in ads),
+                         campanas_piloto=sorted({r['campana'] for r in pil if leads(r) or r['gasto']}))
     dias_prev = calendar.monthrange(y if m > 1 else y - 1, m - 1 if m > 1 else 12)[1]
     tp = tot(venta_prev)
     f = 1 if completo else dias / dias_prev  # mes cerrado: contra el mes anterior completo; mes en curso: mismo ritmo de días
@@ -406,7 +404,7 @@ def main():
     idx = [i for i in idx if i['mes'] != MES] + [dict(mes=MES, titulo=out['titulo'], hasta=hasta, completo=completo,
            gasto=kpi['gasto'], leads=kpi['leads'], conv_wa=kpi['conv_wa'], leads_form=kpi['leads_form'], cpl=kpi['cpl'],
            gasto_total=kpi['gasto_total'], directores=kpi['directores']['leads'], gasto_directores=kpi['directores']['gasto'],
-           organico=out['organico'].get('total'), organico_contactados=out['organico'].get('con_contacto'))]
+           organico=out['organico'].get('total'), organico_contactados=out['organico'].get('con_contacto'), leads_cuenta=kpi['cuenta']['total'])]
     json.dump(sorted(idx, key=lambda i: i['mes'], reverse=True), open(idx_p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     sc = [c for c in por_campana if c['comuna'] == SIN_COMUNA]
     print(f"{out['titulo']}: gasto ${kpi['gasto']:,} · leads {kpi['leads']} · CPL ${kpi['cpl'] or 0:,} · orgánico {out['organico']['estado']}"

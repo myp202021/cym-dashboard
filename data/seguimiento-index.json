@@ -5,15 +5,16 @@
   "hasta": "2026-11-30",
   "completo": true,
   "gasto": 1249052,
-  "leads": 425,
-  "conv_wa": 260,
-  "leads_form": 165,
-  "cpl": 2939,
+  "leads": 477,
+  "conv_wa": 294,
+  "leads_form": 183,
+  "cpl": 2619,
   "gasto_total": 1410442,
-  "directores": 79,
+  "directores": 83,
   "gasto_directores": 76625,
   "organico": 293,
-  "organico_contactados": 159
+  "organico_contactados": 159,
+  "leads_cuenta": 573
  },
  {
   "mes": "2026-10",
@@ -21,15 +22,16 @@
   "hasta": "2026-10-31",
   "completo": true,
   "gasto": 1827918,
-  "leads": 495,
-  "conv_wa": 490,
+  "leads": 498,
+  "conv_wa": 493,
   "leads_form": 5,
-  "cpl": 3693,
+  "cpl": 3671,
   "gasto_total": 2135704,
-  "directores": 125,
+  "directores": 129,
   "gasto_directores": 292794,
   "organico": 318,
-  "organico_contactados": 164
+  "organico_contactados": 164,
+  "leads_cuenta": 631
  },
  {
   "mes": "2026-09",
@@ -42,10 +44,11 @@
   "leads_form": 0,
   "cpl": 4292,
   "gasto_total": 2152396,
-  "directores": 107,
+  "directores": 108,
   "gasto_directores": 167730,
   "organico": 220,
-  "organico_contactados": 135
+  "organico_contactados": 135,
+  "leads_cuenta": 518
  },
  {
   "mes": "2026-08",
@@ -53,15 +56,16 @@
   "hasta": "2026-08-31",
   "completo": true,
   "gasto": 1171095,
-  "leads": 309,
-  "conv_wa": 302,
-  "leads_form": 7,
-  "cpl": 3790,
+  "leads": 314,
+  "conv_wa": 303,
+  "leads_form": 11,
+  "cpl": 3730,
   "gasto_total": 1364643,
-  "directores": 30,
+  "directores": 31,
   "gasto_directores": 63034,
   "organico": null,
-  "organico_contactados": null
+  "organico_contactados": null,
+  "leads_cuenta": 346
  },
  {
   "mes": "2026-07",
@@ -69,15 +73,16 @@
   "hasta": "2026-07-31",
   "completo": true,
   "gasto": 1649363,
-  "leads": 398,
-  "conv_wa": 9,
+  "leads": 439,
+  "conv_wa": 50,
   "leads_form": 389,
-  "cpl": 4144,
+  "cpl": 3757,
   "gasto_total": 1731151,
   "directores": 0,
   "gasto_directores": 0,
   "organico": null,
-  "organico_contactados": null
+  "organico_contactados": null,
+  "leads_cuenta": 439
  },
  {
   "mes": "2026-06",
@@ -85,15 +90,16 @@
   "hasta": "2026-06-30",
   "completo": true,
   "gasto": 1713214,
-  "leads": 372,
-  "conv_wa": 0,
+  "leads": 402,
+  "conv_wa": 30,
   "leads_form": 372,
-  "cpl": 4605,
+  "cpl": 4262,
   "gasto_total": 1736431,
   "directores": 0,
   "gasto_directores": 0,
   "organico": null,
-  "organico_contactados": null
+  "organico_contactados": null,
+  "leads_cuenta": 403
  },
  {
   "mes": "2026-05",
@@ -101,14 +107,15 @@
   "hasta": "2026-05-31",
   "completo": true,
   "gasto": 366361,
-  "leads": 224,
-  "conv_wa": 0,
+  "leads": 232,
+  "conv_wa": 8,
   "leads_form": 224,
-  "cpl": 1636,
+  "cpl": 1579,
   "gasto_total": 366361,
   "directores": 0,
   "gasto_directores": 0,
   "organico": null,
-  "organico_contactados": null
+  "organico_contactados": null,
+  "leads_cuenta": 232
  }
 ]
