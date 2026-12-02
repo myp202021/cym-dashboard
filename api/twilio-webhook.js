@@ -4,18 +4,18 @@
  */
 
 import { readFileSync } from 'fs';
+import { join } from 'path';
+import { autenticado, abreviar } from './_acceso.js';
 
 export default async function handler(req, res) {
   if (req.method === 'GET') {
-    // Serve fiscalizacion data
+    // 2-12-2026: se sirve la copia del deploy (sin teléfonos y con nombre abreviado), ya no el archivo crudo de GitHub.
     try {
-      const resp = await fetch('https://raw.githubusercontent.com/myp202021/cym-dashboard/main/fiscalizacion.json?t=' + Date.now());
-      if (resp.ok) {
-        const data = await resp.json();
-        res.setHeader('Access-Control-Allow-Origin', '*');
-        res.setHeader('Cache-Control', 's-maxage=30, must-revalidate');
-        return res.status(200).json(data);
-      }
+      const data = JSON.parse(readFileSync(join(process.cwd(), 'fiscalizacion.json'), 'utf8'));
+      const conDatos = autenticado(req);
+      if (!conDatos) data.leads = (data.leads || []).map(l => ({ ...l, nombre: abreviar(l.nombre), telefono: '', wa_respuesta_raw: String(l.wa_respuesta_raw || '').replace(/\+?\d[\d\s.-]{7,}\d/g, '•••') }));
+      res.setHeader('Cache-Control', 'private, no-store');
+      return res.status(200).json(data);
     } catch (e) {}
     return res.status(200).json({ leads: [] });
   }

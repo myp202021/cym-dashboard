@@ -34,6 +34,9 @@
     "api/meta-sondeo.js": {
       "includeFiles": "data/propiedades-catalogo.json",
       "maxDuration": 60
+    },
+    "api/twilio-webhook.js": {
+      "includeFiles": "fiscalizacion.json"
     }
   },
   "redirects": [
@@ -55,6 +58,11 @@
     {
       "source": "/scripts/:path*",
       "destination": "/seguimiento",
+      "permanent": false
+    },
+    {
+      "source": "/fiscalizacion.json",
+      "destination": "/fiscalizacion",
       "permanent": false
     }
   ]

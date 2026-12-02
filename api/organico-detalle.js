@@ -72,7 +72,8 @@ export default async function handler(req, res) {
   }
   if (accion === 'estado') return res.status(200).json({ autenticado: autenticado(req) });
 
-  // 13-oct-2026: sin clave por pedido de Christopher
+  // 13-oct-2026 quedó sin clave; 2-12-2026 vuelve a pedir la clave del panel (nombres y celulares). El panel ya muestra el login.
+  if (!autenticado(req)) return res.status(401).json({ error: 'Ingresa la clave del panel' });
   const mes = String(req.query.mes || '');
   if (mes !== 'todos' && !/^\d{4}-\d{2}$/.test(mes)) return res.status(400).json({ error: 'mes=AAAA-MM o todos' });
   let filas;

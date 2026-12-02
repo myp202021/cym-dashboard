@@ -149,3 +149,10 @@ CyM_Dashboard/
 3. Agregar fila en "Gasto consolidado"
 4. Agregar en `PRIORIDAD` map en index.html
 5. Push a main → deploy automático
+
+## Datos personales en rutas públicas (2-12-2026)
+- Sin la cookie de la clave del panel (`/api/organico-detalle?accion=login` o link directo) ninguna ruta entrega teléfono ni correo, y el nombre sale abreviado («María J.»). Helper: `api/_acceso.js`.
+- `/api/piloto-reel`: JSON sin teléfono/correo; CSV completo solo con cookie o `&k=HMAC(CYM_COOKIE_SECRET,'cym-planilla-piloto-reel')`. Copia fija completa al 2-12 en la carpeta Drive del piloto.
+- `/api/organico-detalle?mes=`: vuelve a exigir la clave (401 sin cookie; el panel muestra el login).
+- `/api/sheets`: solo las 9 pestañas que usa el panel; sin cookie, columnas de teléfono/correo vacías y nombre abreviado.
+- `/api/twilio-webhook` (GET) lee `fiscalizacion.json` del deploy; `fiscalizacion.json` y `data/piloto-whatsapp.json` quedaron sin teléfonos (copias completas en `scripts/seguimiento/raw/`, fuera de git). `/fiscalizacion.json` redirige al panel.
