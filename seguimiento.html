@@ -438,8 +438,8 @@ const ANTES_2DIC={'2026-11':'517 (425 de venta + 79 de directores + 13 de piloto
 function leadsMeta(){
   const el=$('leads-meta'),cu=D.kpi.cuenta;if(!cu){el.innerHTML='';return}
   const pre=[...IDX].sort((x,y)=>y.mes.localeCompare(x.mes)).find(i=>i.mes<D.mes&&i.leads_cuenta!=null),
-        pil=(cu.campanas_piloto||[]),soloPil=pil.length&&pil.every(c=>/^piloto/i.test(c)),
-        nomPil=soloPil?'Pilotos de captación de dueños':'Pilotos y otras campañas',
+        pil=(cu.campanas_piloto||[]),soloPil=pil.length&&pil.every(c=>/^piloto/i.test(c)),dueños=pil.length&&pil.every(c=>/reel|vendedor|dueñ/i.test(c)),
+        nomPil=dueños?'Pilotos de captación de dueños':soloPil?'Pilotos':'Pilotos y otras campañas',
         parcial=D.completo===false?' (mes en curso, parcial)':'';
   const k=[['Leads en Meta · '+D.titulo.split(' ')[0].toLowerCase()+parcial,num(cu.total),'conversaciones de WhatsApp + formularios de todas las campañas',1],
     ['Venta de casas por comuna',num(cu.venta),'campañas «WhatsApp - comuna» y «Formulario - comuna»'],
