@@ -5,7 +5,8 @@ import { autenticado, abreviar } from './_acceso.js';
 
 const SHEET_ID = '11lsrC9TrlAlKNJ4qIiBzsiEY1gTe_tomENTjmW0duwE';
 const PERMITIDAS = new Set(['LAS CONDES', 'LA DEHESA', 'VITACURA', 'SCA', 'LA REINA', 'DEPARTAMENTOS', 'Gasto consolidado', 'Gasto Mayo', 'Gasto Junio']);
-const PERSONALES = /phone|tel[eé]fono|celular|e-?mail|correo|whatsapp/i;
+const PERSONALES = /^(phone_number|phone|tel[eé]fono|celular|e-?mail|correo)$/i;
+const NOMBRES = /^(full_name|nombre|nombre completo)$/i; // ojo: «Nombre Campaña» NO es dato personal
 
 function parseCSV(t) {
   const F = []; let f = [], c = '', q = false;
@@ -36,8 +37,8 @@ export default async function handler(req, res) {
     if (!autenticado(req)) {
       const F = parseCSV(text);
       const cab = (F[0] || []).map(String);
-      const borrar = cab.map(k => PERSONALES.test(k));
-      const nombre = cab.map(k => /full_name|nombre/i.test(k));
+      const borrar = cab.map(k => PERSONALES.test(k.trim()));
+      const nombre = cab.map(k => NOMBRES.test(k.trim()));
       text = F.map((fila, i) => i === 0 ? fila.map(celda).join(',') : fila.map((v, j) => celda(borrar[j] ? '' : nombre[j] ? abreviar(v) : ocultar(v))).join(',')).join('\n');
     }
     // Sin caché compartida: la CDN no distingue cookies
