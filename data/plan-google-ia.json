@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "fuente": "Manual Google e IA CyM y Manual de redes CyM (plan de 90 días, 23-11-2026 al 17-02-2027)",
   "quien": {
     "M&P": "Muller y Pérez (cympropiedadeschile.cl, Google Ads, ficha y Bing)",
@@ -587,6 +587,13 @@
           "fecha": "4-12",
           "estado": "pendiente",
           "nota": "Google aún no las rastrea (son del 24-11)."
+        },
+        {
+          "tarea": "Nota interna M&P (Francisco y Camila): conversión «Solicitud de presupuesto» al cargar la portada",
+          "quien": "M&P",
+          "fecha": "2-12",
+          "estado": "pendiente",
+          "nota": "Al abrir la portada de cympropiedades.cl se registra el evento «Solicitud de presupuesto» en Google Analytics (G-52T9G8JFN6) sin que nadie envíe el formulario (revisado 1-12). Francisco y Camila: revisar en Google Ads si esa conversión está importada como primaria; si lo está, cuenta visitas como solicitudes. No se cambió nada en las campañas. Siguiente paso: confirmar con quien administra el contenedor de Tag Manager del sitio que el evento salte solo al enviar el formulario."
         }
       ]
     }
