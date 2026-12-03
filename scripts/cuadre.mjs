@@ -109,6 +109,10 @@ for (const [ym, d] of Object.entries(meses)) {
   if (d.serie_diaria?.length) {
     const sg = suma(d.serie_diaria, 'gasto'), sl = suma(d.serie_diaria, 'leads')
     if (Math.abs(sg - k.gasto) > TOL + d.serie_diaria.length) err(donde, `el gráfico diario suma ${clp(sg)} y el total de venta es ${clp(k.gasto)}`)
+    // 3 dic 2026: el eje del gráfico diario no se salta días (un día sin gasto va con 0)
+    { const fs = d.serie_diaria.map(x => x.fecha), falt = []
+      for (let t = Date.parse(fs[0] + 'T00:00Z'), fin = Date.parse(d.hasta + 'T00:00Z'); t <= fin; t += 864e5) { const f = new Date(t).toISOString().slice(0, 10); if (!fs.includes(f)) falt.push(f) }
+      if (falt.length) err(donde, `al gráfico diario le faltan días: ${falt.join(', ')}`) }
     if (sl !== k.leads) aviso(donde, `el gráfico diario suma ${sl} leads y el total del mes es ${k.leads} (Meta por día vs. mes completo; el total que se muestra es ${k.leads})`)
   }
 

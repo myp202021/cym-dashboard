@@ -17,7 +17,7 @@ Uso: python3 scripts/seguimiento/build.py 2026-10
 """
 import json, os, re, sys, unicodedata, calendar
 from collections import defaultdict, Counter
-from datetime import date
+from datetime import date, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 RAW = os.path.join(ROOT, 'scripts', 'seguimiento', 'raw')
@@ -354,6 +354,11 @@ def main():
     for r in diario:
         if clasifica(r['campana'])[1] not in PROPIEDADES: continue  # serie = solo campañas de venta
         serie[r['fecha']]['gasto'] += r['gasto']; serie[r['fecha']]['leads'] += leads(r)
+    # 3 dic 2026: un día sin gasto ni leads (ej. 26-11) no viene en el diario de Meta → igual va en la serie con 0,
+    # para que el eje del gráfico no se salte el día. Desde el primer día con datos hasta «hasta».
+    if serie:
+        _d0, _d1 = date.fromisoformat(min(serie)), date.fromisoformat(max(max(serie), hasta))
+        for _i in range((_d1 - _d0).days + 1): serie[(_d0 + timedelta(days=_i)).isoformat()]
     serie = [dict(fecha=f, gasto=round(v['gasto']), leads=v['leads']) for f, v in sorted(serie.items())]
     # 12 nov 2026 (Christopher: "se tiene que poder ver por comuna"): serie diaria de venta por comuna
     sc_ = defaultdict(lambda: defaultdict(lambda: dict(gasto=0, leads=0)))

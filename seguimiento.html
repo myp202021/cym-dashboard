@@ -166,15 +166,15 @@ td.rev{background:#fff7d6}
   <div class="alerta-wrap" id="alerta"></div>
 
   <section class="canal-blq" id="blq-form"><h2><span class="canal fo">Formulario</span> Campañas de formulario (con datos del cliente)</h2>
-    <div class="sub">Campañas de venta de propiedades con formulario de Meta: el cliente deja nombre, teléfono y correo. Cada lead llega por correo al director de la comuna (copia a M&amp;P). Leads = formularios enviados</div>
+    <div class="sub">Campañas de venta de propiedades con formulario de Meta: el cliente deja nombre, teléfono y correo. Cada formulario llega por correo al director de la comuna (copia a M&amp;P). Leads = todo lo que generan estas campañas: formularios enviados + conversaciones de WhatsApp abiertas desde el anuncio</div>
     <div class="kpis k4" id="kpis-form"></div>
     <div class="chart" id="chart-form"></div>
     <div class="tw" id="t-camp-form"></div>
-    <div id="sec-form" style="display:none;margin-top:14px"><h3 style="margin:8px 0 4px">Leads de formulario recibidos</h3><div class="tabs" id="f-form" style="margin:0 0 6px"></div><div class="sub" id="form-dest" style="margin:0 0 6px"></div><div class="tw" id="t-form"></div></div>
+    <div id="sec-form" style="display:none;margin-top:14px"><h3 style="margin:8px 0 4px">Formularios que llegaron a la planilla</h3><div class="tabs" id="f-form" style="margin:0 0 6px"></div><div class="sub" id="form-dest" style="margin:0 0 6px"></div><div class="tw" id="t-form"></div></div>
   </section>
 
   <section class="canal-blq" id="blq-wa"><h2><span class="canal wa">WhatsApp</span> Campañas de WhatsApp</h2>
-    <div class="sub">Campañas de venta de propiedades que abren una conversación de WhatsApp con el director (no traen datos: el teléfono queda en el chat). Leads = conversaciones iniciadas</div>
+    <div class="sub">Campañas de venta de propiedades que abren una conversación de WhatsApp con el director (no traen datos: el teléfono queda en el chat). Leads = todo lo que generan estas campañas: conversaciones de WhatsApp iniciadas + formularios enviados desde el anuncio</div>
     <div class="sub" id="wa-dest" style="margin:0 0 8px"></div><div class="kpis k4" id="kpis-wa"></div>
     <div class="chart" id="chart-wa"></div>
     <div class="tw" id="t-camp-wa"></div>
@@ -367,7 +367,7 @@ function render(){
   const C=PCOM,todas=C==='Todas',enC=r=>todas||r.comuna===C;vsAnterior(C);
   $('f-pag').innerHTML=['Todas',...coms].map(c=>`<button class="${c===C?'on':''}" data-c="${c}">${c==='Todas'?'Todas las comunas':c}</button>`).join('');
   $('f-pag').querySelectorAll('button').forEach(b=>b.onclick=()=>{PCOM=b.dataset.c;render();window.__formPinta&&window.__formPinta()});
-  $('periodo').innerHTML=`<b>${D.titulo}</b> · <b>${todas?'Todas las comunas':esc(C)}</b> · del ${fl(D.desde)} al ${fl(D.hasta)} · actualizado ${new Date(D.generado).toLocaleString('es-CL',{dateStyle:'medium',timeStyle:'short'})}`;
+  $('periodo').innerHTML=`<b>${D.titulo}</b> · <b>${todas?'Todas las comunas':esc(C)}</b> · del ${fl(D.desde)} al ${fl(D.hasta)} · cifras de Meta al ${new Date(D.generado).toLocaleString('es-CL',{dateStyle:'medium',timeStyle:'short'})}`;
   const comp=D.completo?P.nombre+' completo':'mismos días de '+P.nombre;
   // 16 nov 2026 (Christopher): Vitacura y La Dehesa van por formulario y el resto por WhatsApp → cada comuna muestra SU canal.
   // Canal activo = el que tuvo gasto en los últimos 4 días del período; el otro solo aparece como nota si gastó este mes.
@@ -377,7 +377,7 @@ function render(){
   window.FORM_COMS=coms.filter(c=>activo(c).includes('Formulario'));
   const WA_DEST={'Las Condes':'Anita Hernández','La Reina':'Anita Hernández','SCA':'Benjamín Ceballos','Departamentos':'Caro Paoletti'};
   const notaOtro=[];
-  const blq=(cn,idK,idCh,idT,unidad)=>{
+  const blq=(cn,idK,idCh,idT,unidad,rot)=>{
     const sec=$(idK).closest('section'),c=CN[cn],k=c?(todas?c.total:c.por_comuna[C]):null;
     if(!ACT.includes(cn)){sec.style.display='none';if(k&&k.gasto>0){const se=(c.serie[C]||[]).filter(d=>d.gasto>0);notaOtro.push(`${cn==='Formulario'?'Formulario':'WhatsApp'}: corrió ${se.length?'del '+fcorta(se[0].fecha)+' al '+fcorta(se[se.length-1].fecha):'este mes'}, ${clp(k.gasto)} y ${num(k.leads)} ${cn==='Formulario'?'leads':'conversaciones'} (campaña pausada)`)}return}
     const camp=D.por_campana.filter(x=>x.tipo===(cn==='WhatsApp'?'WhatsApp propiedades':'Formulario propiedades')&&enC(x)&&(x.gasto>0||x.leads>0));
@@ -387,7 +387,7 @@ function render(){
     const pm=kk.mes_anterior&&kk.mes_anterior.leads>=5&&kk.mes_anterior.gasto>=kk.gasto*0.2?kk.mes_anterior:null;
     $(idK).innerHTML=[
       ['Gasto',clp(kk.gasto),pm?`${comp}: ${clp(pm.gasto)}`+delta(kk.gasto,pm.gasto):`sin base comparable en ${P.nombre}`],
-      [unidad,num(kk.leads),pm?`${comp}: ${num(pm.leads)}`+delta(kk.leads,pm.leads):'—'],
+      [rot,num(kk.leads),`${num(kk.leads_form||0)} formularios + ${num(kk.conv_wa||0)} conversaciones de WhatsApp`+(pm?` · ${comp}: ${num(pm.leads)}`+delta(kk.leads,pm.leads):'')],
       ['Costo por lead',clp(kk.cpl),pm&&pm.cpl?`${P.nombre}: ${clp(pm.cpl)}`+delta(kk.cpl,pm.cpl,true):'—'],
       ['Clics',num(kk.clics),`${num(kk.impresiones)} impresiones`]
     ].map(([l,v,sub])=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${sub}</div></div>`).join('');
@@ -397,8 +397,8 @@ function render(){
       {k:'leads',t:unidad,bar:1,f:r=>num(r.leads)},{k:'cpl',t:'CPL',f:r=>pill(r.cpl,r.leads,r.gasto,ref)},{k:'cpl_mes_anterior',t:'CPL '+P.nombre.slice(0,3),f:r=>clp(r.cpl_mes_anterior)}],
       camp.length?camp.map(x=>({...x,orden:x.gasto-ordCom(x.comuna)*1e12})):[{orden:0,comuna:'—',campana:'Sin campañas este mes',gasto:0,leads:0,cpl:null,cpl_mes_anterior:null}],{sort:'orden',cero:r=>r.gasto>0&&!r.leads});
   };
-  blq('Formulario','kpis-form','chart-form','t-camp-form','Leads (formularios + WhatsApp)');
-  blq('WhatsApp','kpis-wa','chart-wa','t-camp-wa','Leads (WhatsApp + formularios)');
+  blq('Formulario','kpis-form','chart-form','t-camp-form','Leads (formularios + WhatsApp)','Leads de las campañas de formulario');
+  blq('WhatsApp','kpis-wa','chart-wa','t-camp-wa','Leads (WhatsApp + formularios)','Leads de las campañas de WhatsApp');
   $('nota-canal').innerHTML=notaOtro.length?'<div class="periodo" style="background:#f3f4f6;border-left:4px solid #9ca3af;padding:8px 12px;border-radius:6px">'+esc(C)+' hoy va por <b>'+ACT.join(' y ')+'</b>. Antes este mes: '+notaOtro.map(esc).join(' · ')+'.</div>':'';
   $('wa-dest').innerHTML=!todas&&ACT.includes('WhatsApp')?`Las conversaciones llegan al WhatsApp de <b>${esc(WA_DEST[C]||'la central CyM')}</b>. WhatsApp no entrega nombre ni teléfono a Meta: el dato queda en el chat del director, por eso aquí se ve gasto, conversaciones y propiedades que las generan.`:'';
   const canalHoy=coms.map(c=>`<b>${esc(c)}</b> ${activo(c).join(' + ')}`).join(' · ');
@@ -410,8 +410,8 @@ function render(){
     const rows=coms.map(c=>({comuna:c,fg:(F[c]||{}).gasto||0,fl:(F[c]||{}).leads||0,fc:(F[c]||{}).cpl,wg:(W[c]||{}).gasto||0,wl:(W[c]||{}).leads||0,wc:(W[c]||{}).cpl,o:-ordCom(c)}));
     const tf=(CN.Formulario||{}).total||{},tw=(CN.WhatsApp||{}).total||{};
     tabla($('t-comuna'),[{k:'o',t:'Comuna',n:1,f:r=>`<a data-c="${esc(r.comuna)}">${esc(r.comuna)}</a>`},
-      {k:'fg',t:'Formulario · gasto',f:r=>clp(r.fg),bar:'g'},{k:'fl',t:'Formulario · leads',bar:1},{k:'fc',t:'Formulario · CPL',f:r=>pill(r.fc,r.fl,r.fg,tf.cpl||1)},
-      {k:'wg',t:'WhatsApp · gasto',f:r=>clp(r.wg),bar:'g'},{k:'wl',t:'WhatsApp · leads',bar:1},{k:'wc',t:'WhatsApp · CPL',f:r=>pill(r.wc,r.wl,r.wg,tw.cpl||1)}],
+      {k:'fg',t:'Formulario · gasto',f:r=>clp(r.fg),bar:'g'},{k:'fl',t:'Formulario · leads (formularios + WhatsApp)',bar:1},{k:'fc',t:'Formulario · CPL',f:r=>pill(r.fc,r.fl,r.fg,tf.cpl||1)},
+      {k:'wg',t:'WhatsApp · gasto',f:r=>clp(r.wg),bar:'g'},{k:'wl',t:'WhatsApp · leads (WhatsApp + formularios)',bar:1},{k:'wc',t:'WhatsApp · CPL',f:r=>pill(r.wc,r.wl,r.wg,tw.cpl||1)}],
       rows,{sort:'o',total:{o:'Total',fg:clp(tf.gasto||0),fl:num(tf.leads||0),fc:clp(tf.cpl),wg:clp(tw.gasto||0),wl:num(tw.leads||0),wc:clp(tw.cpl)}});
     $('t-comuna').onclick=e=>{const a=e.target.closest('[data-c]');if(a){PCOM=a.dataset.c;render();window.__formPinta&&window.__formPinta();scrollTo({top:0,behavior:'smooth'})}};
   }
@@ -466,7 +466,7 @@ function resumen(idx){
   pts.forEach((p,i)=>s+=`<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="#eb3d60" stroke="#fff" stroke-width="2"/><text x="${p[0]}" y="${p[1]-12}" font-size="13" font-weight="800" text-anchor="middle" fill="#eb3d60" stroke="#fff" stroke-width="4" paint-order="stroke">${m[i].leads} leads</text>`);
   $('res-chart').innerHTML=s+'</svg><div class="leyenda"><span><i style="background:#111"></i>Gasto (miles CLP, eje izq.)</span><span><i style="background:#eb3d60"></i>Leads (eje der.)</span><span><i style="background:#111;opacity:.35"></i>Mes en curso (parcial)</span></div>';
   const ref=tg/tl,rows=m.map((x,i)=>({...x,mesN:x.titulo+(x.completo?'':' · parcial'),dcpl:i&&m[i-1].cpl?Math.round((x.cpl-m[i-1].cpl)/m[i-1].cpl*100):null,org:x.organico==null?null:x.organico}));
-  tabla($('res-tabla'),[{k:'mes',t:'Mes',n:1,f:r=>`<a href="?mes=${r.mes}#seguimiento" style="color:inherit">${r.mesN}</a>`},{k:'gasto',t:'Gasto',f:r=>clp(r.gasto),bar:'g'},{k:'leads_form',t:'Formulario (venta)',f:r=>num(r.leads_form||0)},{k:'conv_wa',t:'WhatsApp'},{k:'leads',t:'Leads de venta',bar:1,f:r=>num(r.leads)},{k:'directores',t:'Directores (aparte)',f:r=>r.directores==null?'—':num(r.directores)},{k:'cpl',t:'CPL',f:r=>pill(r.cpl,r.leads,r.gasto,ref)},{k:'dcpl',t:'CPL vs mes ant.',f:r=>r.dcpl==null?'—':r.dcpl===0?'= 0%':`<span class="${r.dcpl<0?'up':'down'}">${r.dcpl>0?'▲':'▼'} ${Math.abs(r.dcpl)}%</span>`},{k:'org',t:'Orgánicos',f:r=>r.org==null?'—':`${r.org} <span class="tag">${r.organico_contactados} contact.</span>`}],rows,{sort:'mes'});
+  tabla($('res-tabla'),[{k:'mes',t:'Mes',n:1,f:r=>`<a href="?mes=${r.mes}#seguimiento" style="color:inherit">${r.mesN}</a>`},{k:'gasto',t:'Gasto',f:r=>clp(r.gasto),bar:'g'},{k:'leads_form',t:'Formularios enviados (venta)',f:r=>num(r.leads_form||0)},{k:'conv_wa',t:'Conversaciones de WhatsApp (venta)'},{k:'leads',t:'Leads de venta',bar:1,f:r=>num(r.leads)},{k:'directores',t:'Directores (aparte)',f:r=>r.directores==null?'—':num(r.directores)},{k:'cpl',t:'CPL',f:r=>pill(r.cpl,r.leads,r.gasto,ref)},{k:'dcpl',t:'CPL vs mes ant.',f:r=>r.dcpl==null?'—':r.dcpl===0?'= 0%':`<span class="${r.dcpl<0?'up':'down'}">${r.dcpl>0?'▲':'▼'} ${Math.abs(r.dcpl)}%</span>`},{k:'org',t:'Orgánicos',f:r=>r.org==null?'—':`${r.org} <span class="tag">${r.organico_contactados} contact.</span>`}],rows,{sort:'mes'});
 }
 
 let IDX=[];
@@ -649,7 +649,7 @@ function vsAnterior(C){const el=document.getElementById('vs-ant');if(!el)return;
   const a=f(A),b=f(D),$p=v=>v==null?'—':'$'+Math.round(v).toLocaleString('es-CL'),n=v=>v==null?'—':Math.round(v).toLocaleString('es-CL');
   const va=(x,y,inv)=>{if(x==null||y==null||!x)return '<td>—</td>';const v=(y/x-1)*100,bien=inv?v<0:v>0;return `<td style="font-weight:700;color:${Math.abs(v)<0.5?'#555':bien?'#15803d':'#b91c1c'}">${v>0?'+':''}${v.toFixed(0)}%</td>`};
   const NA=(A.mes_anterior&&D.mes_anterior?D.mes_anterior.nombre:'Mes anterior'),NB=(D.titulo||'este mes').replace(/ 20\d\d/,'').toLowerCase();
-  const F=[['Inversión en venta (sin directores ni pilotos)',$p(a.g),$p(b.g),va(a.g,b.g)],['Leads',n(a.l),n(b.l),va(a.l,b.l)],['Costo por lead',$p(a.cpl),$p(b.cpl),va(a.cpl,b.cpl,1)],['  · WhatsApp',n(a.wa),n(b.wa),va(a.wa,b.wa)],['  · Formulario',n(a.fo),n(b.fo),va(a.fo,b.fo)],['Clics',n(a.cl),n(b.cl),va(a.cl,b.cl)],['Impresiones',n(a.im),n(b.im),va(a.im,b.im)],['CTR',a.ctr==null?'—':a.ctr.toFixed(2)+'%',b.ctr==null?'—':b.ctr.toFixed(2)+'%',va(a.ctr,b.ctr)],['Directores: inversión',$p(a.dg),$p(b.dg),va(a.dg,b.dg)],['Directores: leads',n(a.dl),n(b.dl),va(a.dl,b.dl)],['Directores: costo por lead',$p(a.dcpl),$p(b.dcpl),va(a.dcpl,b.dcpl,1)]];
+  const F=[['Inversión en venta (sin directores ni pilotos)',$p(a.g),$p(b.g),va(a.g,b.g)],['Leads',n(a.l),n(b.l),va(a.l,b.l)],['Costo por lead',$p(a.cpl),$p(b.cpl),va(a.cpl,b.cpl,1)],['  · conversaciones de WhatsApp (de todas las campañas de venta)',n(a.wa),n(b.wa),va(a.wa,b.wa)],['  · formularios enviados (de todas las campañas de venta)',n(a.fo),n(b.fo),va(a.fo,b.fo)],['Clics',n(a.cl),n(b.cl),va(a.cl,b.cl)],['Impresiones',n(a.im),n(b.im),va(a.im,b.im)],['CTR',a.ctr==null?'—':a.ctr.toFixed(2)+'%',b.ctr==null?'—':b.ctr.toFixed(2)+'%',va(a.ctr,b.ctr)],['Directores: inversión',$p(a.dg),$p(b.dg),va(a.dg,b.dg)],['Directores: leads',n(a.dl),n(b.dl),va(a.dl,b.dl)],['Directores: costo por lead',$p(a.dcpl),$p(b.dcpl),va(a.dcpl,b.dcpl,1)]];
   const cs6=['Vitacura','La Dehesa','Las Condes','SCA','La Reina','Departamentos'];
   const inv=X=>{const o={};cs6.forEach(c=>{const r=(X.por_comuna||[]).find(z=>z.comuna===c)||{},v=r.gasto||0,d=((X.directores_por_comuna||[]).find(z=>z.comuna===c)||{}).gasto||0;o[c]={v,d,t:v+d,l:r.leads||0}});return o};
   const IA=inv(A),IB=inv(D),pa=A.kpi.gasto_otros||0,pb=D.kpi.gasto_otros||0;
@@ -676,14 +676,15 @@ const col=(cab,fila,pre)=>{const i=cab.findIndex(k=>k.startsWith(pre));return i<
 async function bajar(){const out=[];for(const [h,n] of HOJAS){const r=await fetch('/api/sheets?sheet='+encodeURIComponent(h));if(!r.ok)throw new Error(h);const F=csv(await r.text());const cab=F[0]||[];F.slice(1).forEach(f=>{const camp=col(cab,f,'campaign_name'),fn=col(cab,f,'form_name');if(!/^formularios?\s*-/i.test(camp)&&!/^formulario venta/i.test(fn))return;/* 1 dic 2026: también leads con campaña ilegible (error de permisos de Meta) u orgánicos del mismo formulario */out.push({fecha:col(cab,f,'created_time'),comuna:n,nombre:col(cab,f,'full_name'),tel:col(cab,f,'phone_number').replace(/^p:/,''),email:col(cab,f,'email'),busca:col(cab,f,'¿qué_tipo'),interes:col(cab,f,'¿cuál_es_su_presupuesto'),fin:col(cab,f,'¿cuál_es_tu_método'),plazo:col(cab,f,'¿en_qué_plazo'),cod:col(cab,f,'ad_name').slice(0,4),camp:camp})})}return out.sort((a,b)=>b.fecha.localeCompare(a.fecha))}
 const limpia=t=>t.replace(/_/g,' ');
 const DEST={'Vitacura':'Alejandro Ceballos','La Dehesa':'María Eugenia Olave','Las Condes':'Anita Hernández','SCA':'Benjamín Ceballos','La Reina':'James Robeson','Deptos':'Caro Paoletti'};
-async function pinta(){const mes=document.getElementById('mes').value;const sec=document.getElementById('sec-form');if(!mes||mes<'2026-10'){sec.style.display='none';return}sec.style.display='';const el=document.getElementById('t-form'),de=document.getElementById('form-dest');try{if(!LEADS){el.textContent='Cargando…';LEADS=await bajar()}
+async function pinta(){const mes=document.getElementById('mes').value;const sec=document.getElementById('sec-form');if(!mes||mes<'2026-10'){sec.style.display='none';return}sec.style.display='';const el=document.getElementById('t-form'),de=document.getElementById('form-dest');try{if(!LEADS){el.textContent='Cargando…';LEADS=await bajar();window.__formHora=new Date()}
   // 16 nov 2026: sigue la comuna elegida arriba (todas las comunas tienen formulario desde el 30 oct)
   const PC=window.PCOM||'Todas';if(window.__pcAnt!==PC){window.FCL=PC;window.__pcAnt=PC}const FCm=(window.FCL||'Todas')==='Departamentos'?'Deptos':(window.FCL||'Todas');const FCOMS=(window.FORM_COMS||[]).map(c=>c==='Departamentos'?'Deptos':c);const M=LEADS.filter(x=>x.fecha.startsWith(mes));/* 1 dic 2026: todas las comunas con leads de formulario */const L=FCm==='Todas'?M:M.filter(x=>x.comuna===FCm);
   const cnt={};M.forEach(x=>cnt[x.comuna]=(cnt[x.comuna]||0)+1);
   const nom=c=>c==='Deptos'?'Departamentos':c;const tb=document.getElementById('f-form');
   tb.innerHTML=['Todas',...Object.keys(cnt)].map(c=>`<button class="${(c==='Todas'?FCm==='Todas':c===FCm)?'on':''}" data-c="${nom(c)}">${c==='Todas'?'Todas':esc(nom(c))} (${c==='Todas'?M.length:cnt[c]})</button>`).join('');
   tb.querySelectorAll('button').forEach(b=>b.onclick=()=>{window.FCL=b.dataset.c;pinta()});
-  de.innerHTML=FCm==='Todas'?`${M.length} lead${M.length===1?'':'s'} este mes · `+Object.entries(cnt).map(([c,n])=>`${esc(c==='Deptos'?'Departamentos':c)} ${n}`).join(' · ')+' · cada uno le llega por correo al director de su comuna (copia a M&amp;P)':`${L.length} lead${L.length===1?'':'s'} este mes · le llegan por correo a <b>${esc(DEST[FCm]||'contacto CyM')}</b> (copia a M&amp;P)`;
+  const mesN=((document.getElementById('mes').selectedOptions[0]||{}).text||'este mes').replace(/ 20\d\d/,'').toLowerCase(),hora=' · planilla en vivo, consultada el '+(window.__formHora||new Date()).toLocaleString('es-CL',{dateStyle:'medium',timeStyle:'short'});
+  de.innerHTML=FCm==='Todas'?`${M.length} formulario${M.length===1?'':'s'} recibido${M.length===1?'':'s'} en ${esc(mesN)} · `+Object.entries(cnt).map(([c,n])=>`${esc(c==='Deptos'?'Departamentos':c)} ${n}`).join(' · ')+' · cada uno le llega por correo al director de su comuna (copia a M&amp;P). Solo formularios: no incluye conversaciones de WhatsApp'+hora:`${L.length} formulario${L.length===1?'':'s'} recibido${L.length===1?'':'s'} en ${esc(mesN)} · le llegan por correo a <b>${esc(DEST[FCm]||'contacto CyM')}</b> (copia a M&amp;P)`+hora;
   const CT=LEADS.some(x=>x.tel||x.email);/* 2-12-2026: sin la clave del panel la planilla llega sin teléfono ni correo */
   el.innerHTML=L.length?`<table><thead><tr><th style="text-align:left">Fecha</th><th style="text-align:left">Comuna</th><th style="text-align:left">Código</th><th style="text-align:left">Nombre</th>${CT?'<th style="text-align:left">Teléfono</th><th style="text-align:left">Correo</th>':''}<th style="text-align:left">Busca</th><th style="text-align:left">Interés</th><th style="text-align:left">Financiamiento</th><th style="text-align:left">Plazo</th></tr></thead><tbody>${L.map(x=>`<tr>${[x.fecha.slice(0,16).replace('T',' '),x.comuna==='Deptos'?'Departamentos':x.comuna,x.cod,x.nombre,...(CT?[x.tel,x.email]:[]),limpia(x.busca),limpia(x.interes),limpia(x.fin),limpia(x.plazo)].map(v=>`<td style="text-align:left">${esc(v)}</td>`).join('')}</tr>`).join('')}</tbody></table>`:'Sin leads de formulario este mes en esta comuna.';if(L.length&&!CT&&window.loginDatos)loginDatos(el,'Ver teléfonos y correos',()=>{LEADS=null;pinta()})}catch(e){el.textContent='No se pudo leer la planilla: '+e.message}}
 window.__formPinta=pinta;
