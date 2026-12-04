@@ -61,6 +61,29 @@ tbody tr.total td { background: #EEF2FF; font-weight: 800; color: #1a202c; borde
 </style>
 </head>
 <body>
+<div class="myp-sapo" role="note" aria-label="Miramos todo">
+<style>
+.myp-sapo{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:radial-gradient(120% 140% at 0% 0%,#2b2478 0%,#0d1d58 45%,#081542 100%);color:#fff;display:flex;align-items:center;gap:16px;padding:10px 20px;position:relative;overflow:hidden;z-index:50}
+.myp-sapo .s{position:relative;width:74px;flex-shrink:0;aspect-ratio:1056/952}
+.myp-sapo .s img{width:100%;height:100%;object-fit:contain;animation:myp-flota 5.5s ease-in-out infinite;position:relative}
+.myp-sapo .s::before,.myp-sapo .s::after{content:"";position:absolute;left:50%;top:50%;width:70%;aspect-ratio:1;border-radius:50%;border:2px solid rgba(212,247,0,.55);transform:translate(-50%,-50%) scale(.6);animation:myp-ping 2.6s ease-out infinite}
+.myp-sapo .s::after{animation-delay:1.3s}
+.myp-sapo p{margin:0;font-size:18px;font-weight:900;letter-spacing:-.01em;white-space:nowrap}.myp-sapo p em{font-style:normal;color:#D4F700;text-shadow:0 0 16px rgba(212,247,0,.45)}
+.myp-sapo ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.myp-sapo li{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;font-size:12.5px;font-weight:700;background:rgba(8,21,66,.7);border:1px solid var(--c);box-shadow:0 6px 16px -8px var(--c);opacity:0;animation:myp-sale .6s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:var(--d)}
+.myp-sapo li i{width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c)}
+@keyframes myp-flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes myp-ping{0%{transform:translate(-50%,-50%) scale(.6);opacity:.9}100%{transform:translate(-50%,-50%) scale(1.6);opacity:0}}
+@keyframes myp-sale{from{opacity:0;transform:translate(-12px,8px) scale(.85)}to{opacity:1;transform:none}}
+@media (max-width:640px){.myp-sapo{padding:10px 12px;gap:10px;align-items:flex-start}.myp-sapo .s{width:54px}.myp-sapo p{font-size:15px;margin-bottom:6px}.myp-sapo li{font-size:11.5px;padding:4px 9px}}
+@media (prefers-reduced-motion:reduce){.myp-sapo *,.myp-sapo .s::before,.myp-sapo .s::after{animation:none!important;opacity:1!important}}
+@media print{.myp-sapo{display:none}}
+</style>
+<div class="s" aria-hidden="true"><img src="https://www.mulleryperez.cl/home/sapo-radar-sm.webp" alt=""></div>
+<div><p>Miramos <em>todo</em>:</p><ul><li style="--c:#00A0DF;--d:0.15s"><i></i>tu competencia</li><li style="--c:#EB00F1;--d:0.27s"><i></i>tus campañas</li><li style="--c:#D4F700;--d:0.39s"><i></i>tus resultados</li><li style="--c:#8668D2;--d:0.51s"><i></i>tu negocio</li><li style="--c:#00A0DF;--d:0.63s"><i></i>cómo te ves en la IA</li></ul></div>
+</div>
+<script>try{if(window.self!==window.top){var b=document.querySelector(".myp-sapo");if(b)b.style.display="none"}}catch(e){}</script>
+
 <div class="container">
 
 <div style="display:flex;gap:8px;padding:12px 0;">
