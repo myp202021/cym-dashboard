@@ -41,6 +41,108 @@
   "dias_mes": 30,
   "mismos_dias": 8
  },
+ "mes_anterior_mismos_dias": {
+  "dias": 8,
+  "kpi": {
+   "gasto": 308380,
+   "leads": 86,
+   "conv_wa": 42,
+   "leads_form": 44,
+   "impresiones": 59178,
+   "clics": 1975,
+   "cpl": 3586,
+   "directores": {
+    "gasto": 12293,
+    "leads": 7,
+    "cpl": 1756
+   },
+   "gasto_otros": 0
+  },
+  "por_comuna": [
+   {
+    "gasto": 114808,
+    "leads": 30,
+    "conv_wa": 3,
+    "leads_form": 27,
+    "impresiones": 28179,
+    "clics": 934,
+    "cpl": 3827,
+    "comuna": "Vitacura"
+   },
+   {
+    "gasto": 64031,
+    "leads": 15,
+    "conv_wa": 13,
+    "leads_form": 2,
+    "impresiones": 7138,
+    "clics": 225,
+    "cpl": 4269,
+    "comuna": "Departamentos"
+   },
+   {
+    "gasto": 60347,
+    "leads": 16,
+    "conv_wa": 10,
+    "leads_form": 6,
+    "impresiones": 11186,
+    "clics": 300,
+    "cpl": 3772,
+    "comuna": "SCA"
+   },
+   {
+    "gasto": 37616,
+    "leads": 15,
+    "conv_wa": 12,
+    "leads_form": 3,
+    "impresiones": 5897,
+    "clics": 269,
+    "cpl": 2508,
+    "comuna": "Las Condes"
+   },
+   {
+    "gasto": 20076,
+    "leads": 8,
+    "conv_wa": 2,
+    "leads_form": 6,
+    "impresiones": 4357,
+    "clics": 203,
+    "cpl": 2510,
+    "comuna": "La Dehesa"
+   },
+   {
+    "gasto": 11502,
+    "leads": 2,
+    "conv_wa": 2,
+    "leads_form": 0,
+    "impresiones": 2421,
+    "clics": 44,
+    "cpl": 5751,
+    "comuna": "La Reina"
+   }
+  ],
+  "directores_por_comuna": [
+   {
+    "gasto": 12293,
+    "leads": 6,
+    "conv_wa": 0,
+    "leads_form": 6,
+    "impresiones": 4100,
+    "clics": 109,
+    "cpl": 2049,
+    "comuna": "Departamentos"
+   },
+   {
+    "gasto": 0,
+    "leads": 1,
+    "conv_wa": 1,
+    "leads_form": 0,
+    "impresiones": 0,
+    "clics": 0,
+    "cpl": null,
+    "comuna": "Vitacura"
+   }
+  ]
+ },
  "alertas": {
   "codigos_sin_leads": 1,
   "gasto_sin_leads": 991,

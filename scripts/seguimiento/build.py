@@ -334,7 +334,7 @@ def main():
     ritmo_prev = dict(gasto=round(tp['gasto'] * f), leads=round(tp['leads'] * f), cpl=tp['cpl'],
                       gasto_mes=tp['gasto'], leads_mes=tp['leads'], dias_mes=dias_prev) if ads_prev else None
     # 9 dic 2026: mes en curso → el mes anterior se compara con lo REAL de los mismos días (diario de Meta), nunca prorrateado.
-    real_prev = None
+    real_prev = None; mismos = None
     if not completo:
         yp, mp_ = (y, m - 1) if m > 1 else (y - 1, 12)
         pp = os.path.join(RAW, f'cym-meta-{yp}-{mp_:02d}.json')
@@ -344,8 +344,15 @@ def main():
             for r in dp:
                 if int(r['fecha'][8:10]) <= dias:
                     c_, t_ = clasifica(r['campana']); real_prev.append(dict(r, comuna=c_, tipo=t_))
+            todo_prev = real_prev
             real_prev = [r for r in real_prev if r['tipo'] in PROPIEDADES]
             tr = tot(real_prev)
+            dprev = [r for r in todo_prev if r['tipo'] == 'Captación nuevo director']; tdp = tot(dprev)
+            kp = dict(tr); kp['directores'] = dict(gasto=tdp['gasto'], leads=tdp['leads'], cpl=tdp['cpl'])
+            kp['gasto_otros'] = round(sum(r['gasto'] for r in todo_prev if r['tipo'] == 'Marca / otros'))
+            mismos = dict(dias=dias, kpi=kp,
+                          por_comuna=agrupa(real_prev, lambda r: r['comuna'], lambda k, rs: dict(comuna=k)),
+                          directores_por_comuna=agrupa(dprev, lambda r: r['comuna'], lambda k, rs: dict(comuna=k)))
             ritmo_prev = dict(gasto=tr['gasto'], leads=tr['leads'], cpl=tr['cpl'], gasto_mes=tp['gasto'], leads_mes=tp['leads'],
                               dias_mes=dias_prev, mismos_dias=dias)
     por_campana = agrupa(ads, lambda r: r['campana'], lambda k, rs: dict(campana=k, comuna=rs[0]['comuna'], tipo=rs[0]['tipo'], anuncios=len(rs)))
@@ -419,6 +426,7 @@ def main():
                generado=d.get('generado'), fuente='Meta Ads (cuenta act_2505215759834007), atribución por defecto',
                completo=completo, kpi=kpi,
                mes_anterior=dict(nombre=MESES[(m - 2) % 12], **ritmo_prev) if ritmo_prev else None,
+               mes_anterior_mismos_dias=mismos,
                alertas=dict(codigos_sin_leads=len(sin_leads), gasto_sin_leads=round(sum(c['gasto'] for c in sin_leads)),
                             gasto_whatsapp=round(sum(r['gasto'] for r in props))),
                por_campana=por_campana, por_comuna=por_comuna, directores_por_comuna=directores_por_comuna, por_codigo=por_codigo, por_codigo_canal=por_codigo_canal, canales=canales, serie_diaria=serie, serie_por_comuna=serie_por_comuna,
