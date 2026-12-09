@@ -42,6 +42,8 @@
   "leads_mes": 402,
   "dias_mes": 30
  },
+ "mes_anterior_mismos_dias": null,
+ "por_codigo_comparacion": "mes anterior completo",
  "alertas": {
   "codigos_sin_leads": 5,
   "gasto_sin_leads": 31223,
@@ -333,6 +335,9 @@
    "cpl": 3361,
    "codigo": "5178",
    "comuna": "SCA",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -345,6 +350,9 @@
    "cpl": 9283,
    "codigo": "4608",
    "comuna": "SCA",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -357,6 +365,9 @@
    "cpl": 15558,
    "codigo": "5281",
    "comuna": "Vitacura",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -369,6 +380,9 @@
    "cpl": 4216,
    "codigo": "5641",
    "comuna": "Vitacura",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -381,6 +395,9 @@
    "cpl": 5797,
    "codigo": "5760",
    "comuna": "Vitacura",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -393,6 +410,9 @@
    "cpl": 5859,
    "codigo": "5724",
    "comuna": "La Dehesa",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -405,6 +425,9 @@
    "cpl": 7026,
    "codigo": "4742",
    "comuna": "Departamentos",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -417,6 +440,9 @@
    "cpl": 3043,
    "codigo": "5737",
    "comuna": "Departamentos",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -429,6 +455,9 @@
    "cpl": 4994,
    "codigo": "4815",
    "comuna": "La Dehesa",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -441,6 +470,9 @@
    "cpl": 4110,
    "codigo": "5633",
    "comuna": "Departamentos",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -453,6 +485,9 @@
    "cpl": 2251,
    "codigo": "3030",
    "comuna": "La Dehesa",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -465,6 +500,9 @@
    "cpl": 3639,
    "codigo": "5401",
    "comuna": "La Dehesa",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -477,6 +515,9 @@
    "cpl": 3546,
    "codigo": "5260",
    "comuna": "La Reina",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -489,6 +530,9 @@
    "cpl": 4150,
    "codigo": "5693",
    "comuna": "Las Condes",
+   "gasto_mes_anterior": 34655,
+   "leads_mes_anterior": 12,
+   "cpl_mes_anterior": 2888,
    "canal": "Formulario"
   },
   {
@@ -501,6 +545,9 @@
    "cpl": 3064,
    "codigo": "5378",
    "comuna": "Las Condes",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -513,6 +560,9 @@
    "cpl": 2647,
    "codigo": "5749",
    "comuna": "Las Condes",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -525,6 +575,9 @@
    "cpl": 1756,
    "codigo": "5450",
    "comuna": "La Reina",
+   "gasto_mes_anterior": 681,
+   "leads_mes_anterior": 1,
+   "cpl_mes_anterior": 681,
    "canal": "Formulario"
   },
   {
@@ -537,6 +590,9 @@
    "cpl": 1113,
    "codigo": "5750",
    "comuna": "Las Condes",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -549,6 +605,9 @@
    "cpl": 7544,
    "codigo": "5412",
    "comuna": "SCA",
+   "gasto_mes_anterior": 55071,
+   "leads_mes_anterior": 7,
+   "cpl_mes_anterior": 7867,
    "canal": "Formulario"
   },
   {
@@ -561,6 +620,9 @@
    "cpl": 6122,
    "codigo": "5219",
    "comuna": "SCA",
+   "gasto_mes_anterior": 51917,
+   "leads_mes_anterior": 8,
+   "cpl_mes_anterior": 6490,
    "canal": "Formulario"
   },
   {
@@ -573,6 +635,9 @@
    "cpl": 12160,
    "codigo": "5689",
    "comuna": "SCA",
+   "gasto_mes_anterior": 113683,
+   "leads_mes_anterior": 15,
+   "cpl_mes_anterior": 7579,
    "canal": "Formulario"
   },
   {
@@ -585,6 +650,9 @@
    "cpl": 1799,
    "codigo": "5240",
    "comuna": "Vitacura",
+   "gasto_mes_anterior": 54647,
+   "leads_mes_anterior": 16,
+   "cpl_mes_anterior": 3415,
    "canal": "Formulario"
   },
   {
@@ -597,6 +665,9 @@
    "cpl": 3040,
    "codigo": "5256",
    "comuna": "Vitacura",
+   "gasto_mes_anterior": 51285,
+   "leads_mes_anterior": 20,
+   "cpl_mes_anterior": 2564,
    "canal": "Formulario"
   },
   {
@@ -609,6 +680,9 @@
    "cpl": 10515,
    "codigo": "5610",
    "comuna": "Vitacura",
+   "gasto_mes_anterior": 81390,
+   "leads_mes_anterior": 6,
+   "cpl_mes_anterior": 13565,
    "canal": "Formulario"
   },
   {
@@ -621,6 +695,9 @@
    "cpl": 6919,
    "codigo": "5697",
    "comuna": "Vitacura",
+   "gasto_mes_anterior": 41400,
+   "leads_mes_anterior": 3,
+   "cpl_mes_anterior": 13800,
    "canal": "Formulario"
   },
   {
@@ -633,6 +710,9 @@
    "cpl": 20301,
    "codigo": "5660",
    "comuna": "La Dehesa",
+   "gasto_mes_anterior": 42354,
+   "leads_mes_anterior": 2,
+   "cpl_mes_anterior": 21177,
    "canal": "Formulario"
   },
   {
@@ -645,6 +725,9 @@
    "cpl": 3986,
    "codigo": "5671",
    "comuna": "La Dehesa",
+   "gasto_mes_anterior": 90487,
+   "leads_mes_anterior": 24,
+   "cpl_mes_anterior": 3770,
    "canal": "Formulario"
   },
   {
@@ -657,6 +740,9 @@
    "cpl": 3976,
    "codigo": "5634",
    "comuna": "La Dehesa",
+   "gasto_mes_anterior": 44421,
+   "leads_mes_anterior": 6,
+   "cpl_mes_anterior": 7404,
    "canal": "Formulario"
   },
   {
@@ -669,6 +755,9 @@
    "cpl": 9800,
    "codigo": "5649",
    "comuna": "La Dehesa",
+   "gasto_mes_anterior": 85349,
+   "leads_mes_anterior": 13,
+   "cpl_mes_anterior": 6565,
    "canal": "Formulario"
   },
   {
@@ -681,6 +770,9 @@
    "cpl": 1689,
    "codigo": "5435",
    "comuna": "La Reina",
+   "gasto_mes_anterior": 36140,
+   "leads_mes_anterior": 28,
+   "cpl_mes_anterior": 1291,
    "canal": "Formulario"
   },
   {
@@ -693,6 +785,9 @@
    "cpl": 2598,
    "codigo": "5436",
    "comuna": "La Reina",
+   "gasto_mes_anterior": 36653,
+   "leads_mes_anterior": 7,
+   "cpl_mes_anterior": 5236,
    "canal": "Formulario"
   },
   {
@@ -705,6 +800,9 @@
    "cpl": 2533,
    "codigo": "5562",
    "comuna": "Las Condes",
+   "gasto_mes_anterior": 35515,
+   "leads_mes_anterior": 12,
+   "cpl_mes_anterior": 2960,
    "canal": "Formulario"
   },
   {
@@ -717,6 +815,9 @@
    "cpl": 5568,
    "codigo": "5527",
    "comuna": "Las Condes",
+   "gasto_mes_anterior": 38920,
+   "leads_mes_anterior": 7,
+   "cpl_mes_anterior": 5560,
    "canal": "Formulario"
   },
   {
@@ -729,6 +830,9 @@
    "cpl": null,
    "codigo": "5382",
    "comuna": "Departamentos",
+   "gasto_mes_anterior": 33370,
+   "leads_mes_anterior": 7,
+   "cpl_mes_anterior": 4767,
    "canal": "Formulario"
   },
   {
@@ -741,6 +845,9 @@
    "cpl": 2682,
    "codigo": "5735",
    "comuna": "Departamentos",
+   "gasto_mes_anterior": 21165,
+   "leads_mes_anterior": 18,
+   "cpl_mes_anterior": 1176,
    "canal": "Formulario"
   },
   {
@@ -753,6 +860,9 @@
    "cpl": 1808,
    "codigo": "5730",
    "comuna": "Las Condes",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   },
   {
@@ -765,6 +875,9 @@
    "cpl": 3406,
    "codigo": "5854",
    "comuna": "Las Condes",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "WhatsApp"
   },
   {
@@ -777,6 +890,9 @@
    "cpl": 6737,
    "codigo": "5842",
    "comuna": "Las Condes",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "WhatsApp"
   },
   {
@@ -789,6 +905,9 @@
    "cpl": 6277,
    "codigo": "5723",
    "comuna": "Vitacura",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "WhatsApp"
   },
   {
@@ -801,6 +920,9 @@
    "cpl": null,
    "codigo": "5123",
    "comuna": "Vitacura",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "WhatsApp"
   },
   {
@@ -813,6 +935,9 @@
    "cpl": 5767,
    "codigo": "5628",
    "comuna": "SCA",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "WhatsApp"
   },
   {
@@ -825,6 +950,9 @@
    "cpl": null,
    "codigo": "5080",
    "comuna": "La Dehesa",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "WhatsApp"
   },
   {
@@ -837,6 +965,9 @@
    "cpl": null,
    "codigo": "5032",
    "comuna": "La Dehesa",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "WhatsApp"
   },
   {
@@ -849,6 +980,9 @@
    "cpl": null,
    "codigo": "5614",
    "comuna": "Vitacura",
+   "gasto_mes_anterior": 0,
+   "leads_mes_anterior": 0,
+   "cpl_mes_anterior": null,
    "canal": "Formulario"
   }
  ],

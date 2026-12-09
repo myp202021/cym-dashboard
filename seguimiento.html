@@ -417,7 +417,7 @@ function render(){
     const se=c&&c.serie[todas?'Todas':C];if(se&&se.length)chart(se,idCh);else $(idCh).innerHTML='';
     const ref=kk.cpl||1;
     tabla($(idT),[{k:'orden',t:'Comuna',n:1,f:r=>esc(r.comuna)},{k:'campana',t:'Campaña',n:1,f:r=>esc(r.campana)+(gastoRec(cn,r.comuna)>0?'':' <span class="tag">pausada</span>')},{k:'gasto',t:'Gasto',f:r=>clp(r.gasto),bar:'g'},
-      {k:'leads',t:unidad,bar:1,f:r=>num(r.leads)},{k:'cpl',t:'CPL',f:r=>pill(r.cpl,r.leads,r.gasto,ref)},{k:'cpl_mes_anterior',t:'CPL '+P.nombre.slice(0,3),f:r=>clp(r.cpl_mes_anterior)}],
+      {k:'leads',t:unidad,bar:1,f:r=>num(r.leads)},{k:'cpl',t:'CPL',f:r=>pill(r.cpl,r.leads,r.gasto,ref)},{k:'cpl_mes_anterior',t:'CPL '+P.nombre.slice(0,3)+(D.completo===false&&D.mes_anterior_mismos_dias?` 1–${D.mes_anterior_mismos_dias.dias}`:''),f:r=>clp(r.cpl_mes_anterior)}],
       camp.length?camp.map(x=>({...x,orden:x.gasto-ordCom(x.comuna)*1e12})):[{orden:0,comuna:'—',campana:'Sin campañas este mes',gasto:0,leads:0,cpl:null,cpl_mes_anterior:null}],{sort:'orden',cero:r=>r.gasto>0&&!r.leads});
   };
   blq('Formulario','kpis-form','chart-form','t-camp-form','Leads (formularios + WhatsApp)','Leads de las campañas de formulario');
@@ -446,7 +446,14 @@ function render(){
   $('f-canal-cod').querySelectorAll('button').forEach(b=>b.onclick=()=>{PCAN=b.textContent;render()});
   const cods=PCC.filter(c=>c.canal===PCAN&&enC(c)),refC=cods.reduce((x,c)=>x+c.gasto,0)/Math.max(1,cods.reduce((x,c)=>x+c.leads,0));
   $('sub-codigo').textContent=`${PCAN||''} · ${todas?'todas las comunas':C} · en rojo los códigos con gasto y sin leads`;
-  tabla($('t-codigo'),[{k:'codigo',t:'Código',n:1,f:r=>`${r.codigo}<span class="tag">${r.comuna}</span>`},{k:'gasto',t:'Gasto',f:r=>clp(r.gasto),bar:'g'},{k:'clics',t:'Clics'},{k:'leads',t:'Leads',bar:1,f:r=>num(r.leads)},{k:'cpl',t:'CPL',f:r=>pill(r.cpl,r.leads,r.gasto,refC)}],cods.length?cods:[{codigo:'—',comuna:'',gasto:0,clics:0,leads:0,cpl:null}],{cero:r=>r.gasto>0&&!r.leads});
+  // 9-12-2026: cada propiedad contra el mes anterior (mes cerrado: mes completo; mes en curso: mismos días), cuadrado con Meta en build.py
+  const PRV={};(D.por_codigo||[]).forEach(c=>{if('leads_mes_anterior' in c)PRV[c.codigo+'|'+c.comuna]=c});
+  const hayPrev=!!D.por_codigo_comparacion&&Object.keys(PRV).length>0;
+  const NP=(D.mes_anterior&&D.mes_anterior.nombre?D.mes_anterior.nombre.slice(0,3):'ant')+(D.completo===false&&D.mes_anterior_mismos_dias?` 1–${D.mes_anterior_mismos_dias.dias}`:'');
+  const colsCod=[{k:'codigo',t:'Código',n:1,f:r=>`${r.codigo}<span class="tag">${r.comuna}</span>`},{k:'gasto',t:'Gasto',f:r=>clp(r.gasto),bar:'g'},{k:'clics',t:'Clics'},{k:'leads',t:'Leads',bar:1,f:r=>num(r.leads)},{k:'cpl',t:'CPL',f:r=>pill(r.cpl,r.leads,r.gasto,refC)}];
+  if(hayPrev)colsCod.push({k:'g_ant',t:'Gasto '+NP,f:r=>r.g_ant==null?'—':clp(r.g_ant)},{k:'l_ant',t:'Leads '+NP,f:r=>r.l_ant==null?'—':(r.l_ant?num(r.l_ant):'<span class="tag">nuevo</span>')},{k:'c_ant',t:'CPL '+NP,f:r=>r.c_ant==null?'—':clp(r.c_ant)});
+  const codsP=cods.map(c=>{const p=PRV[c.codigo+'|'+c.comuna];return {...c,g_ant:p?p.gasto_mes_anterior:null,l_ant:p?p.leads_mes_anterior:null,c_ant:p?p.cpl_mes_anterior:null}});
+  tabla($('t-codigo'),colsCod,codsP.length?codsP:[{codigo:'—',comuna:'',gasto:0,clics:0,leads:0,cpl:null}],{cero:r=>r.gasto>0&&!r.leads});
   const sin=PCC.filter(c=>enC(c)&&c.leads===0&&c.gasto>0&&c.codigo!=='sin código'),gsin=sin.reduce((x,c)=>x+c.gasto,0);
   $('alerta').innerHTML=sin.length?`<div class="alerta">⚠ ${sin.length} código${sin.length===1?'':'s'} con gasto y sin leads${todas?'':' en '+esc(C)}: ${clp(gsin)} (${sin.map(c=>c.codigo+' '+c.canal.toLowerCase()).join(', ')}).</div>`:'';
   // Búsqueda de directores: aparte, también por comuna

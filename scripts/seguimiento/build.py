@@ -359,6 +359,9 @@ def main():
     prev_camp = {c['campana']: c for c in agrupa(ads_prev, lambda r: r['campana'], lambda k, rs: dict(campana=k))}
     for c in por_campana:
         p = prev_camp.get(c['campana']); c['cpl_mes_anterior'] = p['cpl'] if p else None
+        if real_prev is not None:  # 9-12: mes en curso → CPL de la campaña en los mismos días del mes anterior
+            q = [r for r in todo_prev if r['campana'] == c['campana']]
+            c['cpl_mes_anterior'] = tot(q)['cpl'] if q else None
     por_comuna = agrupa(venta, lambda r: r['comuna'], lambda k, rs: dict(comuna=k, anuncios=len(rs),
                         gasto_whatsapp=round(sum(x['gasto'] for x in rs if x['tipo'] == 'WhatsApp propiedades')),
                         gasto_director=round(sum(x['gasto'] for x in rs if x['tipo'] == 'Captación nuevo director')),
@@ -372,9 +375,35 @@ def main():
         c['gasto_mes_anterior'] = round(p['gasto'] * f) if p else None
         if real_prev is not None:
             q = tot([r for r in real_prev if r['comuna'] == c['comuna']])
-            c['leads_mes_anterior'], c['gasto_mes_anterior'] = q['leads'], q['gasto']
+            c['leads_mes_anterior'], c['gasto_mes_anterior'], c['cpl_mes_anterior'] = q['leads'], q['gasto'], q['cpl']
     props = [r for r in ads if r['tipo'] in PROPIEDADES]
     por_codigo = agrupa(props, lambda r: (r['codigo'], r['comuna']), lambda k, rs: dict(codigo=k[0], comuna=k[1]))
+    # 9-12-2026 (Christopher: «por propiedad, comparativa misma fecha mes anterior»): cada código contra el mes anterior.
+    # Mes cerrado: mes anterior completo (ads_prev). Mes en curso: anuncios del mes anterior de los días 1..N
+    # (clave raw «anuncios_<abr>_mismos_dias», la baja actualizador-meta-cym); si no está, queda sin comparación.
+    cod_prev, cod_fuente = None, None
+    if completo:
+        cod_prev, cod_fuente = [r for r in ads_prev if r['tipo'] in PROPIEDADES], 'mes anterior completo'
+    else:
+        yp2, mp2 = (y, m - 1) if m > 1 else (y - 1, 12)
+        pp2 = os.path.join(RAW, f'cym-meta-{y}-{m:02d}.json')
+        bruto = json.load(open(pp2, encoding='utf-8')).get(f'anuncios_{ABR[mp2 - 1]}_mismos_dias') if os.path.exists(pp2) else None
+        if bruto and bruto.get('dias') == dias:
+            cod_prev = []
+            for r in bruto['anuncios']:
+                c_, t_ = clasifica(r['campana'])
+                if t_ in PROPIEDADES: cod_prev.append(dict(r, comuna=c_, tipo=t_, codigo=codigo(r['anuncio'])))
+            cod_fuente = f'mismos días (1–{dias})'
+            # Cuadre con Meta: por anuncio tiene que sumar lo mismo que el diario de Meta esos días; si no, no se publica.
+            if real_prev is None or abs(tot(cod_prev)['gasto'] - tot(real_prev)['gasto']) > 1 or tot(cod_prev)['leads'] != tot(real_prev)['leads']:
+                print(f"  ⚠ anuncios por código {cod_fuente} NO cuadran con el diario de Meta: sin comparación por código")
+                cod_prev, cod_fuente = None, None
+    if cod_prev is not None:
+        pc_ = {(x['codigo'], x['comuna']): x for x in agrupa(cod_prev, lambda r: (r['codigo'], r['comuna']), lambda k, rs: dict(codigo=k[0], comuna=k[1]))}
+        for c in por_codigo:
+            q = pc_.get((c['codigo'], c['comuna']))
+            c['gasto_mes_anterior'] = q['gasto'] if q else 0; c['leads_mes_anterior'] = q['leads'] if q else 0
+            c['cpl_mes_anterior'] = q['cpl'] if q else None
     serie = defaultdict(lambda: dict(gasto=0, leads=0))
     for r in diario:
         if clasifica(r['campana'])[1] not in PROPIEDADES: continue  # serie = solo campañas de venta
@@ -426,7 +455,7 @@ def main():
                generado=d.get('generado'), fuente='Meta Ads (cuenta act_2505215759834007), atribución por defecto',
                completo=completo, kpi=kpi,
                mes_anterior=dict(nombre=MESES[(m - 2) % 12], **ritmo_prev) if ritmo_prev else None,
-               mes_anterior_mismos_dias=mismos,
+               mes_anterior_mismos_dias=mismos, por_codigo_comparacion=cod_fuente,
                alertas=dict(codigos_sin_leads=len(sin_leads), gasto_sin_leads=round(sum(c['gasto'] for c in sin_leads)),
                             gasto_whatsapp=round(sum(r['gasto'] for r in props))),
                por_campana=por_campana, por_comuna=por_comuna, directores_por_comuna=directores_por_comuna, por_codigo=por_codigo, por_codigo_canal=por_codigo_canal, canales=canales, serie_diaria=serie, serie_por_comuna=serie_por_comuna,

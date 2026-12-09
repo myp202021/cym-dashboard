@@ -143,6 +143,7 @@
    }
   ]
  },
+ "por_codigo_comparacion": null,
  "alertas": {
   "codigos_sin_leads": 1,
   "gasto_sin_leads": 991,
@@ -161,7 +162,7 @@
    "comuna": "Vitacura",
    "tipo": "Formulario propiedades",
    "anuncios": 7,
-   "cpl_mes_anterior": 2447
+   "cpl_mes_anterior": 3827
   },
   {
    "gasto": 96132,
@@ -175,7 +176,7 @@
    "comuna": "La Dehesa",
    "tipo": "Formulario propiedades",
    "anuncios": 5,
-   "cpl_mes_anterior": 2179
+   "cpl_mes_anterior": 3346
   },
   {
    "gasto": 77054,
@@ -189,7 +190,7 @@
    "comuna": "Departamentos",
    "tipo": "WhatsApp propiedades",
    "anuncios": 4,
-   "cpl_mes_anterior": 3039
+   "cpl_mes_anterior": 2950
   },
   {
    "gasto": 64789,
@@ -203,7 +204,7 @@
    "comuna": "Las Condes",
    "tipo": "WhatsApp propiedades",
    "anuncios": 5,
-   "cpl_mes_anterior": 1653
+   "cpl_mes_anterior": 1540
   },
   {
    "gasto": 56689,
@@ -217,7 +218,7 @@
    "comuna": "SCA",
    "tipo": "WhatsApp propiedades",
    "anuncios": 5,
-   "cpl_mes_anterior": 3272
+   "cpl_mes_anterior": 4162
   },
   {
    "gasto": 50407,
@@ -231,7 +232,7 @@
    "comuna": "La Reina",
    "tipo": "WhatsApp propiedades",
    "anuncios": 2,
-   "cpl_mes_anterior": 3217
+   "cpl_mes_anterior": 4266
   },
   {
    "gasto": 713,
@@ -245,7 +246,7 @@
    "comuna": "Vitacura",
    "tipo": "Captación nuevo director",
    "anuncios": 1,
-   "cpl_mes_anterior": 623
+   "cpl_mes_anterior": null
   }
  ],
  "por_comuna": [
@@ -262,7 +263,7 @@
    "gasto_whatsapp": 0,
    "gasto_director": 0,
    "gasto_otros": 0,
-   "cpl_mes_anterior": 2447,
+   "cpl_mes_anterior": 3827,
    "leads_mes_anterior": 30,
    "gasto_mes_anterior": 114808
   },
@@ -279,7 +280,7 @@
    "gasto_whatsapp": 0,
    "gasto_director": 0,
    "gasto_otros": 0,
-   "cpl_mes_anterior": 2070,
+   "cpl_mes_anterior": 2510,
    "leads_mes_anterior": 8,
    "gasto_mes_anterior": 20076
   },
@@ -296,7 +297,7 @@
    "gasto_whatsapp": 77054,
    "gasto_director": 0,
    "gasto_otros": 0,
-   "cpl_mes_anterior": 3269,
+   "cpl_mes_anterior": 4269,
    "leads_mes_anterior": 15,
    "gasto_mes_anterior": 64031
   },
@@ -313,7 +314,7 @@
    "gasto_whatsapp": 64789,
    "gasto_director": 0,
    "gasto_otros": 0,
-   "cpl_mes_anterior": 1798,
+   "cpl_mes_anterior": 2508,
    "leads_mes_anterior": 15,
    "gasto_mes_anterior": 37616
   },
@@ -330,7 +331,7 @@
    "gasto_whatsapp": 56689,
    "gasto_director": 0,
    "gasto_otros": 0,
-   "cpl_mes_anterior": 3272,
+   "cpl_mes_anterior": 3772,
    "leads_mes_anterior": 16,
    "gasto_mes_anterior": 60347
   },
@@ -347,7 +348,7 @@
    "gasto_whatsapp": 50407,
    "gasto_director": 0,
    "gasto_otros": 0,
-   "cpl_mes_anterior": 3346,
+   "cpl_mes_anterior": 5751,
    "leads_mes_anterior": 2,
    "gasto_mes_anterior": 11502
   }
