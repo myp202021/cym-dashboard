@@ -5,14 +5,6 @@
   "framework": null,
   "rewrites": [
     {
-      "source": "/fiscalizacion",
-      "destination": "/fiscalizacion.html"
-    },
-    {
-      "source": "/demo",
-      "destination": "/demo-whatsapp.html"
-    },
-    {
       "source": "/seguimiento",
       "destination": "/seguimiento.html"
     },
@@ -34,12 +26,39 @@
     "api/meta-sondeo.js": {
       "includeFiles": "data/propiedades-catalogo.json",
       "maxDuration": 60
-    },
-    "api/twilio-webhook.js": {
-      "includeFiles": "fiscalizacion.json"
     }
   },
   "redirects": [
+    {
+      "source": "/",
+      "destination": "/seguimiento",
+      "permanent": false
+    },
+    {
+      "source": "/index.html",
+      "destination": "/seguimiento",
+      "permanent": false
+    },
+    {
+      "source": "/fiscalizacion",
+      "destination": "/seguimiento",
+      "permanent": false
+    },
+    {
+      "source": "/fiscalizacion.html",
+      "destination": "/seguimiento",
+      "permanent": false
+    },
+    {
+      "source": "/demo",
+      "destination": "/seguimiento",
+      "permanent": false
+    },
+    {
+      "source": "/demo-whatsapp.html",
+      "destination": "/seguimiento",
+      "permanent": false
+    },
     {
       "source": "/contacto",
       "destination": "https://wa.me/56934018822",
@@ -58,11 +77,6 @@
     {
       "source": "/scripts/:path*",
       "destination": "/seguimiento",
-      "permanent": false
-    },
-    {
-      "source": "/fiscalizacion.json",
-      "destination": "/fiscalizacion",
       "permanent": false
     }
   ]
