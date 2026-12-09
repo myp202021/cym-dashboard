@@ -33,12 +33,13 @@
  },
  "mes_anterior": {
   "nombre": "noviembre",
-  "gasto": 333084,
-  "leads": 127,
-  "cpl": 2619,
+  "gasto": 308380,
+  "leads": 86,
+  "cpl": 3586,
   "gasto_mes": 1249064,
   "leads_mes": 477,
-  "dias_mes": 30
+  "dias_mes": 30,
+  "mismos_dias": 8
  },
  "alertas": {
   "codigos_sin_leads": 1,
@@ -160,8 +161,8 @@
    "gasto_director": 0,
    "gasto_otros": 0,
    "cpl_mes_anterior": 2447,
-   "leads_mes_anterior": 39,
-   "gasto_mes_anterior": 96580
+   "leads_mes_anterior": 30,
+   "gasto_mes_anterior": 114808
   },
   {
    "gasto": 96132,
@@ -177,8 +178,8 @@
    "gasto_director": 0,
    "gasto_otros": 0,
    "cpl_mes_anterior": 2070,
-   "leads_mes_anterior": 11,
-   "gasto_mes_anterior": 22077
+   "leads_mes_anterior": 8,
+   "gasto_mes_anterior": 20076
   },
   {
    "gasto": 77054,
@@ -194,8 +195,8 @@
    "gasto_director": 0,
    "gasto_otros": 0,
    "cpl_mes_anterior": 3269,
-   "leads_mes_anterior": 23,
-   "gasto_mes_anterior": 74100
+   "leads_mes_anterior": 15,
+   "gasto_mes_anterior": 64031
   },
   {
    "gasto": 64789,
@@ -211,8 +212,8 @@
    "gasto_director": 0,
    "gasto_otros": 0,
    "cpl_mes_anterior": 1798,
-   "leads_mes_anterior": 26,
-   "gasto_mes_anterior": 46506
+   "leads_mes_anterior": 15,
+   "gasto_mes_anterior": 37616
   },
   {
    "gasto": 56689,
@@ -228,8 +229,8 @@
    "gasto_director": 0,
    "gasto_otros": 0,
    "cpl_mes_anterior": 3272,
-   "leads_mes_anterior": 22,
-   "gasto_mes_anterior": 73299
+   "leads_mes_anterior": 16,
+   "gasto_mes_anterior": 60347
   },
   {
    "gasto": 50407,
@@ -245,8 +246,8 @@
    "gasto_director": 0,
    "gasto_otros": 0,
    "cpl_mes_anterior": 3346,
-   "leads_mes_anterior": 6,
-   "gasto_mes_anterior": 20521
+   "leads_mes_anterior": 2,
+   "gasto_mes_anterior": 11502
   }
  ],
  "directores_por_comuna": [
@@ -948,9 +949,9 @@
     "clics": 1830,
     "cpl": 2289,
     "mes_anterior": {
-     "gasto": 137913,
-     "leads": 53,
-     "cpl": 2599
+     "gasto": 207092,
+     "leads": 49,
+     "cpl": 4226
     }
    },
    "por_comuna": {
@@ -963,9 +964,9 @@
      "clics": 919,
      "cpl": 3433,
      "mes_anterior": {
-      "gasto": 22077,
-      "leads": 10,
-      "cpl": 2179
+      "gasto": 20076,
+      "leads": 6,
+      "cpl": 3346
      }
     },
     "Vitacura": {
@@ -977,9 +978,9 @@
      "clics": 911,
      "cpl": 1796,
      "mes_anterior": {
-      "gasto": 96580,
-      "leads": 39,
-      "cpl": 2447
+      "gasto": 114808,
+      "leads": 30,
+      "cpl": 3827
      }
     }
    },
@@ -1122,9 +1123,9 @@
     "clics": 901,
     "cpl": 2895,
     "mes_anterior": {
-     "gasto": 195171,
-     "leads": 74,
-     "cpl": 2633
+     "gasto": 101288,
+     "leads": 37,
+     "cpl": 2738
     }
    },
    "por_comuna": {
@@ -1137,9 +1138,9 @@
      "clics": 199,
      "cpl": 3350,
      "mes_anterior": {
-      "gasto": 67253,
-      "leads": 22,
-      "cpl": 3039
+      "gasto": 38355,
+      "leads": 13,
+      "cpl": 2950
      }
     },
     "La Reina": {
@@ -1151,9 +1152,9 @@
      "clics": 217,
      "cpl": 2291,
      "mes_anterior": {
-      "gasto": 19729,
-      "leads": 6,
-      "cpl": 3217
+      "gasto": 8533,
+      "leads": 2,
+      "cpl": 4266
      }
     },
     "Las Condes": {
@@ -1165,9 +1166,9 @@
      "clics": 285,
      "cpl": 2400,
      "mes_anterior": {
-      "gasto": 40994,
-      "leads": 25,
-      "cpl": 1653
+      "gasto": 16944,
+      "leads": 11,
+      "cpl": 1540
      }
     },
     "SCA": {
@@ -1179,9 +1180,9 @@
      "clics": 200,
      "cpl": 4049,
      "mes_anterior": {
-      "gasto": 67194,
-      "leads": 21,
-      "cpl": 3272
+      "gasto": 37456,
+      "leads": 9,
+      "cpl": 4162
      }
     }
    },

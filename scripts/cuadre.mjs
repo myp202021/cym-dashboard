@@ -123,6 +123,20 @@ for (const [ym, d] of Object.entries(meses)) {
     if (!d.mes_anterior) err(donde, 'falta el bloque mes_anterior')
     if (A && d.mes_anterior) {
       const ma = d.mes_anterior
+      if (d.completo === false && ma.mismos_dias) {
+        // mes en curso: contra lo REAL de los mismos días del mes anterior (diario de Meta), y el mes completo aparte
+        const N = ma.mismos_dias, sd = (A.serie_diaria || []).slice(0, N)
+        const g = sd.reduce((a, x) => a + x.gasto, 0), l = sd.reduce((a, x) => a + x.leads, 0)
+        if (Math.abs(ma.gasto - g) > TOL || ma.leads !== l) err(donde, `mes_anterior (1–${N}) dice ${clp(ma.gasto)} · ${ma.leads}, y el diario de ${pm} suma ${clp(g)} · ${l}`)
+        if (Math.abs(ma.gasto_mes - A.kpi.gasto) > TOL || ma.leads_mes !== A.kpi.leads) err(donde, `mes_anterior completo ${clp(ma.gasto_mes)} · ${ma.leads_mes} y ${pm} tiene ${clp(A.kpi.gasto)} · ${A.kpi.leads}`)
+        const spc = A.serie_por_comuna || {}
+        for (const r of pc) {
+          const s2 = (spc[r.comuna] || []).slice(0, N)
+          const g2 = s2.reduce((a, x) => a + x.gasto, 0), l2 = s2.reduce((a, x) => a + x.leads, 0)
+          if (r.gasto_mes_anterior != null && Math.abs(r.gasto_mes_anterior - g2) > TOL) err(donde, `${r.comuna}: inversión 1–${N} del mes anterior ${clp(r.gasto_mes_anterior)} y el diario dice ${clp(g2)}`)
+          if (r.leads_mes_anterior != null && r.leads_mes_anterior !== l2) err(donde, `${r.comuna}: leads 1–${N} del mes anterior ${r.leads_mes_anterior} y el diario dice ${l2}`)
+        }
+      } else {
       if (Math.abs(ma.gasto - A.kpi.gasto) > TOL || ma.leads !== A.kpi.leads || Math.abs((ma.cpl || 0) - (A.kpi.cpl || 0)) > 1)
         err(donde, `mes_anterior dice ${clp(ma.gasto)} · ${ma.leads} leads · CPL ${clp(ma.cpl || 0)}, pero ${pm} tiene ${clp(A.kpi.gasto)} · ${A.kpi.leads} · ${clp(A.kpi.cpl || 0)}`)
       const pa = Object.fromEntries((A.por_comuna || []).map(r => [r.comuna, r]))
@@ -130,6 +144,7 @@ for (const [ym, d] of Object.entries(meses)) {
         const p = pa[r.comuna]
         if (r.gasto_mes_anterior != null && Math.abs(r.gasto_mes_anterior - (p?.gasto || 0)) > TOL) err(donde, `${r.comuna}: inversión del mes anterior ${clp(r.gasto_mes_anterior)} y ${pm} dice ${clp(p?.gasto || 0)}`)
         if (r.leads_mes_anterior != null && r.leads_mes_anterior !== (p?.leads || 0)) err(donde, `${r.comuna}: leads del mes anterior ${r.leads_mes_anterior} y ${pm} dice ${p?.leads || 0}`)
+      }
       }
     }
   }

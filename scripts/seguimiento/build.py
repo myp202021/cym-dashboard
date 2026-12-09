@@ -333,6 +333,21 @@ def main():
     f = 1 if completo else dias / dias_prev  # mes cerrado: contra el mes anterior completo; mes en curso: mismo ritmo de días
     ritmo_prev = dict(gasto=round(tp['gasto'] * f), leads=round(tp['leads'] * f), cpl=tp['cpl'],
                       gasto_mes=tp['gasto'], leads_mes=tp['leads'], dias_mes=dias_prev) if ads_prev else None
+    # 9 dic 2026: mes en curso → el mes anterior se compara con lo REAL de los mismos días (diario de Meta), nunca prorrateado.
+    real_prev = None
+    if not completo:
+        yp, mp_ = (y, m - 1) if m > 1 else (y - 1, 12)
+        pp = os.path.join(RAW, f'cym-meta-{yp}-{mp_:02d}.json')
+        dp = (json.load(open(pp, encoding='utf-8')).get(f'diario_{ABR[mp_ - 1]}') or []) if os.path.exists(pp) else []
+        if dp:
+            real_prev = []
+            for r in dp:
+                if int(r['fecha'][8:10]) <= dias:
+                    c_, t_ = clasifica(r['campana']); real_prev.append(dict(r, comuna=c_, tipo=t_))
+            real_prev = [r for r in real_prev if r['tipo'] in PROPIEDADES]
+            tr = tot(real_prev)
+            ritmo_prev = dict(gasto=tr['gasto'], leads=tr['leads'], cpl=tr['cpl'], gasto_mes=tp['gasto'], leads_mes=tp['leads'],
+                              dias_mes=dias_prev, mismos_dias=dias)
     por_campana = agrupa(ads, lambda r: r['campana'], lambda k, rs: dict(campana=k, comuna=rs[0]['comuna'], tipo=rs[0]['tipo'], anuncios=len(rs)))
     prev_camp = {c['campana']: c for c in agrupa(ads_prev, lambda r: r['campana'], lambda k, rs: dict(campana=k))}
     for c in por_campana:
@@ -348,6 +363,9 @@ def main():
         # 12 nov 2026: vista por comuna en el panel → leads y gasto del mes anterior al mismo ritmo de días, por comuna
         c['leads_mes_anterior'] = round(p['leads'] * f) if p else None
         c['gasto_mes_anterior'] = round(p['gasto'] * f) if p else None
+        if real_prev is not None:
+            q = tot([r for r in real_prev if r['comuna'] == c['comuna']])
+            c['leads_mes_anterior'], c['gasto_mes_anterior'] = q['leads'], q['gasto']
     props = [r for r in ads if r['tipo'] in PROPIEDADES]
     por_codigo = agrupa(props, lambda r: (r['codigo'], r['comuna']), lambda k, rs: dict(codigo=k[0], comuna=k[1]))
     serie = defaultdict(lambda: dict(gasto=0, leads=0))
@@ -378,6 +396,9 @@ def main():
         def bloque(rs, rp):
             t = tot(rs); q = tot(rp)
             t['mes_anterior'] = dict(gasto=round(q['gasto'] * f), leads=round(q['leads'] * f), cpl=q['cpl']) if rp else None
+            if real_prev is not None and rp:
+                q2 = tot([r for r in real_prev if r['tipo'] == rp[0]['tipo'] and r['comuna'] in {x['comuna'] for x in rp}])
+                t['mes_anterior'] = dict(gasto=q2['gasto'], leads=q2['leads'], cpl=q2['cpl'])
             return t
         coms_ = sorted({r['comuna'] for r in rows})
         sd = defaultdict(lambda: defaultdict(lambda: dict(gasto=0, leads=0)))
