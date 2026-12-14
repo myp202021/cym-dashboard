@@ -501,11 +501,11 @@
      "nota": "El asistente de cympropiedadeschile.cl ya no ofrece arriendo."
     },
     {
-     "tarea": "58 fichas de cympropiedadeschile.cl sin indexar",
+     "tarea": "60 fichas de cympropiedadeschile.cl sin indexar",
      "quien": "M&P",
-     "fecha": "18-12",
+     "fecha": "22-12",
      "estado": "pendiente",
-     "nota": "805 de 864 indexadas al 7-12."
+     "nota": "804 de 864 en Google (revisión 14-12). Las 60 están en el sitemap y enlazadas desde su comuna; se pide la indexación a Google en tandas de 10 al día, del 15 al 22-12."
     }
    ]
   },
@@ -861,8 +861,8 @@
  "resumen": [
   {
    "punto": "Sitio cympropiedadeschile.cl",
-   "avance": "864 páginas, 805 en Google (7-12), 799 propiedades al día, blog martes y viernes y páginas de compra por comuna",
-   "falta": "Indexar 58 fichas",
+   "avance": "864 páginas, 804 en Google (14-12), 799 propiedades al día, blog martes y viernes y páginas de compra por comuna",
+   "falta": "Indexar 60 fichas (tandas de 10 al día hasta el 22-12)",
    "depende": "M&P"
   },
   {
