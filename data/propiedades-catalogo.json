@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-14",
  "codigos": {
   "2588": {
    "tipo": "Sin dato",
@@ -213,7 +213,7 @@
   "5219": {
    "tipo": "Casa",
    "comuna": "SCA",
-   "fuente": "campaña Meta \"Clientes potenciales - SCA\""
+   "fuente": "campaña Meta \"Clientes potenciales - SCA / Modificado\""
   },
   "5240": {
    "tipo": "Casa",
@@ -345,7 +345,7 @@
   "5412": {
    "tipo": "Casa",
    "comuna": "SCA",
-   "fuente": "campaña Meta \"Clientes potenciales - SCA\""
+   "fuente": "campaña Meta \"Clientes potenciales - SCA / Modificado\""
   },
   "5431": {
    "tipo": "Casa",
@@ -471,7 +471,7 @@
   "5562": {
    "tipo": "Casa",
    "comuna": "Las Condes",
-   "fuente": "campaña Meta \"Clientes potenciales - Las Condes / Modificado\""
+   "fuente": "campaña Meta \"Clientes potenciales - Las Condes\""
   },
   "5580": {
    "tipo": "Depto",
@@ -1882,6 +1882,22 @@
    "fuente": "ficha cympropiedades.cl",
    "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6220"
   },
+  "6228": {
+   "tipo": "Casa",
+   "comuna": "Vitacura",
+   "operacion": "Venta",
+   "precio": "UF 15.900,00",
+   "fuente": "ficha cympropiedades.cl",
+   "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6228"
+  },
+  "6229": {
+   "tipo": "Casa",
+   "comuna": "Las Condes",
+   "operacion": "Venta",
+   "precio": "UF 13.500,00",
+   "fuente": "ficha cympropiedades.cl",
+   "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6229"
+  },
   "6233": {
    "tipo": "Casa",
    "comuna": "Las Condes",
@@ -1889,6 +1905,14 @@
    "precio": "UF 16.490,00",
    "fuente": "ficha cympropiedades.cl",
    "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6233"
+  },
+  "6234": {
+   "tipo": "Casa",
+   "comuna": "Las Condes",
+   "operacion": "Venta",
+   "precio": "UF 15.990,00",
+   "fuente": "ficha cympropiedades.cl",
+   "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6234"
   },
   "6515": {
    "tipo": "Sin dato",

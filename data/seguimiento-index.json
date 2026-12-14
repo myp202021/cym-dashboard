@@ -2,19 +2,19 @@
  {
   "mes": "2026-12",
   "titulo": "Diciembre 2026",
-  "hasta": "2026-12-08",
+  "hasta": "2026-12-13",
   "completo": false,
-  "gasto": 461793,
-  "leads": 179,
-  "conv_wa": 95,
-  "leads_form": 84,
-  "cpl": 2580,
-  "gasto_total": 462506,
+  "gasto": 783295,
+  "leads": 314,
+  "conv_wa": 177,
+  "leads_form": 137,
+  "cpl": 2495,
+  "gasto_total": 784008,
   "directores": 1,
   "gasto_directores": 713,
   "organico": 37,
   "organico_contactados": 23,
-  "leads_cuenta": 180
+  "leads_cuenta": 315
  },
  {
   "mes": "2026-11",
