@@ -35,7 +35,7 @@
   },
   {
    "metrica": "Páginas de cympropiedadeschile.cl en Google (sitemap)",
-   "hoy": "805 de 864 indexadas",
+   "hoy": "805 de 864 indexadas (7-12) · 863 en el sitemap al 2-12",
    "meta": "Todas indexadas",
    "fecha": "7-12"
   },
@@ -47,7 +47,7 @@
   },
   {
    "metrica": "Propiedades en el sitio nuevo",
-   "hoy": "799",
+   "hoy": "804 al 2-12 (799 al 13-12)",
    "meta": "Todas las publicadas",
    "fecha": "13-12"
   },
@@ -212,7 +212,7 @@
      "tarea": "Códigos de conversión por comuna a Ofinet",
      "quien": "Camila (M&P)",
      "fecha": "7-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Camila envía a Ofinet los códigos de Google y Meta para cada página de gracias."
     },
     {
@@ -276,7 +276,7 @@
      "quien": "M&P",
      "fecha": "3-12",
      "estado": "terminado",
-     "nota": ""
+     "nota": "Respondidas en la ficha de Google el 3-12."
     },
     {
      "tarea": "Google revisa de nuevo 212 fichas marcadas como duplicadas",
@@ -311,7 +311,7 @@
      "quien": "Ofinet",
      "fecha": "21-12",
      "estado": "pendiente",
-     "nota": ""
+     "nota": "Pedido a soporte de Ofinet el 11-12."
     },
     {
      "tarea": "Ofinet: cotizar la versión para quienes entran desde Instagram",
@@ -339,7 +339,7 @@
      "quien": "M&P",
      "fecha": "18-12",
      "estado": "pendiente",
-     "nota": ""
+     "nota": "Se importa la ficha de Google a Bing Places; falta un clic de verificación."
     }
    ]
   },
@@ -420,21 +420,21 @@
      "tarea": "Plazo real de venta y 3 casas vendidas por comuna",
      "quien": "Ale",
      "fecha": "2-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Lo envía CyM; M&P lo publica."
     },
     {
      "tarea": "Decidir si se publica el precio por m²",
      "quien": "Ale",
      "fecha": "3-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Mostrar el precio por m² de cada comuna en el sitio hace que Google y la IA citen a CyM como fuente de precios. El riesgo es que el dato se use contra CyM en una negociación. Decide Ale."
     },
     {
      "tarea": "Estimador m² × UF/m² en las páginas de departamentos",
      "quien": "M&P",
      "fecha": "3-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Se hace apenas Ale decida."
     },
     {
@@ -456,7 +456,7 @@
      "quien": "M&P",
      "fecha": "1-12",
      "estado": "terminado",
-     "nota": ""
+     "nota": "Correo con el avance del plan y el PDF adjunto."
     },
     {
      "tarea": "5 guías nuevas en el blog (27-11 al 11-12)",
@@ -470,7 +470,7 @@
      "quien": "M&P",
      "fecha": "1-12",
      "estado": "terminado",
-     "nota": ""
+     "nota": "Más contenido para que Google y la IA las citen."
     },
     {
      "tarea": "Títulos y descripciones mejorados para más clics",
@@ -484,14 +484,14 @@
      "quien": "M&P",
      "fecha": "14-12",
      "estado": "terminado",
-     "nota": ""
+     "nota": "Más datos y preguntas frecuentes de La Reina."
     },
     {
      "tarea": "Asistente del sitio sin arriendo",
      "quien": "M&P",
      "fecha": "10-12",
      "estado": "terminado",
-     "nota": ""
+     "nota": "El asistente de cympropiedadeschile.cl ya no ofrece arriendo."
     },
     {
      "tarea": "58 fichas de cympropiedadeschile.cl sin indexar",
@@ -530,7 +530,7 @@
      "tarea": "OK de presupuesto y textos de Google Ads",
      "quien": "Ale",
      "fecha": "11-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Plan v3 enviado a Ale y Javier el 11-12: 5 campañas que cubren 17 segmentos, partiendo con $750.000 al mes (otro escenario: $1.000.000). Falta que Ale apruebe el monto y los textos."
     },
     {
@@ -544,21 +544,21 @@
      "tarea": "Enviar el feed a los agregadores",
      "quien": "M&P",
      "fecha": "9-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Trovit, Mitula y Nestoria hoy se contratan vía Proppit (pagado); chilepropiedades.cl sincroniza la cartera con plan desde $3.990/mes. Decide Ale si se paga."
     },
     {
      "tarea": "LinkedIn al día y ficha en Wikidata",
      "quien": "Ale + M&P",
      "fecha": "10-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Ale define el año de fundación (2013 o 2014)."
     },
     {
      "tarea": "Definir destino de proyectos, paños, arriendo y «trabaja con nosotros»",
      "quien": "Ale",
      "fecha": "11-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "El sitio antiguo tiene secciones (proyectos, paños, arriendo, «trabaja con nosotros») que no existen en la web nueva. Antes de migrar hay que decidir si se crean, se redirigen a otra página o se eliminan, para no perder visitas ni dejar enlaces rotos. Decide Ale."
     },
     {
@@ -593,14 +593,14 @@
      "tarea": "Acceso de M&P a la cuenta de Google Ads de CyM",
      "quien": "Ale o Javier",
      "fecha": "11-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Vincular la cuenta 641-971-7352 al administrador de M&P (921-459-4162) o crear una nueva. Su anuncio actual lleva a /casas-vitacura, que da error: conviene pausarlo."
     },
     {
      "tarea": "Definir a qué WhatsApp van las páginas de Vitacura",
      "quien": "Ale",
      "fecha": "11-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Número de Ale o central."
     },
     {
@@ -625,9 +625,9 @@
     {
      "tarea": "Migración: cympropiedades.cl apunta a la web nueva",
      "quien": "Ofinet + M&P",
-     "fecha": "Por definir",
+     "fecha": "22-12",
      "estado": "pendiente",
-     "nota": "Depende de la fecha que se acuerde con Ofinet desde el 22-12."
+     "nota": "La fecha se acuerda con Ofinet desde el 22-12, cuando vuelve Kharem."
     },
     {
      "tarea": "Primer informe de mercado a prensa (Emol, DF, Ex-Ante)",
@@ -659,7 +659,7 @@
      "tarea": "Dar acceso de administrador de la página de LinkedIn «CyM Propiedades» a Christopher Müller (M&P)",
      "quien": "Ale o Javier",
      "fecha": "5-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "La página de empresa ya existe (linkedin.com, «CyM Propiedades», Lo Barnechea, 111 seguidores, Javier figura como empleado), pero su descripción dice «CyM Group: Asesoría Inmobiliaria…» y no explica que CyM vende casas en el sector oriente. No se crea una nueva porque quedarían dos páginas y se dividirían los seguidores. Quien la administra (Ale o Javier) agrega a Christopher como administrador en «Herramientas de administración → Administrar administradores»; con eso M&P reescribe la página, sube logo y portada, y publica los reels."
     },
     {
@@ -694,7 +694,7 @@
      "tarea": "Cuenta de TikTok @cym_propiedades con los 10 reels",
      "quien": "M&P",
      "fecha": "Semana 2",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Depende de Ale: falta el correo y el teléfono de CyM (pedidos el 24-11). Se crea el mismo día que lleguen."
     },
     {
@@ -715,7 +715,7 @@
      "tarea": "Autenticar Metricool para programar todo junto",
      "quien": "Ale",
      "fecha": "Semana 2",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Metricool permite programar Instagram, Facebook, LinkedIn, TikTok y la ficha de Google desde un solo lugar y medir todo junto. Solo falta que Ale inicie sesión con las cuentas de CyM para conectarlas."
     },
     {
@@ -723,7 +723,7 @@
      "quien": "M&P",
      "fecha": "1-12",
      "estado": "terminado",
-     "nota": ""
+     "nota": "Página de enlaces para la bio de Instagram, en línea."
     },
     {
      "tarea": "Corrección de la casa 6154 (sector Colegio Manquehue)",
@@ -837,7 +837,7 @@
      "tarea": "Nota interna M&P (Francisco y Camila): conversión «Solicitud de presupuesto» al cargar la portada",
      "quien": "M&P",
      "fecha": "2-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Al abrir la portada de cympropiedades.cl se registra el evento «Solicitud de presupuesto» en Google Analytics (G-52T9G8JFN6) sin que nadie envíe el formulario (revisado 1-12). Francisco y Camila: revisar en Google Ads si esa conversión está importada como primaria; si lo está, cuenta visitas como solicitudes. No se cambió nada en las campañas. Siguiente paso: confirmar con quien administra el contenedor de Tag Manager del sitio que el evento salte solo al enviar el formulario."
     }
    ]
