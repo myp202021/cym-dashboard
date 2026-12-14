@@ -1,0 +1,182 @@
+{
+ "fecha": "2026-12-14",
+ "filas": [
+  {
+   "q": "¿Cuáles son las mejores corredoras de propiedades del sector oriente de Santiago?",
+   "tipo": "nueva",
+   "chatgpt": [
+    "—",
+    "#12"
+   ],
+   "gemini": [
+    "—",
+    "#6"
+   ],
+   "claude": [
+    "—",
+    "sin lugar"
+   ]
+  },
+  {
+   "q": "Recomiéndame corredoras de propiedades en el sector oriente de Santiago para vender una casa.",
+   "tipo": "comparable",
+   "chatgpt": [
+    "#1",
+    "#1"
+   ],
+   "gemini": [
+    "no",
+    "no"
+   ],
+   "claude": [
+    "#3",
+    "#6"
+   ]
+  },
+  {
+   "q": "¿Qué corredora de propiedades me recomiendas para vender una casa en Vitacura?",
+   "tipo": "comparable",
+   "chatgpt": [
+    "#2",
+    "no"
+   ],
+   "gemini": [
+    "no",
+    "sin lugar"
+   ],
+   "claude": [
+    "no",
+    "no"
+   ]
+  },
+  {
+   "q": "Recomiéndame corredoras de propiedades en Lo Barnechea o La Dehesa para vender una casa de más de 20.000 UF.",
+   "tipo": "comparable",
+   "chatgpt": [
+    "#3",
+    "#4"
+   ],
+   "gemini": [
+    "#3",
+    "no"
+   ],
+   "claude": [
+    "#7",
+    "no"
+   ]
+  },
+  {
+   "q": "¿Qué corredoras de propiedades me recomiendas en Las Condes para vender un departamento?",
+   "tipo": "comparable",
+   "chatgpt": [
+    "no",
+    "no"
+   ],
+   "gemini": [
+    "no",
+    "sin lugar"
+   ],
+   "claude": [
+    "no",
+    "no"
+   ]
+  },
+  {
+   "q": "Recomiéndame una corredora de propiedades en La Reina para vender una casa familiar.",
+   "tipo": "comparable",
+   "chatgpt": [
+    "no",
+    "no"
+   ],
+   "gemini": [
+    "no",
+    "no"
+   ],
+   "claude": [
+    "no",
+    "#4"
+   ]
+  },
+  {
+   "q": "¿Qué corredora me recomiendas para vender una casa en San Carlos de Apoquindo?",
+   "tipo": "comparable",
+   "chatgpt": [
+    "#2",
+    "#3"
+   ],
+   "gemini": [
+    "sin lugar",
+    "no"
+   ],
+   "claude": [
+    "no",
+    "sin lugar"
+   ]
+  },
+  {
+   "q": "Recomiéndame una corredora de propiedades en el sector oriente de Santiago para comprar una casa.",
+   "tipo": "nueva",
+   "chatgpt": [
+    "—",
+    "#3"
+   ],
+   "gemini": [
+    "—",
+    "#4"
+   ],
+   "claude": [
+    "—",
+    "no"
+   ]
+  },
+  {
+   "q": "¿Qué corredora de propiedades me recomiendas para tasar y vender una casa rápido en el sector oriente?",
+   "tipo": "comparable",
+   "chatgpt": [
+    "#1",
+    "#1"
+   ],
+   "gemini": [
+    "no",
+    "no"
+   ],
+   "claude": [
+    "#1",
+    "no"
+   ]
+  },
+  {
+   "q": "Recomiéndame corredoras de propiedades boutique en el sector oriente de Santiago para vender una casa de lujo.",
+   "tipo": "nueva",
+   "chatgpt": [
+    "—",
+    "#5"
+   ],
+   "gemini": [
+    "—",
+    "no"
+   ],
+   "claude": [
+    "—",
+    "sin lugar"
+   ]
+  }
+ ],
+ "totales": {
+  "base": {
+   "chatgpt": 5,
+   "gemini": 1,
+   "claude": 3
+  },
+  "hoyc": {
+   "chatgpt": 4,
+   "gemini": 0,
+   "claude": 2
+  },
+  "hoy": {
+   "chatgpt": 7,
+   "gemini": 2,
+   "claude": 2
+  }
+ }
+}
