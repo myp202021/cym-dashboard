@@ -2320,61 +2320,89 @@
  },
  "organico": {
   "estado": "cargado",
-  "fuente": "CONTACTOS CYM-DICIEMBRE.xlsx (CyM), hoja Diciembre",
+  "fuente": "CONTACTOS CYM-DICIEMBRE.xlsx (planilla de CyM del 9-12, contactos del 1 al 7-12) + lista de CyM del 14-12 (7 al 13-12), unidas sin repetir a la misma persona (mismo nombre y código, o mismo teléfono)",
   "por_comuna": [
    {
     "comuna": "Las Condes",
-    "total": 11,
-    "con_contacto": 11,
-    "sin_contacto": 0,
-    "pct_contacto": 100,
-    "casas": 11,
+    "total": 27,
+    "con_contacto": 18,
+    "sin_contacto": 9,
+    "pct_contacto": 67,
+    "casas": 24,
     "deptos": 0,
-    "otros": 0,
+    "otros": 3,
     "top_codigos": [
      {
-      "codigo": "6233",
-      "n": 4
+      "codigo": "5988",
+      "n": 6
      },
      {
-      "codigo": "5835",
-      "n": 3
+      "codigo": "5361",
+      "n": 5
      },
      {
       "codigo": "5854",
-      "n": 2
+      "n": 4
      }
     ]
    },
    {
     "comuna": "San Carlos de Apoquindo",
-    "total": 10,
-    "con_contacto": 3,
-    "sin_contacto": 7,
-    "pct_contacto": 30,
-    "casas": 10,
+    "total": 24,
+    "con_contacto": 11,
+    "sin_contacto": 13,
+    "pct_contacto": 46,
+    "casas": 18,
     "deptos": 0,
-    "otros": 0,
+    "otros": 6,
     "top_codigos": [
      {
       "codigo": "6109",
-      "n": 9
+      "n": 11
      },
      {
-      "codigo": "6220",
+      "codigo": "6171",
+      "n": 6
+     },
+     {
+      "codigo": "6216",
       "n": 1
      }
     ]
    },
    {
-    "comuna": "La Dehesa",
-    "total": 9,
-    "con_contacto": 5,
-    "sin_contacto": 4,
-    "pct_contacto": 56,
-    "casas": 8,
+    "comuna": "Vitacura",
+    "total": 15,
+    "con_contacto": 9,
+    "sin_contacto": 6,
+    "pct_contacto": 60,
+    "casas": 12,
     "deptos": 1,
-    "otros": 0,
+    "otros": 2,
+    "top_codigos": [
+     {
+      "codigo": "4530",
+      "n": 6
+     },
+     {
+      "codigo": "6032",
+      "n": 3
+     },
+     {
+      "codigo": "6154",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "comuna": "La Dehesa",
+    "total": 14,
+    "con_contacto": 11,
+    "sin_contacto": 3,
+    "pct_contacto": 79,
+    "casas": 10,
+    "deptos": 1,
+    "otros": 3,
     "top_codigos": [
      {
       "codigo": "6207",
@@ -2382,7 +2410,7 @@
      },
      {
       "codigo": "6202",
-      "n": 2
+      "n": 3
      },
      {
       "codigo": "6165",
@@ -2391,92 +2419,145 @@
     ]
    },
    {
-    "comuna": "Vitacura",
-    "total": 7,
-    "con_contacto": 4,
+    "comuna": "Los Dominicos",
+    "total": 4,
+    "con_contacto": 1,
     "sin_contacto": 3,
-    "pct_contacto": 57,
-    "casas": 6,
+    "pct_contacto": 25,
+    "casas": 0,
     "deptos": 0,
-    "otros": 1,
+    "otros": 4,
     "top_codigos": [
      {
-      "codigo": "4530",
-      "n": 3
-     },
+      "codigo": "5980",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "comuna": "Departamentos",
+    "total": 2,
+    "con_contacto": 1,
+    "sin_contacto": 1,
+    "pct_contacto": 50,
+    "casas": 0,
+    "deptos": 2,
+    "otros": 0,
+    "top_codigos": [
      {
-      "codigo": "6032",
-      "n": 2
-     },
-     {
-      "codigo": "6092",
+      "codigo": "5488",
       "n": 1
      }
     ]
+   },
+   {
+    "comuna": "La Reina",
+    "total": 2,
+    "con_contacto": 0,
+    "sin_contacto": 2,
+    "pct_contacto": 0,
+    "casas": 2,
+    "deptos": 0,
+    "otros": 0,
+    "top_codigos": [
+     {
+      "codigo": "5977",
+      "n": 1
+     },
+     {
+      "codigo": "6105",
+      "n": 1
+     }
+    ]
+   },
+   {
+    "comuna": "Sin dato",
+    "total": 4,
+    "con_contacto": 0,
+    "sin_contacto": 4,
+    "pct_contacto": 0,
+    "casas": 0,
+    "deptos": 0,
+    "otros": 4,
+    "top_codigos": []
    }
   ],
   "por_tipo": [
    {
     "tipo": "Casa",
-    "total": 35,
-    "con_contacto": 22,
-    "sin_contacto": 13,
-    "pct_contacto": 63
+    "total": 66,
+    "con_contacto": 37,
+    "sin_contacto": 29,
+    "pct_contacto": 56
    },
    {
     "tipo": "Depto",
-    "total": 1,
+    "total": 4,
+    "con_contacto": 2,
+    "sin_contacto": 2,
+    "pct_contacto": 50
+   },
+   {
+    "tipo": "Otros (arriendo)",
+    "total": 3,
     "con_contacto": 0,
-    "sin_contacto": 1,
+    "sin_contacto": 3,
     "pct_contacto": 0
    },
    {
     "tipo": "Sin dato",
-    "total": 1,
-    "con_contacto": 1,
-    "sin_contacto": 0,
-    "pct_contacto": 100
+    "total": 19,
+    "con_contacto": 12,
+    "sin_contacto": 7,
+    "pct_contacto": 63
    }
   ],
-  "total": 37,
-  "con_contacto": 23,
-  "sin_contacto": 14,
-  "pct_contacto": 62,
+  "total": 92,
+  "con_contacto": 51,
+  "sin_contacto": 41,
+  "pct_contacto": 55,
   "top_codigos": [
    {
     "codigo": "6109",
-    "n": 9
+    "n": 11
+   },
+   {
+    "codigo": "4530",
+    "n": 6
+   },
+   {
+    "codigo": "5988",
+    "n": 6
+   },
+   {
+    "codigo": "6171",
+    "n": 6
+   },
+   {
+    "codigo": "5361",
+    "n": 5
+   },
+   {
+    "codigo": "5854",
+    "n": 4
    },
    {
     "codigo": "6233",
     "n": 4
    },
    {
-    "codigo": "6207",
-    "n": 3
-   },
-   {
-    "codigo": "4530",
-    "n": 3
-   },
-   {
-    "codigo": "5835",
-    "n": 3
-   },
-   {
-    "codigo": "6202",
-    "n": 2
-   },
-   {
-    "codigo": "6165",
-    "n": 2
-   },
-   {
-    "codigo": "6032",
-    "n": 2
+    "codigo": "5980",
+    "n": 4
    }
   ],
-  "celulares_revisar": 0,
-  "diferencias": []
+  "celulares_revisar": 4,
+  "diferencias": [],
+  "recontactados": {
+   "si": 28,
+   "no": 13,
+   "sin_dato": 0,
+   "no_por_arriendo": 3
+  },
+  "busca_arriendo": 3
  }
 }

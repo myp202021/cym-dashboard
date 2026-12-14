@@ -523,6 +523,7 @@ async function cargaAcum(){
   const total=por_comuna.reduce((s,r)=>s+r.total,0),con=por_comuna.reduce((s,r)=>s+r.con_contacto,0);
   window.ORG_SUMA={estado:'cargado',por_comuna,por_tipo:Object.values(pt).map(a=>({...a,pct_contacto:pct(a.con_contacto,a.total)})),total,con_contacto:con,sin_contacto:total-con,
     pct_contacto:pct(con,total),top_codigos:top(tc).slice(0,8),celulares_revisar:os_.reduce((s,o)=>s+(o.celulares_revisar||0),0),
+    recontactados:os_.some(o=>o.recontactados)?['si','no','no_por_arriendo'].reduce((a,k)=>(a[k]=os_.reduce((s,o)=>s+((o.recontactados||{})[k]||0),0),a),{}):null,
     titulo:'Acumulado '+meses.map(m=>['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'][+m.slice(5)-1]).join(' + ')};
   window.ORG_ACUM=true;organico();
 }
@@ -541,7 +542,7 @@ function organico(){
   $('org-kpis').innerHTML=[
     ['Leads orgánicos',num(o.total),pv?sub+num(pv.total)+delta(o.total,pv.total):'sin mes anterior',1],
     ['Contactados',num(o.con_contacto),`con teléfono · meta ${META_CONTACTADOS} al mes · ${Math.round(o.con_contacto/META_CONTACTADOS*100)}%`+(pv?'<br>'+sub+num(pv.con)+delta(o.con_contacto,pv.con):'')+`<div class="meta-bar"><i style="width:${Math.min(100,o.con_contacto/META_CONTACTADOS*100)}%"></i></div>`,'verde'],
-    ['Sin teléfono',num(o.sin_contacto),'el lead no dejó sus datos'+(pv?'<br>'+sub+num(pv.total-pv.con):''),0],
+    ['Sin teléfono',num(o.sin_contacto),'el lead no dejó sus datos'+(o.recontactados?`<br>CyM los recontactó: ${o.recontactados.si} sí · ${o.recontactados.no} no`+(o.recontactados.no_por_arriendo?` (${o.recontactados.no_por_arriendo} buscan arriendo)`:''):'')+(pv?'<br>'+sub+num(pv.total-pv.con):''),0],
     ['% con teléfono',o.pct_contacto+'%',pctPrev!=null?sub+pctPrev+'%'+delta(o.pct_contacto,pctPrev):'',0],
     ['Celulares a revisar',num(o.celulares_revisar||0),'formato incompleto o extranjero',0]
   ].map(([l,v,s,d])=>`<div class="kpi ${d===1?'dest':d||''}"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('');
@@ -555,7 +556,7 @@ function organico(){
     {k:'top',t:'Códigos más consultados',f:r=>r.top_codigos.map(c=>c.codigo+' ('+c.n+')').join(' · ')||'—'}],
     o.por_comuna.map(r=>({...r,top:r.top_codigos.length?r.top_codigos[0].n:0})),
     {sort:'total',total:{comuna:'Total',total:o.total,con_contacto:o.con_contacto,sin_contacto:o.sin_contacto,pct_contacto:o.pct_contacto+'%',casas:(o.por_tipo||[]).filter(x=>x.tipo==='Casa').reduce((s,x)=>s+x.total,0),deptos:(o.por_tipo||[]).filter(x=>x.tipo==='Depto').reduce((s,x)=>s+x.total,0),top:''}});
-  $('org-tipo').innerHTML=(o.por_tipo||[]).length?'<div class="chips">'+o.por_tipo.map(x=>`<div class="chip"><b>${x.total}</b>${x.tipo==='Depto'?'departamentos':x.tipo==='Casa'?'casas':x.tipo==='Sin dato'?'sin tipo (código sin ficha)':x.tipo} · ${x.pct_contacto}% con teléfono</div>`).join('')+'</div>':'';
+  $('org-tipo').innerHTML=(o.por_tipo||[]).length?'<div class="chips">'+o.por_tipo.map(x=>`<div class="chip"><b>${x.total}</b>${x.tipo==='Depto'?'departamentos':x.tipo==='Casa'?'casas':x.tipo==='Sin dato'?'sin tipo (código sin ficha)':x.tipo==='Otros (arriendo)'?'buscan arriendo (no es venta)':x.tipo} · ${x.pct_contacto}% con teléfono</div>`).join('')+'</div>':'';
   $('org-codigos').innerHTML=(o.top_codigos||[]).length?'<div class="chips">'+o.top_codigos.map(c=>`<div class="chip"><b>${c.n}</b>${c.codigo}</div>`).join('')+'</div>':'<div class="sub">Sin códigos en la lista.</div>';
   if($('org-mini'))$('org-mini').innerHTML=`<div class="chips"><div class="chip"><b>${o.total}</b>leads orgánicos</div><div class="chip"><b>${o.con_contacto}</b>contactados (${o.pct_contacto}%) · meta ${META_CONTACTADOS}</div><div class="chip"><b>${o.sin_contacto}</b>sin teléfono</div><a class="chip" href="#organico" style="text-decoration:none;color:var(--rosa)">Ver pestaña Orgánico →</a></div>`;
   // Filtro de comuna para toda la pestaña (reemplaza la pestaña Vitacura): indicadores, propiedades más consultadas y detalle
@@ -613,9 +614,10 @@ function pintaDetalle(){
       (top.length?'<div class="chips">'+top.map(([k,n])=>`<div class="chip" style="cursor:pointer${k===cd?';outline:2px solid #eb3d60':''}" onclick="const s=document.getElementById('od-cod');s.value=s.value==='${k}'?'':'${k}';s.dispatchEvent(new Event('input'))"><b>${n}</b>${esc(k)}</div>`).join('')+'</div>':'<div class="sub">Sin códigos para este filtro.</div>');
     // Fecha de ingreso: solo si la lista del mes la trae (columna FECHA pedida a Nicole el 20 oct); más recientes primero
     const hayF=f.some(x=>x.fecha),fd=t=>t&&/^\d{4}-\d{2}-\d{2}$/.test(t)?t.slice(8,10)+'-'+t.slice(5,7):(t||'—');
+    const hayR=f.some(x=>x.recontactada);
     if(hayF)rs.sort((a,b)=>(b.fecha||'').localeCompare(a.fecha||''));
-    $('od-t').innerHTML='<table><thead><tr>'+(hayF?'<th style="text-align:left">Fecha</th>':'')+'<th>Nombre</th><th style="text-align:left">Estado</th><th style="text-align:left">Celular</th><th>Código</th><th style="text-align:left">Tipo</th><th style="text-align:left">Comuna</th></tr></thead><tbody>'+
-      rs.map(x=>`<tr>${hayF?`<td style="text-align:left;white-space:nowrap">${esc(fd(x.fecha))}</td>`:''}<td class="n">${esc(x.nombre)}</td><td style="text-align:left" class="${x.estado==='Con contacto'?'est-con':'est-sin'}">${x.estado==='Con contacto'?'Con teléfono':'Sin teléfono'}</td><td style="text-align:left" class="${x.revisar?'rev':''}">${esc(x.celular)||'—'}</td><td>${esc(x.codigo)||'—'}</td><td style="text-align:left">${esc(x.tipo||'Sin dato')}</td><td style="text-align:left" title="${esc(x.lista_comuna&&x.lista_comuna!==x.comuna?'Lista de CyM: '+x.lista_comuna:'')}">${esc(x.comuna)}</td></tr>`).join('')+'</tbody></table>'};
+    $('od-t').innerHTML='<table><thead><tr>'+(hayF?'<th style="text-align:left">Fecha</th>':'')+'<th>Nombre</th><th style="text-align:left">Estado</th><th style="text-align:left">Celular</th><th>Código</th><th style="text-align:left">Tipo</th><th style="text-align:left">Comuna</th>'+(hayR?'<th style="text-align:left">Recontactada</th>':'')+'</tr></thead><tbody>'+
+      rs.map(x=>`<tr>${hayF?`<td style="text-align:left;white-space:nowrap">${esc(fd(x.fecha))}</td>`:''}<td class="n">${esc(x.nombre)}</td><td style="text-align:left" class="${x.estado==='Con contacto'?'est-con':'est-sin'}">${x.estado==='Con contacto'?'Con teléfono':'Sin teléfono'}</td><td style="text-align:left" class="${x.revisar?'rev':''}">${esc(x.celular)||'—'}</td><td>${esc(x.codigo)||'—'}</td><td style="text-align:left">${esc(x.tipo||'Sin dato')}</td><td style="text-align:left" title="${esc(x.lista_comuna&&x.lista_comuna!==x.comuna?'Lista de CyM: '+x.lista_comuna:'')}">${esc(x.comuna)}</td>${hayR?`<td style="text-align:left" title="${esc(x.nota_recontacto||'')}">${x.estado==='Sin contacto'?esc(x.recontactada||'—')+(x.busca_arriendo?' · busca arriendo':''):''}</td>`:''}</tr>`).join('')+'</tbody></table>'};
   if(window.ORG_COM)$('od-com').value=window.ORG_COM;
   ['od-q','od-est','od-cod','od-tipo'].forEach(id=>$(id).oninput=draw);
   $('od-com').oninput=()=>{window.ORG_COM=$('od-com').value;if($('org-com'))$('org-com').value=[...$('org-com').options].some(o=>o.value===window.ORG_COM)?window.ORG_COM:'';aplicaComuna();draw()};

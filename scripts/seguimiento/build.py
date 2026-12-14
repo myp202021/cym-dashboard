@@ -23,6 +23,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 RAW = os.path.join(ROOT, 'scripts', 'seguimiento', 'raw')
 DATA = os.path.join(ROOT, 'data')
 MES = sys.argv[1] if len(sys.argv) > 1 else date.today().strftime('%Y-%m')
+# Si hay raw/fuente-organico-<MES>.txt, su texto reemplaza la leyenda de la fuente (cuando la hoja del mes une listas de CyM de varias fechas)
+_FP = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'raw', f'fuente-organico-{MES}.txt')
+FUENTE_EXTRA = open(_FP, encoding='utf-8').read().strip() if os.path.exists(_FP) else ''
 MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']
 ABR = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic']
 
@@ -128,10 +131,10 @@ def resolver(cod, com_lista):
 # Se unifica al leer; los departamentos van todos a "Departamentos", sin importar la comuna (pedido de Christopher).
 LISTA_COM = {'la dehesa': 'La Dehesa', 'la dehsa': 'La Dehesa', 'lo barnechea': 'La Dehesa', 'las condes': 'Las Condes',
              'vitacura': 'Vitacura', 'la reina': 'La Reina', 'sca': 'San Carlos de Apoquindo',
-             'san carlos de apoquindo': 'San Carlos de Apoquindo'}
+             'san carlos de apoquindo': 'San Carlos de Apoquindo', 'los dominicos': 'Los Dominicos', 'las condez': 'Las Condes'}
 def norm_lista(t):
     k = ' '.join(key(t).split())
-    if k.strip('- ') in ('', 'sin comuna', 'sin dato'): return 'Sin comuna'
+    if k.strip('- ') in ('', 'sin comuna', 'sin dato') or 'arriendo' in k: return 'Sin comuna'  # «busca arriendo» no es comuna
     if re.match(r'^(depto|deptos|departamento)', k): return 'Departamentos'
     return LISTA_COM.get(k, ' / '.join(LISTA_COM.get(x.strip(), x.strip().title()) for x in k.split('/')) if '/' in k else (t or '').strip())
 
@@ -181,7 +184,7 @@ def organico_xlsx():
             if hdr[j].startswith(nombre): return j
         return None
     L = dict(n=izq, cel=col(izq, der, 'celular'), cod=col(izq, der, 'codigo'), com=col(izq, der, 'comuna'), fec=col(izq, der, 'fecha'))
-    R = dict(n=der, cod=col(der or 0, None, 'codigo'), com=col(der or 0, None, 'comuna'), fec=col(der or 0, None, 'fecha')) if der is not None else None
+    R = dict(n=der, cod=col(der or 0, None, 'codigo'), com=col(der or 0, None, 'comuna'), fec=col(der or 0, None, 'fecha'), rec=col(der or 0, None, 're contact')) if der is not None else None
     def fecha(c):
         if c is None or c.value is None: return ''
         v = c.value
@@ -189,6 +192,10 @@ def organico_xlsx():
         m_ = re.match(r'^(\d{1,2})[-/.](\d{1,2})[-/.](\d{2,4})$', str(v).strip())
         if m_: d_, mo, a = m_.groups(); return f"{('20' + a) if len(a) == 2 else a}-{int(mo):02d}-{int(d_):02d}"
         return str(v).strip()
+    def cel_ok(c):  # celular chileno: 9 dígitos con 9 inicial, o 56 + 9 dígitos
+        d = re.sub(r'\D', '', c or '')
+        return bool(re.fullmatch(r'9\d{8}|569\d{8}', d))
+    com2s_raw = lambda r, R: val(r[R['com']]) if R.get('com') is not None and R['com'] < len(r) else ''
     det = defaultdict(lambda: dict(con=0, sin=0, codigos=Counter())); revisar = 0
     privado = []  # detalle con datos personales: SOLO a raw/ (gitignored); se publica cifrado con cifrar-detalle.mjs
     grupo = re.compile(r'.*\(\d+\)\s*$')
@@ -198,23 +205,29 @@ def organico_xlsx():
         n, cel, cod, com = g(r, L['n']), g(r, L['cel']), g(r, L['cod']), g(r, L['com'])
         com = norm_lista(com) if (n and com) else com
         if not cod.strip('- '): cod = ''
-        if n and not grupo.match(n) and (cod or com):
+        if n and not grupo.match(n):
             d = det[com or 'Sin comuna']; d['con'] += 1
             if cod and cod != '-': d['codigos'][cod] += 1
             cc = r[L['cel']] if L['cel'] is not None else None
             f = cc.fill if cc is not None else None
             color = (f.fgColor.rgb if f is not None and f.fill_type and f.fgColor is not None and isinstance(f.fgColor.rgb, str) else '') or ''
             amarillo = color[-6:].upper() in ('FFFF00', 'FFF2CC', 'FFF2B3', 'FFEB9C', 'FFFF99', 'FFE699', 'FFD966')
+            amarillo = amarillo or not cel_ok(cel)  # amarillo en la hoja o formato incompleto/extranjero
             revisar += amarillo
             privado.append(dict(estado='Con contacto', nombre=n, celular=cel, codigo=cod if cod != '-' else '', comuna=com or 'Sin comuna', revisar=bool(amarillo), fecha=fecha(r[L['fec']]) if L['fec'] is not None else ''))
         if R is None: continue
         n2, cod2, com2 = g(r, R['n']), g(r, R['cod']), g(r, R['com'])
         com2 = norm_lista(com2) if (n2 and com2) else com2
         if not cod2.strip('- '): cod2 = ''
-        if n2 and not grupo.match(n2) and (cod2 or com2):
+        if n2 and not grupo.match(n2):
             d = det[com2 or 'Sin comuna']; d['sin'] += 1
             if cod2 and cod2 != '-': d['codigos'][cod2] += 1
-            privado.append(dict(estado='Sin contacto', nombre=n2, celular='', codigo=cod2 if cod2 != '-' else '', comuna=com2 or 'Sin comuna', revisar=False, fecha=fecha(r[R['fec']]) if R['fec'] is not None else ''))
+            rec_raw = g(r, R['rec']) if R.get('rec') is not None else ''
+            arr = 'arriendo' in key(rec_raw) or 'arriendo' in key(com2s_raw(r, R))
+            rk = key(rec_raw)
+            rec = 'SÍ' if rk.startswith('si') else 'NO' if rk.startswith('no') else ''
+            privado.append(dict(estado='Sin contacto', nombre=n2, celular='', codigo=cod2 if cod2 != '-' else '', comuna=com2 or 'Sin comuna', revisar=False, fecha=fecha(r[R['fec']]) if R['fec'] is not None else '',
+                                recontactada=rec, nota_recontacto=rec_raw if rec_raw.upper() not in ('SÍ', 'SI', 'NO') else '', busca_arriendo=bool(arr)))
     res, dif = [], []
     for nom, s_ in resumen.items():
         d = det.get(nom, dict(con=0, sin=0, codigos=Counter()))
@@ -232,6 +245,8 @@ def organico_xlsx():
     if dif: print('  ⚠ orgánico, diferencias resumen vs detalle:', '; '.join(dif))
     for f in privado:
         f['lista_comuna'] = f['comuna']; f['tipo'], f['comuna'] = resolver(f['codigo'], f['comuna'])
+        # «busca arriendo» no es lead de venta: va como «Otros (arriendo)», no como casa ni depto (el panel lo cuenta en «otros»)
+        if f.get('busca_arriendo'): f['tipo'] = 'Otros (arriendo)'
     json.dump(dict(mes=MES, hoja=ws.title, filas=privado), open(os.path.join(RAW, f'organico-detalle-{MES}.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     # agregados por comuna REAL (resuelta con el catálogo) y por tipo; los totales cuadran con el resumen de la hoja
     g = defaultdict(lambda: dict(con=0, sin=0, casas=0, deptos=0, otros=0, codigos=Counter()))
@@ -250,10 +265,14 @@ def organico_xlsx():
                             pct_contacto=round(100 * v['con'] / (v['con'] + v['sin']))) for k, v in pt.items()], key=lambda x: (x['tipo'] == 'Sin dato', -x['total']))
     sin_res = sorted({f['codigo'] for f in privado if f['codigo'] and (f['tipo'] == 'Sin dato' or f['comuna'] == 'Sin dato')})
     if sin_res: print('  códigos sin tipo/comuna en el catálogo:', ', '.join(sin_res))
-    return dict(estado='cargado', fuente=f'{archivo} (CyM), hoja {ws.title}', por_comuna=res, por_tipo=por_tipo, total=total,
+    sins = [f for f in privado if f['estado'] == 'Sin contacto']
+    recont = dict(si=sum(f['recontactada'] == 'SÍ' for f in sins), no=sum(f['recontactada'] == 'NO' for f in sins),
+                  sin_dato=sum(f['recontactada'] == '' for f in sins), no_por_arriendo=sum(f['recontactada'] == 'NO' and f['busca_arriendo'] for f in sins)) if any(f['recontactada'] for f in sins) else None
+    arriendo = sum(1 for f in privado if f.get('busca_arriendo'))
+    return dict(estado='cargado', fuente=FUENTE_EXTRA or f'{archivo} (CyM), hoja {ws.title}', por_comuna=res, por_tipo=por_tipo, total=total,
                 con_contacto=con, sin_contacto=total - con, pct_contacto=round(100 * con / total) if total else 0,
                 top_codigos=[dict(codigo=c, n=k) for c, k in top.most_common(8)], celulares_revisar=revisar,
-                diferencias=dif)
+                diferencias=dif, **(dict(recontactados=recont) if recont else {}), **(dict(busca_arriendo=arriendo) if arriendo else {}))
 
 def org_previo():
     # En la nube (GitHub) no está la lista orgánica de CyM (tiene nombres y teléfonos): se conserva lo ya publicado del mes
