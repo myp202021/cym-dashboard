@@ -1,16 +1,16 @@
 {
  "_nota": "Lo genera scripts/cuadre-referencia.mjs desde el Reporte SEO y GEO (no editar a mano). scripts/cuadre.mjs valida las metas de plan-google-ia.json contra estas cifras.",
- "generado": "2026-12-14T13:29:40.315Z",
+ "generado": "2026-12-14T14:13:24.268Z",
  "reporte": {
   "mes": "2026-12",
-  "generado": "2026-12-11T14:59:25.263Z",
+  "generado": "2026-12-14T14:12:59.750Z",
   "busquedas": 22,
   "sin_marca": 21,
   "top10": 1,
   "top3_sin_marca": 0,
   "preguntas_ia": 10,
-  "chatgpt": 5,
-  "gemini": 1,
+  "chatgpt": 7,
+  "gemini": 2,
   "medicion_ia": "2026-12-02"
  },
  "metas": [
@@ -18,24 +18,24 @@
    "metrica_contiene": "top 10 de Google",
    "hoy": "1 de 22",
    "denominador": 22,
-   "fuente": "Reporte SEO y GEO de CyM 2026-12 (generado 2026-12-11)"
+   "fuente": "Reporte SEO y GEO de CyM 2026-12 (generado 2026-12-14)"
   },
   {
    "metrica_contiene": "top 3 de Google",
    "hoy": "0 de 21",
    "denominador": 21,
-   "fuente": "Reporte SEO y GEO de CyM 2026-12 (generado 2026-12-11)"
+   "fuente": "Reporte SEO y GEO de CyM 2026-12 (generado 2026-12-14)"
   },
   {
    "metrica_contiene": "ChatGPT y Gemini",
-   "hoy": "6 de 20",
+   "hoy": "9 de 20",
    "hoy_contiene": [
-    "ChatGPT 5 de 10",
-    "Gemini 1 de 10"
+    "ChatGPT 7 de 10",
+    "Gemini 2 de 10"
    ],
    "denominador": 20,
-   "fecha": "2-12",
-   "fuente": "Reporte SEO y GEO de CyM 2026-12 (generado 2026-12-11)"
+   "fecha": "14-12",
+   "fuente": "Reporte SEO y GEO de CyM 2026-12 (generado 2026-12-14)"
   },
   {
    "metrica_contiene": "Reseñas en Google",

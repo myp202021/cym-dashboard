@@ -29,9 +29,9 @@
   },
   {
    "metrica": "Preguntas a ChatGPT y Gemini donde recomiendan a CyM (Reporte SEO y GEO)",
-   "hoy": "6 de 20 (ChatGPT 5 de 10 · Gemini 1 de 10)",
+   "hoy": "9 de 20 (ChatGPT 7 de 10 · Gemini 2 de 10) · Claude 2 de 10 · preguntas del sector oriente, solo venta, desde el 14-12; en las 7 que se repiten del 2-12: ChatGPT 4 (antes 5), Gemini 0 (antes 1), Claude 2 (antes 3)",
    "meta": "7 de 20",
-   "fecha": "2-12"
+   "fecha": "14-12"
   },
   {
    "metrica": "Páginas de cympropiedadeschile.cl en Google (sitemap)",
@@ -443,6 +443,13 @@
      "fecha": "2-12",
      "estado": "terminado",
      "nota": "ChatGPT 5 de 10, Gemini 1 de 10, Claude 3 de 10."
+    },
+    {
+     "tarea": "Nueva medición de IA del 14-12 con preguntas del sector oriente (solo venta)",
+     "quien": "M&P",
+     "fecha": "14-12",
+     "estado": "terminado",
+     "nota": "ChatGPT 7 de 10, Gemini 2 de 10, Claude 2 de 10. 3 preguntas nuevas reemplazan Chile, arriendo y boutique de Santiago; en las 7 que se repiten del 2-12: ChatGPT 4 (antes 5), Gemini 0 (antes 1), Claude 2 (antes 3)."
     },
     {
      "tarea": "Reporte SEO y GEO de diciembre enviado",
@@ -872,8 +879,8 @@
   },
   {
    "punto": "Visibilidad en IA",
-   "avance": "Preguntas donde ChatGPT y Gemini recomiendan a CyM: de 2 a 6 de 20 (2-12)",
-   "falta": "Llegar a 7 de 20 y subir en Gemini",
+   "avance": "Preguntas del sector oriente donde ChatGPT y Gemini recomiendan a CyM: 9 de 20 (14-12; ChatGPT 7, Gemini 2); Claude 2 de 10",
+   "falta": "Subir en Gemini y Claude; en las 7 preguntas que se repiten del 2-12, ChatGPT y Gemini pasaron de 6 a 4",
    "depende": "M&P"
   },
   {

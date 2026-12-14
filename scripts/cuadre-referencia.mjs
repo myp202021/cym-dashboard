@@ -24,14 +24,30 @@ const sinMarca = B.filter(b => b.tipo !== 'marca')
 const top10 = B.filter(b => pos(b) != null && pos(b) <= 10).length
 const top3SM = sinMarca.filter(b => pos(b) != null && pos(b) <= 3).length
 // «Recomienda» = aparece en la lista de la IA (posición numérica), igual que el reporte
-const gpt = P.filter(p => p.chatgpt != null).length, gem = P.filter(p => p.gemini != null).length
-const fIA = (R.seguimiento.medicion || '').split('-').reverse().slice(0, 2).map(Number).join('-') // 2026-11-20 → 20-11
+let gpt = P.filter(p => p.chatgpt != null).length, gem = P.filter(p => p.gemini != null).length, nIA = P.length
+let fIA = (R.seguimiento.medicion || '').split('-').reverse().slice(0, 2).map(Number).join('-') // 2026-11-20 → 20-11
+// 14-12-2026: medición completa como submedición del mes (las 3 IA en las 10 preguntas del set vigente), sin pisar la oficial.
+// Vive en «Acciones por pregunta de IA» del mismo reporte («DD-MM-AAAA: ChatGPT #n · Gemini … · Claude …»). Si cubre todo el
+// set y es más nueva que la medición oficial, el plan se cuadra contra ella. «Recomienda» = tiene lugar (#n).
+{
+  const RE = /(\d{2})-(\d{2})-(\d{4}): ChatGPT ([^·]+?) · Gemini ([^·(]+?)(?: \([^)]*\))? · Claude ([^·]+?)(?= · |$)/g
+  const sub = {}
+  for (const a of R.accionesIA || []) for (const m of String(a.submedicion || '').matchAll(RE)) {
+    const f = `${m[3]}-${m[2]}-${m[1]}`; (sub[f] ||= {})[a.q] = { chatgpt: /^#\d+/.test(m[4]), gemini: /^#\d+/.test(m[5]) }
+  }
+  const f = Object.keys(sub).sort().pop()
+  if (f && f > (R.seguimiento.medicion || '') && Object.keys(sub[f]).length >= P.length) {
+    const v = Object.values(sub[f]); nIA = v.length
+    gpt = v.filter(x => x.chatgpt).length; gem = v.filter(x => x.gemini).length
+    fIA = f.split('-').reverse().slice(0, 2).map(Number).join('-')
+  }
+}
 const fuente = `Reporte SEO y GEO de CyM ${ym} (generado ${R.generado.slice(0, 10)})`
 
 const metas = [
   { metrica_contiene: 'top 10 de Google', hoy: `${top10} de ${B.length}`, denominador: B.length, fuente },
   { metrica_contiene: 'top 3 de Google', hoy: `${top3SM} de ${sinMarca.length}`, denominador: sinMarca.length, fuente },
-  { metrica_contiene: 'ChatGPT y Gemini', hoy: `${gpt + gem} de ${P.length * 2}`, hoy_contiene: [`ChatGPT ${gpt} de ${P.length}`, `Gemini ${gem} de ${P.length}`], denominador: P.length * 2, fecha: fIA, fuente },
+  { metrica_contiene: 'ChatGPT y Gemini', hoy: `${gpt + gem} de ${nIA * 2}`, hoy_contiene: [`ChatGPT ${gpt} de ${nIA}`, `Gemini ${gem} de ${nIA}`], denominador: nIA * 2, fecha: fIA, fuente },
 ]
 
 // Pendientes del reporte (mismo texto que ve el cliente)
