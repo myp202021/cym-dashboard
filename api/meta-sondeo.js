@@ -5,6 +5,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { buscaTelefono, buscaCodigo, buscaComuna, directorDe, fichaEn, tema, comentarioVale, esConsulta } from './_bot-cym.js';
 import { avisaLead } from './_aviso-cym.js';
+import { botonPara, enviaBoton, mensajeBoton, enlaceWa, destinoDe } from './_boton-wa.js';
 
 const INICIO = '2026-11-03T18:48:00Z'; // nada anterior a esta fecha se avisa
 const MIN = 60 * 1000, HORA = 60 * MIN;
@@ -96,6 +97,19 @@ export function comentariosPorContestar(d, mensajes, ahora) {
   if (hora < 8 || hora >= 22) return [];
   return mensajes.filter(m => m.comentario && !m.saliente && m.id && !m.respondido && !(d.contestados || []).includes(m.id) && esConsulta(m.texto)
     && ahora - new Date(m.fecha).getTime() >= 20 * MIN && ahora - new Date(m.fecha).getTime() < 72 * HORA);
+}
+
+// Botón de WhatsApp (15-12-2026): a qué comentarios o chats les toca. Comentario: respuesta privada, una por comentario,
+// hasta 48 h (Meta permite 7 días). Chat de Messenger: una vez por conversación cada 24 h, si CyM no contestó a mano.
+const MAX_BOTONES = 10; // por revisión
+export function botonesPorEnviar(d, l, ahora) {
+  const hechos = d.boton_wa || [], out = [];
+  for (const m of l.mensajes) if (m.comentario && !m.saliente && m.id && !hechos.includes(m.id) && esConsulta(m.texto) && ahora - new Date(m.fecha).getTime() < 48 * HORA) out.push({ comentario: m.id, via: 'comentario' });
+  const chat = l.mensajes.filter(m => !m.comentario && m.texto).sort((a, b) => new Date(a.fecha) - new Date(b.fecha));
+  const ultimo = chat[chat.length - 1];
+  if (l.plataforma === 'messenger' && ultimo && !ultimo.saliente && ahora - new Date(ultimo.fecha).getTime() < 24 * HORA && ahora - (d.boton_wa_dm_en || 0) >= 24 * HORA)
+    out.push({ contacto: l.contacto_id, via: 'dm' });
+  return out;
 }
 async function contestaComentario(plataforma, id, texto) {
   const r = await fetch(G + id + (plataforma === 'instagram' ? '/replies' : '/comments'), { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + process.env.META_PAGE_TOKEN }, body: JSON.stringify({ message: texto }) });
@@ -190,6 +204,8 @@ export default async function handler(req, res) {
       if (dSeco.telefono) resumen.con_telefono++;
       resumen.comentarios_respondidos = (resumen.comentarios_respondidos || 0) + l.mensajes.filter(m => m.comentario && !m.saliente && m.respondido).length;
       if (!prueba.includes(l.contacto_id)) resumen.por_contestar = (resumen.por_contestar || 0) + comentariosPorContestar(dSeco, l.mensajes, ahora).length;
+      // ?seco=1&boton=1: qué respuestas con botón de WhatsApp saldrían (sin nombres ni ids de personas)
+      if (req.query.boton === '1') for (const b of botonesPorEnviar(dSeco, l, ahora)) (resumen.boton_simulado ||= []).push({ red: l.plataforma === 'instagram' ? 'instagram' : 'facebook', via: b.via, codigo: dSeco.codigo || null, comuna: dSeco.comuna || null, tipo: dSeco.tipo || null, operacion: dSeco.operacion || null, director: destinoDe(dSeco).quien, enlace: enlaceWa(l.plataforma, dSeco, b.via), mensaje: mensajeBoton(l.plataforma, dSeco, b.via) });
       return;
     }
     if (!prueba_ && prueba.includes(l.contacto_id)) return; // cuentas de prueba: las atiende el agente por webhook
@@ -221,6 +237,17 @@ export default async function handler(req, res) {
         if (contestados >= MAX_RESPUESTAS || d.contesta_fallos >= 3) break;
         try { await contestaComentario(l.plataforma, m.id, RESPUESTA_COMENTARIO(d.codigo)); d.contestados = [...(d.contestados || []), m.id]; contestados++; resumen.contestados = contestados; }
         catch (e) { d.contesta_fallos = (d.contesta_fallos || 0) + 1; errores.push(e.message); }
+      }
+      // 15-12-2026: botón de WhatsApp en la respuesta (env META_BOTON_WA; ver api/_boton-wa.js). Lo ya enviado queda en d.boton_wa.
+      const accion = !prueba_ ? botonPara(l.contacto_id) : null;
+      if (accion) for (const b of botonesPorEnviar(d, l, ahora)) {
+        if ((resumen.botones || 0) + (resumen.botones_simulados || 0) >= MAX_BOTONES || (d.boton_fallos || 0) >= 3) break;
+        if (accion === 'simular') { resumen.botones_simulados = (resumen.botones_simulados || 0) + 1; continue; }
+        try {
+          const r = await enviaBoton(l.plataforma === 'instagram' ? 'instagram' : 'facebook', d, b);
+          if (b.comentario) d.boton_wa = [...(d.boton_wa || []), b.comentario]; else d.boton_wa_dm_en = ahora;
+          resumen.botones = (resumen.botones || 0) + 1; resumen.boton_forma = r.forma;
+        } catch (e) { d.boton_fallos = (d.boton_fallos || 0) + 1; errores.push(e.message); }
       }
       const rg = await fetch(process.env.SUPABASE_URL + '/rest/v1/meta_conversaciones?on_conflict=cliente,plataforma,contacto_id', { method: 'POST', headers: { ...SB(), Prefer: 'resolution=merge-duplicates,return=minimal' }, body: JSON.stringify({ cliente: 'cym', plataforma: l.plataforma, contacto_id: l.contacto_id, nodo: 'sondeo', estado, intentos: 0, datos: d, ultimo_bot: previa?.ultimo_bot ?? null, actualizado_en: new Date().toISOString() }) });
       if (!rg.ok) errores.push('guardar lead ' + rg.status);

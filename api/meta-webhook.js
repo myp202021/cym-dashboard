@@ -5,8 +5,9 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { createHmac, timingSafeEqual } from 'node:crypto';
-import { responde, comentarioDe, comentarioVale, respondeComentario } from './_bot-cym.js';
+import { responde, comentarioDe, comentarioVale, respondeComentario, esConsulta } from './_bot-cym.js';
 import { avisaLead } from './_aviso-cym.js';
+import { botonPara, enviaBoton } from './_boton-wa.js';
 
 export const config = { api: { bodyParser: false } };
 
@@ -80,7 +81,35 @@ async function textoPublicacion(plataforma, id) {
     return r.ok ? (await r.json())[campo] || '' : '';
   } catch { return ''; }
 }
+// 15-12-2026: botón de WhatsApp (META_BOTON_WA). Comentario → respuesta privada con botón; mensaje → respuesta en el chat.
+// Tiene prioridad sobre el agente conversacional. Una respuesta por comentario y una por chat cada 24 h (datos.boton_wa*).
+async function botonComentario(c, plataforma, accion) {
+  if (!comentarioVale(c.texto) || !esConsulta(c.texto)) return true;
+  const f = { plataforma, contacto_id: c.autor };
+  const previa = await leeConv(f);
+  if ((previa?.datos?.boton_wa || []).includes(c.id)) return true;
+  const r = respondeComentario(c.texto, await textoPublicacion(plataforma, c.publicacion), catalogo());
+  if (accion === 'simular') { console.log('boton simulado', plataforma, 'comentario', r.datos.codigo || '', r.datos.comuna || ''); return true; }
+  const envio = await enviaBoton(plataforma === 'instagram' ? 'instagram' : 'facebook', r.datos, { comentario: c.id });
+  const datos = { ...(previa?.datos || {}), ...r.datos, boton_wa: [...(previa?.datos?.boton_wa || []), c.id] };
+  await guardaConv(f, { nodo: 'boton', estado: previa?.estado || 'abierto', datos, intentos: 0, ultimo_bot: null });
+  console.log('boton enviado', plataforma, 'comentario', envio.forma);
+  return true;
+}
+async function botonChat(f, accion) {
+  const conv = await leeConv(f);
+  if (f.direccion === 'saliente' || conv?.estado === 'humano') return true;
+  if (Date.now() - (conv?.datos?.boton_wa_dm_en || 0) < 24 * 3600 * 1000) return true;
+  const r = responde(null, f.texto, catalogo());
+  if (accion === 'simular') { console.log('boton simulado', f.plataforma, 'chat', r.datos.codigo || '', r.datos.comuna || ''); return true; }
+  const envio = await enviaBoton(f.plataforma === 'instagram' ? 'instagram' : 'facebook', { ...(conv?.datos || {}), ...r.datos }, { contacto: f.contacto_id });
+  await guardaConv(f, { nodo: 'boton', estado: conv?.estado || 'abierto', datos: { ...(conv?.datos || {}), ...r.datos, boton_wa_dm_en: Date.now() }, intentos: 0, ultimo_bot: null });
+  console.log('boton enviado', f.plataforma, 'chat', envio.forma);
+  return true;
+}
 async function atiendeComentario(c, plataforma, mid) {
+  const accionBoton = process.env.META_PAGE_TOKEN && process.env.META_PAGE_ID ? botonPara(c.autor) : null;
+  if (accionBoton && await botonComentario(c, plataforma, accionBoton)) return;
   if (!botAtiende(c.autor) || !process.env.META_PAGE_TOKEN || !process.env.META_PAGE_ID || !comentarioVale(c.texto)) return;
   const fAutor = { plataforma, contacto_id: c.autor };
   if (await leeConv(fAutor)) return; // ya se le escribió: un solo mensaje privado por persona
@@ -97,6 +126,8 @@ async function atiendeComentario(c, plataforma, mid) {
 }
 // Un mensaje entrante avanza la conversación; si alguien de CyM responde a mano, el agente se retira.
 async function atiende(f) {
+  const accionBoton = process.env.META_PAGE_TOKEN && process.env.META_PAGE_ID && f.texto && f.direccion !== 'saliente' ? botonPara(f.contacto_id) : null;
+  if (accionBoton && await botonChat(f, accionBoton)) return;
   if (!botAtiende(f.contacto_id) || !process.env.META_PAGE_TOKEN || !process.env.META_PAGE_ID) return;
   const conv = await leeConv(f);
   if (f.direccion === 'saliente') {
