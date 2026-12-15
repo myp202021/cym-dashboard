@@ -536,9 +536,10 @@ function organico(){
   if(o.estado!=='cargado'){
     const pend=`<div class="pend"><b>Pendiente lista orgánica de ${mesN}</b>${o.nota||''}</div>`;
     ['org-kpis','org-tabla','org-codigos','org-tipo'].forEach(id=>$(id).innerHTML='');$('organico').innerHTML=pend;return}
-  const pv=prevMes?{total:prevMes.organico,con:prevMes.organico_contactados}:null;
+  const MDo=!D.completo&&o.mes_anterior_mismos_dias?o.mes_anterior_mismos_dias:null;
+  const pv=MDo?{total:MDo.total,con:MDo.con_contacto}:(prevMes?{total:prevMes.organico,con:prevMes.organico_contactados}:null);
   const pctPrev=pv&&pv.total?Math.round(pv.con/pv.total*100):null;
-  const sub=pv?`${['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][+prevMes.mes.slice(5)-1]}${D.completo?'':' (mes completo)'}: `:'';
+  const sub=pv?(MDo?`mismos días de ${D.mes_anterior&&D.mes_anterior.nombre||'mes anterior'} (1–${MDo.dias}): `:`${['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][+prevMes.mes.slice(5)-1]}${D.completo?'':' (mes completo)'}: `):'';
   $('org-kpis').innerHTML=[
     ['Leads orgánicos',num(o.total),pv?sub+num(pv.total)+delta(o.total,pv.total):'sin mes anterior',1],
     ['Contactados',num(o.con_contacto),`con teléfono · meta ${META_CONTACTADOS} al mes · ${Math.round(o.con_contacto/META_CONTACTADOS*100)}%`+(pv?'<br>'+sub+num(pv.con)+delta(o.con_contacto,pv.con):'')+`<div class="meta-bar"><i style="width:${Math.min(100,o.con_contacto/META_CONTACTADOS*100)}%"></i></div>`,'verde'],

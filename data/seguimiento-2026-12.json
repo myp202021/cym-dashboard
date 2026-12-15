@@ -2558,6 +2558,12 @@
    "sin_dato": 0,
    "no_por_arriendo": 3
   },
-  "busca_arriendo": 3
+  "busca_arriendo": 3,
+  "mes_anterior_mismos_dias": {
+   "dias": 13,
+   "total": 66,
+   "con_contacto": 38,
+   "fuente": "CONTACTOS CYM-NOVIEMBRE.xlsx, contactos con fecha 1 al 13-11"
+  }
  }
 }
