@@ -480,6 +480,14 @@ def main():
                por_campana=por_campana, por_comuna=por_comuna, directores_por_comuna=directores_por_comuna, por_codigo=por_codigo, por_codigo_canal=por_codigo_canal, canales=canales, serie_diaria=serie, serie_por_comuna=serie_por_comuna,
                organico=organico() or org_previo() or dict(estado='pendiente', nota=f'Pendiente lista orgánica de {MESES[m-1]} (la manda CyM los lunes).'))
     os.makedirs(DATA, exist_ok=True)
+    # 15-12-2026: conservar la comparación orgánica con los mismos días del mes anterior (cuadre con la PPT)
+    try:
+        _pp = os.path.join(DATA, f'seguimiento-{MES}.json')
+        if os.path.exists(_pp):
+            _prev = json.load(open(_pp)).get('organico', {}).get('mes_anterior_mismos_dias')
+            if _prev and isinstance(out.get('organico'), dict) and 'mes_anterior_mismos_dias' not in out['organico']:
+                out['organico']['mes_anterior_mismos_dias'] = _prev
+    except Exception as e: print('  aviso: no se pudo conservar orgánico mismos días:', e)
     json.dump(out, open(os.path.join(DATA, f'seguimiento-{MES}.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     idx_p = os.path.join(DATA, 'seguimiento-index.json')
     idx = json.load(open(idx_p)) if os.path.exists(idx_p) else []
