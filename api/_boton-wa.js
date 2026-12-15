@@ -18,7 +18,8 @@ export function botonPara(contacto) {
   return m === 'simulacion' ? 'simular' : null;
 }
 
-const op = d => d.operacion === 'Venta' ? 'vender' : d.operacion === 'Arriendo' ? 'arrendar' : d.operacion === 'Compra' || d.codigo ? 'comprar' : '';
+// Con código, quien escribe es comprador (el catálogo dice «Venta» porque la casa está a la venta) o arrendatario.
+const op = d => d.codigo ? (/arriendo/i.test(d.operacion || '') ? 'arrendar' : 'comprar') : d.operacion === 'Venta' ? 'vender' : d.operacion === 'Arriendo' ? 'arrendar' : d.operacion === 'Compra' || d.codigo ? 'comprar' : '';
 const tipo = d => /^dep/i.test(d.tipo || '') ? 'depto' : /casa/i.test(d.tipo || '') ? 'casa' : '';
 
 // d = datos del lead (armaLead o respondeComentario): codigo, comuna, tipo, operacion.
@@ -42,7 +43,7 @@ export function textoBoton(d) {
   const completo = d.codigo || (SLUG[d.comuna] && tipo(d) && op(d));
   return completo
     ? `¡Hola! Gracias por escribirnos ${que}. Toca el botón y escríbele por WhatsApp ${quien}: el mensaje ya va listo y te responden a la brevedad.`.replace(/\s+/g, ' ').replace(' escribirnos .', ' escribirnos.')
-    : '¡Hola! Gracias por escribirnos. Toca el botón, elige qué buscas y la comuna, y te conectamos por WhatsApp con el equipo de CyM de esa zona.';
+    : '¡Hola! Gracias por escribirnos. Toca el botón, cuéntanos en un paso qué buscas y te conectamos por WhatsApp con el equipo de CyM de tu zona.';
 }
 // Plantilla de botón (Messenger e Instagram): texto ≤ 640 caracteres, botón web_url ≤ 20 caracteres («Abrir WhatsApp»).
 export function mensajeBoton(red, d, via) {
