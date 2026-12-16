@@ -5207,5 +5207,376 @@
   ],
   "celulares_revisar": 0,
   "diferencias": []
- }
+ },
+ "directores_diario": [
+  {
+   "fecha": "2026-11-01",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1703,
+   "impresiones": 535,
+   "clics": 22,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-11-02",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1835,
+   "impresiones": 629,
+   "clics": 19,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-11-03",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1595,
+   "impresiones": 499,
+   "clics": 8,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-04",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1556,
+   "impresiones": 460,
+   "clics": 11,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-05",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1205,
+   "impresiones": 456,
+   "clics": 18,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-05",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 0,
+   "impresiones": 0,
+   "clics": 0,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-06",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1348,
+   "impresiones": 458,
+   "clics": 13,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-07",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1616,
+   "impresiones": 518,
+   "clics": 7,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-08",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1435,
+   "impresiones": 545,
+   "clics": 11,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-09",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1639,
+   "impresiones": 717,
+   "clics": 18,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-10",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1420,
+   "impresiones": 445,
+   "clics": 6,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-11-11",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1477,
+   "impresiones": 450,
+   "clics": 14,
+   "leads": 2
+  },
+  {
+   "fecha": "2026-11-12",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1206,
+   "impresiones": 498,
+   "clics": 10,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-13",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1403,
+   "impresiones": 395,
+   "clics": 13,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-11-14",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1388,
+   "impresiones": 458,
+   "clics": 12,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-15",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1359,
+   "impresiones": 445,
+   "clics": 11,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-16",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1428,
+   "impresiones": 476,
+   "clics": 9,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-17",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1274,
+   "impresiones": 404,
+   "clics": 15,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-11-17",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 2401,
+   "impresiones": 734,
+   "clics": 46,
+   "leads": 3
+  },
+  {
+   "fecha": "2026-11-18",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1388,
+   "impresiones": 396,
+   "clics": 8,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-11-18",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 3708,
+   "impresiones": 1168,
+   "clics": 103,
+   "leads": 13
+  },
+  {
+   "fecha": "2026-11-19",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1347,
+   "impresiones": 371,
+   "clics": 26,
+   "leads": 2
+  },
+  {
+   "fecha": "2026-11-19",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 3070,
+   "impresiones": 1304,
+   "clics": 73,
+   "leads": 3
+  },
+  {
+   "fecha": "2026-11-20",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 992,
+   "impresiones": 345,
+   "clics": 10,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-20",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 2468,
+   "impresiones": 870,
+   "clics": 28,
+   "leads": 3
+  },
+  {
+   "fecha": "2026-11-21",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1194,
+   "impresiones": 387,
+   "clics": 7,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-21",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 3111,
+   "impresiones": 1055,
+   "clics": 58,
+   "leads": 7
+  },
+  {
+   "fecha": "2026-11-22",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1034,
+   "impresiones": 347,
+   "clics": 12,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-11-22",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 2935,
+   "impresiones": 1132,
+   "clics": 51,
+   "leads": 2
+  },
+  {
+   "fecha": "2026-11-23",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1226,
+   "impresiones": 393,
+   "clics": 7,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-11-23",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 2875,
+   "impresiones": 1286,
+   "clics": 75,
+   "leads": 8
+  },
+  {
+   "fecha": "2026-11-24",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 961,
+   "impresiones": 326,
+   "clics": 7,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-24",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 2695,
+   "impresiones": 1059,
+   "clics": 47,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-25",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 621,
+   "impresiones": 213,
+   "clics": 2,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-11-25",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 2118,
+   "impresiones": 902,
+   "clics": 65,
+   "leads": 8
+  },
+  {
+   "fecha": "2026-11-28",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 2395,
+   "impresiones": 372,
+   "clics": 15,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-28",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 5738,
+   "impresiones": 1229,
+   "clics": 68,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-29",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 1230,
+   "impresiones": 307,
+   "clics": 8,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-11-29",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 4471,
+   "impresiones": 1258,
+   "clics": 67,
+   "leads": 5
+  },
+  {
+   "fecha": "2026-11-30",
+   "campana": "Nuevo director Departamentos",
+   "comuna": "Departamentos",
+   "gasto": 104,
+   "impresiones": 42,
+   "clics": 0,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-11-30",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 3656,
+   "impresiones": 1054,
+   "clics": 63,
+   "leads": 8
+  }
+ ]
 }

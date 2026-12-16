@@ -38,7 +38,7 @@ SIN_COMUNA = 'Otras / sin comuna'
 
 def comuna(txt):
     # "Las Condes / Modificado" → "Las Condes"; si no calza con una comuna conocida, no se inventa
-    base = re.split(r'\s*/\s*', (txt or '').strip())[0]
+    base = re.split(r'\s*/\s*|\s+-\s+', (txt or '').strip())[0]  # «La Dehesa - diciembre26» → La Dehesa
     return COMUNAS.get(key(base), SIN_COMUNA)
 
 def clasifica(campana):
@@ -469,6 +469,10 @@ def main():
     for c in por_codigo:
         c['canal'] = 'Formulario' if any(r['tipo'] == 'Formulario propiedades' for r in props if r['codigo'] == c['codigo'] and r['comuna'] == c['comuna']) else 'WhatsApp'
     por_codigo_canal = agrupa(props, lambda r: (r['codigo'], r['comuna'], r['tipo']), lambda k, rs: dict(codigo=k[0], comuna=k[1], canal='Formulario' if k[2] == 'Formulario propiedades' else 'WhatsApp'))
+    # 16-12-2026 pestaña «Captación ejecutivos»: búsqueda de directores por día y campaña (no es venta)
+    directores_diario = sorted([dict(fecha=r['fecha'], campana=r['campana'], comuna=clasifica(r['campana'])[0], gasto=round(r['gasto']),
+                                     impresiones=r.get('impresiones', 0), clics=r.get('clics', 0), leads=leads(r))
+                                for r in diario if clasifica(r['campana'])[1] == 'Captación nuevo director'], key=lambda x: (x['fecha'], x['campana']))
     sin_leads = [c for c in por_codigo if c['leads'] == 0 and c['gasto'] > 0 and c['codigo'] != 'sin código']
     out = dict(mes=MES, titulo=f'{MESES[m-1].capitalize()} {y}', desde=f'{MES}-01', hasta=hasta, dias=dias,
                generado=d.get('generado'), fuente='Meta Ads (cuenta act_2505215759834007), atribución por defecto',
@@ -477,7 +481,7 @@ def main():
                mes_anterior_mismos_dias=mismos, por_codigo_comparacion=cod_fuente,
                alertas=dict(codigos_sin_leads=len(sin_leads), gasto_sin_leads=round(sum(c['gasto'] for c in sin_leads)),
                             gasto_whatsapp=round(sum(r['gasto'] for r in props))),
-               por_campana=por_campana, por_comuna=por_comuna, directores_por_comuna=directores_por_comuna, por_codigo=por_codigo, por_codigo_canal=por_codigo_canal, canales=canales, serie_diaria=serie, serie_por_comuna=serie_por_comuna,
+               por_campana=por_campana, por_comuna=por_comuna, directores_por_comuna=directores_por_comuna, por_codigo=por_codigo, por_codigo_canal=por_codigo_canal, canales=canales, serie_diaria=serie, serie_por_comuna=serie_por_comuna, directores_diario=directores_diario,
                organico=organico() or org_previo() or dict(estado='pendiente', nota=f'Pendiente lista orgánica de {MESES[m-1]} (la manda CyM los lunes).'))
     os.makedirs(DATA, exist_ok=True)
     # 15-12-2026: conservar la comparación orgánica con los mismos días del mes anterior (cuadre con la PPT)

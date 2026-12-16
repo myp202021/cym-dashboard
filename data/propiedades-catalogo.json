@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-16",
  "codigos": {
   "2588": {
    "tipo": "Sin dato",
@@ -34,6 +34,14 @@
    "tipo": "Sin dato",
    "comuna": "Sin dato",
    "fuente": "sin fuente"
+  },
+  "4388": {
+   "tipo": "Casa",
+   "comuna": "Lo Barnechea",
+   "operacion": "Venta",
+   "precio": "UF 20.900,00",
+   "fuente": "ficha cympropiedades.cl",
+   "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=4388"
   },
   "4407": {
    "tipo": "Casa",
@@ -213,7 +221,7 @@
   "5219": {
    "tipo": "Casa",
    "comuna": "SCA",
-   "fuente": "campaña Meta \"Clientes potenciales - SCA / Modificado\""
+   "fuente": "campaña Meta \"Clientes potenciales - SCA\""
   },
   "5240": {
    "tipo": "Casa",
@@ -295,6 +303,11 @@
    "fuente": "ficha cympropiedades.cl",
    "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5352"
   },
+  "5356": {
+   "tipo": "Sin dato",
+   "comuna": "Sin dato",
+   "fuente": "sin fuente"
+  },
   "5361": {
    "tipo": "Casa",
    "comuna": "Las Condes",
@@ -345,7 +358,7 @@
   "5412": {
    "tipo": "Casa",
    "comuna": "SCA",
-   "fuente": "campaña Meta \"Clientes potenciales - SCA / Modificado\""
+   "fuente": "campaña Meta \"Clientes potenciales - SCA\""
   },
   "5431": {
    "tipo": "Casa",
@@ -612,7 +625,7 @@
   "5660": {
    "tipo": "Casa",
    "comuna": "La Dehesa",
-   "fuente": "campaña Meta \"Clientes potenciales - La Dehesa / Modificado\""
+   "fuente": "campaña Meta \"Clientes potenciales - La Dehesa\""
   },
   "5664": {
    "tipo": "Casa",
@@ -1259,6 +1272,14 @@
    "fuente": "ficha cympropiedades.cl",
    "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5979"
   },
+  "5980": {
+   "tipo": "Casa",
+   "comuna": "Las Condes",
+   "operacion": "Venta",
+   "precio": "UF 16.850,00",
+   "fuente": "ficha cympropiedades.cl",
+   "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=5980"
+  },
   "5982": {
    "tipo": "Casa",
    "comuna": "Vitacura",
@@ -1360,6 +1381,14 @@
    "fuente": "ficha cympropiedades.cl",
    "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6029"
   },
+  "6031": {
+   "tipo": "Casa",
+   "comuna": "Las Condes",
+   "operacion": "Venta",
+   "precio": "UF 15.800,00",
+   "fuente": "ficha cympropiedades.cl",
+   "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6031"
+  },
   "6032": {
    "tipo": "Casa",
    "comuna": "Vitacura",
@@ -1423,6 +1452,11 @@
    "precio": "UF 10.900,00",
    "fuente": "ficha cympropiedades.cl",
    "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6045"
+  },
+  "6046": {
+   "tipo": "Sin dato",
+   "comuna": "Sin dato",
+   "fuente": "sin fuente"
   },
   "6049": {
    "tipo": "Casa",
@@ -1640,6 +1674,14 @@
    "fuente": "ficha cympropiedades.cl",
    "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6105"
   },
+  "6107": {
+   "tipo": "Depto",
+   "comuna": "Las Condes",
+   "operacion": "Venta",
+   "precio": "UF 10.500,00",
+   "fuente": "ficha cympropiedades.cl",
+   "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6107"
+  },
   "6109": {
    "tipo": "Casa",
    "comuna": "Las Condes",
@@ -1753,6 +1795,14 @@
    "precio": "UF 14.500,00",
    "fuente": "ficha cympropiedades.cl",
    "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6149"
+  },
+  "6151": {
+   "tipo": "Casa",
+   "comuna": "Las Condes",
+   "operacion": "Venta",
+   "precio": "UF 14.500,00",
+   "fuente": "ficha cympropiedades.cl",
+   "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6151"
   },
   "6153": {
    "tipo": "Depto",
@@ -1874,6 +1924,22 @@
    "fuente": "ficha cympropiedades.cl",
    "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6207"
   },
+  "6216": {
+   "tipo": "Casa",
+   "comuna": "Las Condes",
+   "operacion": "Venta",
+   "precio": "UF 27.500,00",
+   "fuente": "ficha cympropiedades.cl",
+   "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6216"
+  },
+  "6217": {
+   "tipo": "Casa",
+   "comuna": "Lo Barnechea",
+   "operacion": "Venta",
+   "precio": "UF 24.700,00",
+   "fuente": "ficha cympropiedades.cl",
+   "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6217"
+  },
   "6220": {
    "tipo": "Casa",
    "comuna": "Las Condes",
@@ -1913,6 +1979,14 @@
    "precio": "UF 15.990,00",
    "fuente": "ficha cympropiedades.cl",
    "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6234"
+  },
+  "6235": {
+   "tipo": "Casa",
+   "comuna": "Lo Barnechea",
+   "operacion": "Venta",
+   "precio": "UF 25.900,00",
+   "fuente": "ficha cympropiedades.cl",
+   "url": "https://www.cympropiedades.cl/property.asp?Origen=CODIGO&idpro=6235"
   },
   "6515": {
    "tipo": "Sin dato",

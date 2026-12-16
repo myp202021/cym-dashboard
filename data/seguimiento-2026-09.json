@@ -4284,5 +4284,358 @@
   ],
   "celulares_revisar": 11,
   "diferencias": []
- }
+ },
+ "directores_diario": [
+  {
+   "fecha": "2026-09-01",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3548,
+   "impresiones": 1866,
+   "clics": 65,
+   "leads": 4
+  },
+  {
+   "fecha": "2026-09-02",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3209,
+   "impresiones": 1727,
+   "clics": 64,
+   "leads": 3
+  },
+  {
+   "fecha": "2026-09-03",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3092,
+   "impresiones": 1394,
+   "clics": 48,
+   "leads": 4
+  },
+  {
+   "fecha": "2026-09-04",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 2731,
+   "impresiones": 1173,
+   "clics": 40,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-09-05",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3402,
+   "impresiones": 1132,
+   "clics": 40,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-09-06",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3333,
+   "impresiones": 1363,
+   "clics": 43,
+   "leads": 3
+  },
+  {
+   "fecha": "2026-09-07",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3452,
+   "impresiones": 1416,
+   "clics": 55,
+   "leads": 5
+  },
+  {
+   "fecha": "2026-09-07",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 7958,
+   "impresiones": 2423,
+   "clics": 129,
+   "leads": 8
+  },
+  {
+   "fecha": "2026-09-08",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3211,
+   "impresiones": 1346,
+   "clics": 31,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-09-08",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 12118,
+   "impresiones": 4711,
+   "clics": 245,
+   "leads": 5
+  },
+  {
+   "fecha": "2026-09-09",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3035,
+   "impresiones": 1247,
+   "clics": 24,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-09-09",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 11845,
+   "impresiones": 4454,
+   "clics": 223,
+   "leads": 7
+  },
+  {
+   "fecha": "2026-09-10",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3106,
+   "impresiones": 1277,
+   "clics": 31,
+   "leads": 3
+  },
+  {
+   "fecha": "2026-09-10",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 11141,
+   "impresiones": 4029,
+   "clics": 178,
+   "leads": 5
+  },
+  {
+   "fecha": "2026-09-11",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 2926,
+   "impresiones": 1331,
+   "clics": 41,
+   "leads": 2
+  },
+  {
+   "fecha": "2026-09-11",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 12029,
+   "impresiones": 3534,
+   "clics": 168,
+   "leads": 2
+  },
+  {
+   "fecha": "2026-09-12",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 1234,
+   "impresiones": 633,
+   "clics": 13,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-09-12",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 5856,
+   "impresiones": 1587,
+   "clics": 68,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-09-14",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 4196,
+   "impresiones": 1651,
+   "clics": 74,
+   "leads": 6
+  },
+  {
+   "fecha": "2026-09-15",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 4831,
+   "impresiones": 2586,
+   "clics": 176,
+   "leads": 10
+  },
+  {
+   "fecha": "2026-09-16",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 3987,
+   "impresiones": 2383,
+   "clics": 145,
+   "leads": 7
+  },
+  {
+   "fecha": "2026-09-17",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 2876,
+   "impresiones": 1719,
+   "clics": 78,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-09-18",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 3392,
+   "impresiones": 2072,
+   "clics": 98,
+   "leads": 6
+  },
+  {
+   "fecha": "2026-09-19",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 3815,
+   "impresiones": 2296,
+   "clics": 76,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-09-20",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 3651,
+   "impresiones": 2141,
+   "clics": 67,
+   "leads": 2
+  },
+  {
+   "fecha": "2026-09-21",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 3908,
+   "impresiones": 2195,
+   "clics": 88,
+   "leads": 5
+  },
+  {
+   "fecha": "2026-09-22",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 4340,
+   "impresiones": 1665,
+   "clics": 89,
+   "leads": 2
+  },
+  {
+   "fecha": "2026-09-23",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 3396,
+   "impresiones": 1364,
+   "clics": 58,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-09-24",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 3236,
+   "impresiones": 1237,
+   "clics": 60,
+   "leads": 2
+  },
+  {
+   "fecha": "2026-09-25",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 3630,
+   "impresiones": 1189,
+   "clics": 35,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-09-26",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 3957,
+   "impresiones": 952,
+   "clics": 19,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-09-27",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 3958,
+   "impresiones": 1170,
+   "clics": 43,
+   "leads": 2
+  },
+  {
+   "fecha": "2026-09-28",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 4061,
+   "impresiones": 1516,
+   "clics": 58,
+   "leads": 3
+  },
+  {
+   "fecha": "2026-09-29",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 1367,
+   "impresiones": 390,
+   "clics": 5,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-09-29",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 3162,
+   "impresiones": 1254,
+   "clics": 46,
+   "leads": 2
+  },
+  {
+   "fecha": "2026-09-29",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 1295,
+   "impresiones": 268,
+   "clics": 11,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-09-30",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3277,
+   "impresiones": 860,
+   "clics": 17,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-09-30",
+   "campana": "Nuevo director La Reina",
+   "comuna": "La Reina",
+   "gasto": 416,
+   "impresiones": 167,
+   "clics": 7,
+   "leads": 1
+  },
+  {
+   "fecha": "2026-09-30",
+   "campana": "Nuevo director Vitacura",
+   "comuna": "Vitacura",
+   "gasto": 3753,
+   "impresiones": 816,
+   "clics": 28,
+   "leads": 1
+  }
+ ]
 }

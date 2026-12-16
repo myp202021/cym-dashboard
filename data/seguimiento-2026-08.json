@@ -4286,5 +4286,259 @@
  "organico": {
   "estado": "pendiente",
   "nota": "Pendiente lista orgánica de agosto (la manda CyM los lunes)."
- }
+ },
+ "directores_diario": [
+  {
+   "fecha": "2026-08-05",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 866,
+   "impresiones": 2674,
+   "clics": 2,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-06",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 2088,
+   "impresiones": 6430,
+   "clics": 5,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-07",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 1762,
+   "impresiones": 5453,
+   "clics": 5,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-08",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 1969,
+   "impresiones": 5896,
+   "clics": 10,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-09",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 1905,
+   "impresiones": 5520,
+   "clics": 8,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-10",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 2082,
+   "impresiones": 6480,
+   "clics": 8,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-11",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 1699,
+   "impresiones": 5283,
+   "clics": 5,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-12",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 1748,
+   "impresiones": 5075,
+   "clics": 6,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-13",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 2119,
+   "impresiones": 6401,
+   "clics": 10,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-14",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 1755,
+   "impresiones": 5375,
+   "clics": 1,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-15",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 1890,
+   "impresiones": 5379,
+   "clics": 8,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-16",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 2081,
+   "impresiones": 5872,
+   "clics": 8,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-17",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 2039,
+   "impresiones": 6222,
+   "clics": 5,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-18",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 1820,
+   "impresiones": 5441,
+   "clics": 8,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-19",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 1846,
+   "impresiones": 5276,
+   "clics": 7,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-20",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 1980,
+   "impresiones": 5570,
+   "clics": 7,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-21",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 1863,
+   "impresiones": 5285,
+   "clics": 4,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-22",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 1976,
+   "impresiones": 5257,
+   "clics": 6,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-23",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 2107,
+   "impresiones": 5586,
+   "clics": 8,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-24",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 2053,
+   "impresiones": 5927,
+   "clics": 4,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-25",
+   "campana": "ANUNCIO DIRECTOR/A LA DEHESA",
+   "comuna": "La Dehesa",
+   "gasto": 672,
+   "impresiones": 1968,
+   "clics": 1,
+   "leads": 0
+  },
+  {
+   "fecha": "2026-08-25",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3405,
+   "impresiones": 758,
+   "clics": 35,
+   "leads": 2
+  },
+  {
+   "fecha": "2026-08-26",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 4299,
+   "impresiones": 1639,
+   "clics": 139,
+   "leads": 7
+  },
+  {
+   "fecha": "2026-08-27",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3471,
+   "impresiones": 1752,
+   "clics": 102,
+   "leads": 4
+  },
+  {
+   "fecha": "2026-08-28",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 2804,
+   "impresiones": 1515,
+   "clics": 61,
+   "leads": 3
+  },
+  {
+   "fecha": "2026-08-29",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3468,
+   "impresiones": 1770,
+   "clics": 81,
+   "leads": 4
+  },
+  {
+   "fecha": "2026-08-30",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3810,
+   "impresiones": 1887,
+   "clics": 82,
+   "leads": 8
+  },
+  {
+   "fecha": "2026-08-31",
+   "campana": "Nuevo director La Dehesa",
+   "comuna": "La Dehesa",
+   "gasto": 3457,
+   "impresiones": 1745,
+   "clics": 55,
+   "leads": 3
+  }
+ ]
 }
