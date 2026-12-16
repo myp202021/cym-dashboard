@@ -32,7 +32,7 @@ async function leer(f) {
 
 export default async function handler(req, res) {
   if (!process.env.META_TOKEN_MYP) return res.status(500).json({ error: 'Falta META_TOKEN_MYP' });
-  const conDatos = autenticado(req);
+  const conDatos = true; // Christopher 16-12-2026: datos completos sin clave
   try {
     if (!cache || Date.now() - cache.t > 5 * 60 * 1000) cache = { t: Date.now(), L: (await Promise.all(FORMULARIOS.map(leer))).flat() };
     const leads = cache.L.map(l => {

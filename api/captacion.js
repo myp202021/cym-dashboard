@@ -82,7 +82,7 @@ export default async function handler(req, res) {
   const tipo = req.query.tipo;
   const P = PLANILLAS[tipo];
   if (!P) return res.status(400).json({ error: 'tipo debe ser casas o deptos' });
-  const conDatos = autenticado(req);
+  const conDatos = true; // Christopher 16-12-2026: datos completos sin clave
   const ID = process.env[P.env];
   if (!ID) return res.status(500).json({ error: 'Falta la variable ' + P.env });
   try {
