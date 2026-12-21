@@ -484,6 +484,21 @@ def main():
                por_campana=por_campana, por_comuna=por_comuna, directores_por_comuna=directores_por_comuna, por_codigo=por_codigo, por_codigo_canal=por_codigo_canal, canales=canales, serie_diaria=serie, serie_por_comuna=serie_por_comuna, directores_diario=directores_diario,
                organico=organico() or org_previo() or dict(estado='pendiente', nota=f'Pendiente lista orgánica de {MESES[m-1]} (la manda CyM los lunes).'))
     os.makedirs(DATA, exist_ok=True)
+    # 21-12-2026: orgánico «mismos días del mes anterior» calculado del detalle (raw, solo en el Mac): 1 al último día con
+    # contactos en la lista del mes, contra los contactos con fecha 1 a ese día del mes anterior. Si no hay detalle (nube), se conserva.
+    try:
+        o_ = out.get('organico')
+        y_, m_ = map(int, MES.split('-')); pm_ = f'{y_ if m_ > 1 else y_ - 1}-{(m_ - 2) % 12 + 1:02d}'
+        dp_, dc_ = os.path.join(RAW, f'organico-detalle-{pm_}.json'), os.path.join(RAW, f'organico-detalle-{MES}.json')
+        if isinstance(o_, dict) and o_.get('estado') == 'cargado' and not out.get('completo') and os.path.exists(dp_) and os.path.exists(dc_):
+            fc_ = [f['fecha'] for f in json.load(open(dc_, encoding='utf-8'))['filas'] if (f.get('fecha') or '').startswith(MES)]
+            if fc_:
+                N_ = int(max(fc_)[8:10]); fp_ = json.load(open(dp_, encoding='utf-8'))['filas']
+                s_ = [f for f in fp_ if (f.get('fecha') or '')[:7] == pm_ and int(f['fecha'][8:10]) <= N_]
+                if len(s_) and all(f.get('fecha') for f in fp_):
+                    o_['mes_anterior_mismos_dias'] = dict(dias=N_, total=len(s_), con_contacto=sum(f['estado'] == 'Con contacto' for f in s_),
+                                                          fuente=f'lista orgánica de {MESES[(m_ - 2) % 12]}, contactos con fecha 1 al {N_}-{(m_ - 2) % 12 + 1}')
+    except Exception as e: print('  aviso: no se pudo calcular orgánico mismos días:', e)
     # 15-12-2026: conservar la comparación orgánica con los mismos días del mes anterior (cuadre con la PPT)
     try:
         _pp = os.path.join(DATA, f'seguimiento-{MES}.json')

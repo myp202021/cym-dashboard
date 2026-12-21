@@ -10,10 +10,14 @@ Formato compacto (lo arma el JS del subagente):
    "a":[[campana_i,conjunto_i,anuncio_i,gasto,impresiones,alcance,clics,conv_wa,leads_form],...],   # nivel anuncio, mes m
    "x":[[campana_i,dia,gasto,impresiones,alcance,clics,conv_wa,leads_form],...],                       # nivel campaña por día
    "p":[...mismo formato que "a", mes anterior completo...]   (opcional; si falta se conserva el del raw existente)
+   "cc":[[campana_i,gasto],...]   (opcional, 21-12-2026) gasto por campaña tal como lo muestra el Ads Manager
    "c":{"a":n_filas_a,"x":n_filas_x,"gasto":..,"wa":..,"form":..}}                                  # control calculado en la página
 
 Valida: filas y totales = control; total por anuncio = total por día (gasto ±1 peso por fila, WA y formularios exactos).
 Si algo no cuadra, sale con error y NO escribe nada.
+Con "cc": Meta entrega el gasto por anuncio ya redondeado a pesos, así que la suma por anuncio puede quedar unos pesos
+bajo el gasto de la campaña (21-12-2026: $21 en la cuenta). La diferencia de cada campaña se asigna a su anuncio de mayor
+gasto, para que campaña, comuna y total queden iguales al Ads Manager. Diferencia mayor a 1 peso por anuncio = error.
 
 Uso: python3 scripts/seguimiento/meta-chrome.py <archivo-compacto.json> [<archivo-compacto-mes-anterior.json>]
 """
@@ -60,6 +64,17 @@ def main():
         ta, td = tot(ads), tot(dia)
         if abs(ta['gasto'] - td['gasto']) > max(len(ads), len(dia)): errores.append(f"gasto anuncio {ta['gasto']} vs día {td['gasto']}")
         if ta['wa'] != td['wa'] or ta['form'] != td['form']: errores.append(f'leads anuncio {ta} vs día {td}')
+    ajustes = []
+    if d.get('cc'):
+        N = d['N']
+        for ci, g in d['cc']:
+            fil = [f for f in ads if f['campana'] == N[ci]]
+            res = g - sum(f['gasto'] for f in fil)
+            if res == 0: continue
+            if not fil or abs(res) > len(fil): errores.append(f'campaña {N[ci]}: gasto {g} y sus anuncios suman {g - res}'); continue
+            max(fil, key=lambda f: f['gasto'])['gasto'] += res; ajustes.append(f'{N[ci]} {res:+d}')
+        sin_cc = {f['campana'] for f in ads} - {N[ci] for ci, _ in d['cc']}
+        if sin_cc: errores.append('campañas sin total en "cc": ' + ', '.join(sorted(sin_cc)))
     if len(sys.argv) > 2:
         dp, prev, _, _ = cargar(sys.argv[2])
         cp = dp.get('c') or {}
@@ -81,6 +96,7 @@ def main():
            f'anuncios_{ABR[pm-1]}': prev if prev is not None else viejo.get(f'anuncios_{ABR[pm-1]}', [])}
     json.dump(out, open(p, 'w', encoding='utf-8'), ensure_ascii=False)
     t = tot(ads)
+    if ajustes: print('  redondeo de Meta asignado al anuncio de mayor gasto: ' + '; '.join(ajustes))
     print(f"{d['m']}: {len(ads)} anuncios, {len(dia)} filas diarias, gasto ${t['gasto']:,}, WA {t['wa']}, formularios {t['form']} → {p}")
 
 
