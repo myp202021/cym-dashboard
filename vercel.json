@@ -11,6 +11,10 @@
     {
       "source": "/mensajes",
       "destination": "/mensajes.html"
+    },
+    {
+      "source": "/palabras-clave",
+      "destination": "/palabras-clave.html"
     }
   ],
   "functions": {

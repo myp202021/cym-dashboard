@@ -1,135 +1,160 @@
 {
  "actualizado": "2026-12-22",
  "titulo": "SEO y GEO · lo que buscan y preguntan quienes venden y compran",
- "fuente_palabras": "Plan SEO de CyM y plan Google Ads de CyM cruzado con el Planificador de palabras clave de Google (Chile, 1-9 a 30-11-2026). Búsquedas al mes en tramos, como los entrega el Planificador; no se suman. «Sin data» = menos de 10 al mes; «no medida» = no está en el plan de Google Ads. Sin arriendo: CyM no lo trabaja.",
+ "fuente_palabras": "Las 25 principales de las 120 palabras del plan de Google Ads de CyM (v3, 11-12-2026), agrupadas por campaña. Búsquedas promedio al mes en Google, Chile, dic 2025 a nov 2026, según el Planificador de palabras clave de Google Ads (consultado el 22-12-2026). «Sin datos» = Google no entrega cifra. Sin arriendo: CyM no lo trabaja.",
  "fuente_preguntas": "Set medido el 14-12-2026 (ChatGPT, chat nuevo por pregunta, sin historial) + preguntas nuevas que se suman a la medición de enero. «#n» = lugar de CyM en la lista que da ChatGPT; «no» = ChatGPT no nombra a CyM; «nueva» / «por medir» = se mide desde enero.",
- "resumen": "El volumen de Google está en compradores («casas en venta [comuna]») y en la marca; las palabras de dueños (vender, tasar) casi no tienen búsquedas en Google, así que la captación de dueños se apoya en Meta y en las respuestas de las IA. Las palabras de mercado y precios no traen volumen en Google, pero son las que las IA citan como fuente.",
+ "resumen": "El volumen de Google está en compradores («casas en venta» y «departamentos en venta» por comuna) y en la marca; las palabras de dueños (vender, tasar) no tienen búsquedas medibles en Google, así que la captación de dueños se apoya en Meta y en las respuestas de las IA.",
  "sitio": "https://www.cympropiedadeschile.cl",
  "palabras": [
   {
-   "intencion": "Compra · casas por comuna",
-   "palabra": "casas en venta vitacura",
-   "busquedas": "1.000–10.000"
-  },
-  {
-   "intencion": "Compra · casas por comuna",
+   "intencion": "Compradores casas",
    "palabra": "casas en venta las condes",
-   "busquedas": "1.000–10.000"
+   "busquedas": "2.400",
+   "busquedas_rm": "1.900"
   },
   {
-   "intencion": "Compra · casas por comuna",
+   "intencion": "Compradores casas",
    "palabra": "casas en venta la reina",
-   "busquedas": "1.000–10.000"
+   "busquedas": "1.900",
+   "busquedas_rm": "1.900"
   },
   {
-   "intencion": "Compra · casas por comuna",
-   "palabra": "casas en venta la dehesa",
-   "busquedas": "100–1.000"
+   "intencion": "Compradores casas",
+   "palabra": "casas en venta vitacura",
+   "busquedas": "1.000",
+   "busquedas_rm": "880"
   },
   {
-   "intencion": "Compra · casas por comuna",
+   "intencion": "Compradores casas",
    "palabra": "casas en venta lo barnechea",
-   "busquedas": "100–1.000"
+   "busquedas": "720",
+   "busquedas_rm": "720"
   },
   {
-   "intencion": "Compra · casas por comuna",
+   "intencion": "Compradores casas",
    "palabra": "casas en venta san carlos de apoquindo",
-   "busquedas": "100–1.000"
+   "busquedas": "390",
+   "busquedas_rm": "390"
   },
   {
-   "intencion": "Compra · casas por comuna",
+   "intencion": "Compradores casas",
+   "palabra": "casas en venta la dehesa",
+   "busquedas": "320",
+   "busquedas_rm": "260"
+  },
+  {
+   "intencion": "Compradores casas",
+   "palabra": "comprar casa las condes",
+   "busquedas": "70",
+   "busquedas_rm": "50"
+  },
+  {
+   "intencion": "Compradores casas",
    "palabra": "comprar casa vitacura",
-   "busquedas": "10–100"
+   "busquedas": "20",
+   "busquedas_rm": "20"
   },
   {
-   "intencion": "Compra · casas por comuna",
+   "intencion": "Compradores casas",
    "palabra": "comprar casa la dehesa",
-   "busquedas": "10–100"
+   "busquedas": "10",
+   "busquedas_rm": "10"
   },
   {
-   "intencion": "Compra · casas por comuna",
-   "palabra": "casas en venta sector oriente",
-   "busquedas": "no medida"
-  },
-  {
-   "intencion": "Compra · departamentos",
-   "palabra": "departamentos en venta vitacura",
-   "busquedas": "100–1.000"
-  },
-  {
-   "intencion": "Compra · departamentos",
+   "intencion": "Compradores departamentos",
    "palabra": "departamentos en venta las condes",
-   "busquedas": "100–1.000"
+   "busquedas": "880",
+   "busquedas_rm": "720"
   },
   {
-   "intencion": "Compra · departamentos",
+   "intencion": "Compradores departamentos",
+   "palabra": "departamentos en venta vitacura",
+   "busquedas": "590",
+   "busquedas_rm": "480"
+  },
+  {
+   "intencion": "Compradores departamentos",
    "palabra": "departamentos en venta la dehesa",
-   "busquedas": "100–1.000"
+   "busquedas": "110",
+   "busquedas_rm": "110"
   },
   {
-   "intencion": "Venta · captar dueños",
+   "intencion": "Captación casas (vender y tasar)",
    "palabra": "vender casa vitacura",
-   "busquedas": "sin data (<10)"
+   "busquedas": "sin datos",
+   "busquedas_rm": "sin datos"
   },
   {
-   "intencion": "Venta · captar dueños",
+   "intencion": "Captación casas (vender y tasar)",
    "palabra": "vender casa las condes",
-   "busquedas": "sin data (<10)"
+   "busquedas": "sin datos",
+   "busquedas_rm": "sin datos"
   },
   {
-   "intencion": "Venta · captar dueños",
+   "intencion": "Captación casas (vender y tasar)",
    "palabra": "vender casa lo barnechea",
-   "busquedas": "sin data (<10)"
+   "busquedas": "sin datos",
+   "busquedas_rm": "sin datos"
   },
   {
-   "intencion": "Venta · captar dueños",
+   "intencion": "Captación casas (vender y tasar)",
    "palabra": "vender propiedad vitacura",
-   "busquedas": "sin data (<10)"
+   "busquedas": "sin datos",
+   "busquedas_rm": "sin datos"
   },
   {
-   "intencion": "Venta · captar dueños",
-   "palabra": "corredora de propiedades lo barnechea",
-   "busquedas": "no medida"
+   "intencion": "Captación casas (vender y tasar)",
+   "palabra": "corredora para vender casa la dehesa",
+   "busquedas": "sin datos",
+   "busquedas_rm": "sin datos"
   },
   {
-   "intencion": "Tasación",
-   "palabra": "tasación casa vitacura",
-   "busquedas": "sin data (<10)"
+   "intencion": "Captación casas (vender y tasar)",
+   "palabra": "tasacion casa vitacura",
+   "busquedas": "sin datos",
+   "busquedas_rm": "sin datos"
   },
   {
-   "intencion": "Tasación",
-   "palabra": "tasación propiedad lo barnechea",
-   "busquedas": "no medida"
+   "intencion": "Captación casas (vender y tasar)",
+   "palabra": "tasacion casa lo barnechea",
+   "busquedas": "sin datos",
+   "busquedas_rm": "sin datos"
   },
   {
-   "intencion": "Tasación",
-   "palabra": "cuánto vale mi casa",
-   "busquedas": "no medida"
+   "intencion": "Captación casas (vender y tasar)",
+   "palabra": "cuanto vale mi casa vitacura",
+   "busquedas": "sin datos",
+   "busquedas_rm": "sin datos"
   },
   {
-   "intencion": "Mercado y precios (fuente para las IA)",
-   "palabra": "precios propiedades sector oriente",
-   "busquedas": "no medida"
+   "intencion": "Captación departamentos",
+   "palabra": "vender departamento vitacura",
+   "busquedas": "sin datos",
+   "busquedas_rm": "sin datos"
   },
   {
-   "intencion": "Mercado y precios (fuente para las IA)",
-   "palabra": "precios propiedades vitacura",
-   "busquedas": "no medida"
+   "intencion": "Captación departamentos",
+   "palabra": "vender departamento las condes",
+   "busquedas": "sin datos",
+   "busquedas_rm": "sin datos"
   },
   {
-   "intencion": "Mercado y precios (fuente para las IA)",
-   "palabra": "plusvalía lo barnechea",
-   "busquedas": "no medida"
+   "intencion": "Captación departamentos",
+   "palabra": "vender departamento la dehesa",
+   "busquedas": "sin datos",
+   "busquedas_rm": "sin datos"
   },
   {
-   "intencion": "Marca",
+   "intencion": "Marca CyM",
    "palabra": "cym propiedades",
-   "busquedas": "100–1.000"
+   "busquedas": "720",
+   "busquedas_rm": "590"
   },
   {
-   "intencion": "Marca",
+   "intencion": "Marca CyM",
    "palabra": "cympropiedades",
-   "busquedas": "10–100"
+   "busquedas": "10",
+   "busquedas_rm": "10"
   }
  ],
  "preguntas_venta": [
@@ -245,5 +270,6 @@
    "pagina": "falta página (guía nueva)",
    "nueva": true
   }
- ]
+ ],
+ "tabla_completa": "/palabras-clave"
 }
