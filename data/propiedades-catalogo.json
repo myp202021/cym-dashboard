@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "codigos": {
   "2588": {
    "tipo": "Sin dato",
@@ -371,7 +371,7 @@
   "5412": {
    "tipo": "Casa",
    "comuna": "SCA",
-   "fuente": "campaña Meta \"WhatsApp - SCA\""
+   "fuente": "campaña Meta \"Clientes potenciales - SCA\""
   },
   "5431": {
    "tipo": "Casa",
@@ -497,7 +497,7 @@
   "5562": {
    "tipo": "Casa",
    "comuna": "Las Condes",
-   "fuente": "campaña Meta \"Clientes potenciales - Las Condes\""
+   "fuente": "campaña Meta \"Clientes potenciales - Las Condes / Modificado\""
   },
   "5580": {
    "tipo": "Depto",
@@ -638,7 +638,7 @@
   "5660": {
    "tipo": "Casa",
    "comuna": "La Dehesa",
-   "fuente": "campaña Meta \"Clientes potenciales - La Dehesa\""
+   "fuente": "campaña Meta \"Clientes potenciales - La Dehesa / Modificado\""
   },
   "5664": {
    "tipo": "Casa",

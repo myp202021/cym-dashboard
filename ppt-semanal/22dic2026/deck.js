@@ -1,0 +1,23 @@
+const P=require("/Users/chmuller5gmail.com/landing-mp-myp/node_modules/pptxgenjs");const p=new P();p.layout="LAYOUT_WIDE";p.title="CyM · Diciembre: cómo vamos (22-12-2026)";p.author="M&P";
+const W=process.argv[2];
+const T="image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==";
+const fs=require("fs");const D=JSON.parse(fs.readFileSync(__dirname+"/../../data/seguimiento-2026-12.json","utf8")),M=D.mes_anterior_mismos_dias,O=D.organico,KW=JSON.parse(fs.readFileSync(__dirname+"/../../data/plan-google-ia.json","utf8")).palabras_clave_google;
+const mon=n=>"$"+Math.round(n).toLocaleString("es-CL"),cm=n=>D.por_comuna.find(c=>c.comuna===n),cmp=n=>M.por_comuna.find(c=>c.comuna===n);
+const up=Math.round((D.kpi.leads/M.kpi.leads-1)*100);
+const notes=[
+"Abrir: venimos a mostrar cómo va diciembre en avisos, orgánico, Google e IA. Avisos y orgánico del 1 al 21 de diciembre, siempre contra los mismos días de noviembre.",
+`Las 4 cifras grandes. Avisos: ${D.kpi.leads} contactos, ${up} % más que el 1 al 21 de noviembre (${M.kpi.leads}), y cada uno cuesta ${mon(D.kpi.cpl)} (antes ${mon(M.kpi.cpl)}): más contactos al mismo costo. Orgánico: ${O.total} contactos, menos que los ${O.mes_anterior_mismos_dias.total} de noviembre, pero el ${O.pct_contacto} % dejó su teléfono (antes 49 %). Siguiente paso: volver a subir el volumen orgánico.`,
+`Recorrer las barras de arriba hacia abajo. Suben cinco de seis comunas; La Dehesa pasa de ${cmp("La Dehesa").leads} a ${cm("La Dehesa").leads} y La Reina de ${cmp("La Reina").leads} a ${cm("La Reina").leads}. Vitacura y Departamentos bajan su costo. San Carlos es la que queda por recuperar (${cmp("SCA").leads} a ${cm("SCA").leads}): siguiente paso, revisar sus avisos y propiedades.`,
+`Qué hay detrás: las campañas estables siguen aprendiendo; el piloto de captación de dueños partió el 16-12 con presupuesto bajo y está en aprendizaje (decidir si se le sube el presupuesto); la búsqueda de directores va aparte, con ${D.kpi.directores.leads} postulantes. Inversión total en Meta del 1 al 21-12: ${mon(D.kpi.gasto_total)}.`,
+`Orgánico: el protocolo sigue (3 revisiones al día, insistencia y derivación al director). Llegan menos mensajes que en noviembre, pero más personas dejan su teléfono (${O.pct_contacto} %) y ${O.recontactados.si} se recuperaron insistiendo. Siguiente paso: reforzar en redes las propiedades más consultadas.`,
+"Plan de 90 días de Ale: lo nuestro está casi todo hecho. Corre el tiempo de Google (3 a 6 meses para posicionar un sitio nuevo) y faltan decisiones de CyM.",
+"SEO: el sitio está listo técnicamente y en contenido; falta autoridad, que llega con tiempo, reseñas, menciones y Google Ads. Search Console: 804 de 864 páginas en Google al 14-12. Ofinet aplicó el 21-12 los ajustes pedidos en cympropiedades.cl.",
+"IA: mostrar las respuestas. ChatGPT pone a CyM primero al pedir corredoras para vender una casa en el sector oriente. Gemini ya cita el sitio como fuente. Próxima medición mensual: enero.",
+"Plan Google Ads: titulares. 5 campañas para los 17 segmentos, más de la mitad en captar propietarios, todo llega al sitio nuevo. Con $750.000: 15 a 35 formularios al mes.",
+"Palabras clave de Google (Planificador, Chile, 1-sep a 30-nov): 120 palabras en las 5 campañas, 34 con data y 86 sin data (menos de 10 búsquedas al mes; no significa que nadie busque). Los volúmenes son tramos, no cifras exactas: casas en venta en Vitacura, Las Condes y La Reina están en 1.000 a 10.000 al mes; departamentos en venta y «cym propiedades», en 100 a 1.000. Las 63 palabras de captación no tienen data: la captación de dueños se apoya en Meta y en Google pesan compradores y marca. Siguiente paso: revisar con CyM el reparto del presupuesto.",
+"Recomendación: partir apenas esté el OK, bajar a la mitad entre el 24-12 y el 1-1 sin apagar, y llegar a enero con la campaña aprendida. Para encender: OK y acceso a la cuenta.",
+"Próximas tres semanas: esta semana, indexación, decisión del piloto y Google Ads si está el OK; hasta el 31-12, cierre del piloto, migración con Ofinet y Bing Places; enero a plena marcha.",
+"Cerrar mostrando el panel en vivo: todo lo de esta presentación se actualiza ahí."];
+for(let i=1;i<=13;i++){const s=p.addSlide();s.addImage({path:`${W}/s${String(i).padStart(2,"0")}.png`,x:0,y:0,w:13.333,h:7.5});s.addNotes(notes[i-1]);
+ if(i===13){[[0.67,"https://cym-dashboard-liart.vercel.app/seguimiento"],[4.75,"https://www.mulleryperez.cl/cym"],[8.83,"https://docs.google.com/presentation/d/1Sgi43G8r92UYV34FzYbLGOrJ8oERbtlDmZDwOx3ThuE/edit"]].forEach(([x,u])=>s.addImage({data:T,x,y:2.6,w:3.85,h:2.75,hyperlink:{url:u}}))}}
+p.writeFile({fileName:process.argv[3]}).then(f=>console.log(f));

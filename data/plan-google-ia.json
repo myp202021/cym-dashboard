@@ -873,7 +873,7 @@
   },
   {
    "punto": "Google Ads",
-   "avance": "Plan v3 enviado el 11-12: 5 campañas, 17 segmentos, desde $750.000 al mes; páginas de destino listas",
+   "avance": "Plan v3 enviado el 11-12: 5 campañas, 17 segmentos, desde $750.000 al mes; páginas de destino listas. 22-12: 120 palabras clave cruzadas con el Planificador (34 con data, 86 sin data); el volumen está en compradores y marca, no en captación",
    "falta": "OK del presupuesto y los textos, y acceso a la cuenta",
    "depende": "Ale y Javier"
   },
@@ -895,5 +895,1058 @@
    "falta": "Acceso a LinkedIn, TikTok, bio de Instagram",
    "depende": "Ale y ejecutivas"
   }
- ]
+ ],
+ "palabras_clave_google": {
+  "titulo": "Palabras clave de Google · plan Google Ads cruzado con el Planificador",
+  "fuente": "CyM_Keywords_Cruce_Planificador.xlsx (enviado por Camila el 22-12-2026): plan de Google Ads de CyM cruzado con el Planificador de palabras clave de Google, Chile, 1-sep a 30-nov-2026",
+  "nota_tramos": "El Planificador, sin pauta activa, entrega tramos y no cifras exactas: 10–100, 100–1.000 y 1.000–10.000 búsquedas al mes. Por eso no se suman: se muestran por tramo.",
+  "nota_sin_data": "«Sin data» = menos de 10 búsquedas al mes en Google. No significa que nadie busque: es muy baja frecuencia, y estas palabras se mantienen porque se activan junto a las de más volumen.",
+  "hallazgo": "Las campañas de captación (vender o tasar casa o departamento en cada comuna) tienen muy poco volumen en Google: ninguna de sus 63 palabras tiene data. La captación de dueños se apoya en Meta; en Google pesan los compradores y la marca.",
+  "totales": {
+   "keywords": 120,
+   "con_data": 34,
+   "sin_data": 86,
+   "campanas": 5
+  },
+  "destacadas": [
+   {
+    "keyword": "casas en venta vitacura",
+    "tramo": "1.000–10.000"
+   },
+   {
+    "keyword": "casas en venta las condes",
+    "tramo": "1.000–10.000"
+   },
+   {
+    "keyword": "casas en venta la reina",
+    "tramo": "1.000–10.000"
+   },
+   {
+    "keyword": "departamentos en venta (Vitacura, Las Condes, La Dehesa, Lo Barnechea)",
+    "tramo": "100–1.000"
+   },
+   {
+    "keyword": "cym propiedades",
+    "tramo": "100–1.000"
+   }
+  ],
+  "campanas": [
+   {
+    "campana": "01 · Captación casas",
+    "keywords": 41,
+    "con_data": 0,
+    "sin_data": 41,
+    "tramos": {
+     "1.000–10.000": 0,
+     "100–1.000": 0,
+     "10–100": 0
+    },
+    "grupos": [
+     {
+      "grupo": "Vender · Vitacura",
+      "keywords": [
+       {
+        "keyword": "vender casa vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "vender propiedad vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "quiero vender mi casa vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "corredora para vender casa vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Tasación · Vitacura",
+      "keywords": [
+       {
+        "keyword": "tasacion casa vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasacion propiedad vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasar casa vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "cuanto vale mi casa vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Vender · Las Condes",
+      "keywords": [
+       {
+        "keyword": "vender casa las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "vender propiedad las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "quiero vender mi casa las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "corredora para vender casa las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Tasación · Las Condes",
+      "keywords": [
+       {
+        "keyword": "tasacion casa las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasacion propiedad las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasar casa las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "cuanto vale mi casa las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Vender · La Dehesa",
+      "keywords": [
+       {
+        "keyword": "vender casa la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "vender propiedad la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "vender casa lo barnechea",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "quiero vender mi casa la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "corredora para vender casa la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Tasación · La Dehesa",
+      "keywords": [
+       {
+        "keyword": "tasacion casa la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasacion casa lo barnechea",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasar casa la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "cuanto vale mi casa la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Vender · SCA",
+      "keywords": [
+       {
+        "keyword": "vender casa san carlos apoquindo",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "vender casa san carlos de apoquindo",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "vender propiedad san carlos apoquindo",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "quiero vender mi casa san carlos",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "corredora para vender casa san carlos",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Tasación · SCA",
+      "keywords": [
+       {
+        "keyword": "tasacion casa san carlos apoquindo",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasar casa san carlos apoquindo",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "cuanto vale mi casa san carlos apoquindo",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Vender · La Reina",
+      "keywords": [
+       {
+        "keyword": "vender casa la reina",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "vender propiedad la reina",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "quiero vender mi casa la reina",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "corredora para vender casa la reina",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Tasación · La Reina",
+      "keywords": [
+       {
+        "keyword": "tasacion casa la reina",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasacion propiedad la reina",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasar casa la reina",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "cuanto vale mi casa la reina",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "campana": "02 · Captación deptos",
+    "keywords": 22,
+    "con_data": 0,
+    "sin_data": 22,
+    "tramos": {
+     "1.000–10.000": 0,
+     "100–1.000": 0,
+     "10–100": 0
+    },
+    "grupos": [
+     {
+      "grupo": "Vender depto · Vitacura",
+      "keywords": [
+       {
+        "keyword": "vender departamento vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "vender depto vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "quiero vender mi departamento vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "corredora para vender depto vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasacion departamento vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasar departamento vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "cuanto vale mi departamento vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Vender depto · Las Condes",
+      "keywords": [
+       {
+        "keyword": "vender departamento las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "vender depto las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "quiero vender mi departamento las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "corredora para vender depto las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasacion departamento las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasar departamento las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "cuanto vale mi departamento las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Vender depto · La Dehesa",
+      "keywords": [
+       {
+        "keyword": "vender departamento la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "vender depto la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "vender departamento lo barnechea",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "quiero vender mi depto la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "corredora vender depto la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasacion departamento la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "tasar departamento la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "cuanto vale mi depto la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "campana": "03 · Compradores casas",
+    "keywords": 33,
+    "con_data": 20,
+    "sin_data": 13,
+    "tramos": {
+     "1.000–10.000": 3,
+     "100–1.000": 4,
+     "10–100": 13
+    },
+    "grupos": [
+     {
+      "grupo": "Comprar casa · Vitacura",
+      "keywords": [
+       {
+        "keyword": "casas en venta vitacura",
+        "tramo": "1.000–10.000",
+        "competencia": "Alto",
+        "puja_min": 122,
+        "puja_max": 465
+       },
+       {
+        "keyword": "casa en venta vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "comprar casa vitacura",
+        "tramo": "10–100",
+        "competencia": "Alto",
+        "puja_min": 173,
+        "puja_max": 476
+       },
+       {
+        "keyword": "propiedades en venta vitacura",
+        "tramo": "10–100",
+        "competencia": "Alto",
+        "puja_min": 129,
+        "puja_max": 477
+       },
+       {
+        "keyword": "casas venta vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "casas en venta santa maria manquehue",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "casas en venta lo curro",
+        "tramo": "10–100",
+        "competencia": "Medio",
+        "puja_min": 97,
+        "puja_max": 252
+       },
+       {
+        "keyword": "casas en venta jardin del este",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Comprar casa · Las Condes",
+      "keywords": [
+       {
+        "keyword": "casas en venta las condes",
+        "tramo": "1.000–10.000",
+        "competencia": "Alto",
+        "puja_min": 72,
+        "puja_max": 450
+       },
+       {
+        "keyword": "casa en venta las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "comprar casa las condes",
+        "tramo": "10–100",
+        "competencia": "Alto",
+        "puja_min": 109,
+        "puja_max": 601
+       },
+       {
+        "keyword": "propiedades en venta las condes",
+        "tramo": "10–100",
+        "competencia": "Alto",
+        "puja_min": 95,
+        "puja_max": 425
+       },
+       {
+        "keyword": "casas en venta los dominicos",
+        "tramo": "10–100",
+        "competencia": "Medio",
+        "puja_min": 83,
+        "puja_max": 415
+       }
+      ]
+     },
+     {
+      "grupo": "Comprar casa · La Dehesa",
+      "keywords": [
+       {
+        "keyword": "casas en venta la dehesa",
+        "tramo": "100–1.000",
+        "competencia": "Alto",
+        "puja_min": 143,
+        "puja_max": 630
+       },
+       {
+        "keyword": "casa en venta la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "comprar casa la dehesa",
+        "tramo": "10–100",
+        "competencia": "Alto",
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "casas en venta lo barnechea",
+        "tramo": "100–1.000",
+        "competencia": "Alto",
+        "puja_min": 129,
+        "puja_max": 530
+       },
+       {
+        "keyword": "comprar casa lo barnechea",
+        "tramo": "10–100",
+        "competencia": "Medio",
+        "puja_min": 83,
+        "puja_max": 431
+       },
+       {
+        "keyword": "casas en venta los trapenses",
+        "tramo": "100–1.000",
+        "competencia": "Alto",
+        "puja_min": 172,
+        "puja_max": 557
+       },
+       {
+        "keyword": "casas en venta el arrayan",
+        "tramo": "10–100",
+        "competencia": "Medio",
+        "puja_min": 91,
+        "puja_max": 537
+       },
+       {
+        "keyword": "casas en venta huinganal",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Comprar casa · SCA",
+      "keywords": [
+       {
+        "keyword": "casas en venta san carlos apoquindo",
+        "tramo": "10–100",
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "casas en venta san carlos de apoquindo",
+        "tramo": "100–1.000",
+        "competencia": "Alto",
+        "puja_min": 112,
+        "puja_max": 422
+       },
+       {
+        "keyword": "casa en venta san carlos apoquindo",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "comprar casa san carlos apoquindo",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "propiedades en venta san carlos apoquindo",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "casas en condominio san carlos venta",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Comprar casa · La Reina",
+      "keywords": [
+       {
+        "keyword": "casas en venta la reina",
+        "tramo": "1.000–10.000",
+        "competencia": "Alto",
+        "puja_min": 93,
+        "puja_max": 666
+       },
+       {
+        "keyword": "casa en venta la reina",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "comprar casa la reina",
+        "tramo": "10–100",
+        "competencia": "Alto",
+        "puja_min": 142,
+        "puja_max": 998
+       },
+       {
+        "keyword": "propiedades en venta la reina",
+        "tramo": "10–100",
+        "competencia": "Alto",
+        "puja_min": 42,
+        "puja_max": 592
+       },
+       {
+        "keyword": "casas en venta la reina alta",
+        "tramo": "10–100",
+        "competencia": "Alto",
+        "puja_min": 116,
+        "puja_max": 812
+       },
+       {
+        "keyword": "casas venta la reina",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "campana": "04 · Compradores deptos",
+    "keywords": 18,
+    "con_data": 12,
+    "sin_data": 6,
+    "tramos": {
+     "1.000–10.000": 0,
+     "100–1.000": 7,
+     "10–100": 5
+    },
+    "grupos": [
+     {
+      "grupo": "Comprar depto · Vitacura",
+      "keywords": [
+       {
+        "keyword": "departamentos en venta vitacura",
+        "tramo": "100–1.000",
+        "competencia": "Alto",
+        "puja_min": 224,
+        "puja_max": 1137
+       },
+       {
+        "keyword": "departamento en venta vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "comprar departamento vitacura",
+        "tramo": "10–100",
+        "competencia": "Alto",
+        "puja_min": 260,
+        "puja_max": 1124
+       },
+       {
+        "keyword": "depto en venta vitacura",
+        "tramo": "100–1.000",
+        "competencia": "Alto",
+        "puja_min": 224,
+        "puja_max": 1137
+       },
+       {
+        "keyword": "comprar depto vitacura",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "depto en venta estadio croata",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Comprar depto · Las Condes",
+      "keywords": [
+       {
+        "keyword": "departamentos en venta las condes",
+        "tramo": "100–1.000",
+        "competencia": "Alto",
+        "puja_min": 214,
+        "puja_max": 726
+       },
+       {
+        "keyword": "departamento en venta las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "comprar departamento las condes",
+        "tramo": "100–1.000",
+        "competencia": "Alto",
+        "puja_min": 265,
+        "puja_max": 970
+       },
+       {
+        "keyword": "depto en venta las condes",
+        "tramo": "100–1.000",
+        "competencia": "Alto",
+        "puja_min": 214,
+        "puja_max": 726
+       },
+       {
+        "keyword": "departamento en venta el golf",
+        "tramo": "10–100",
+        "competencia": "Alto",
+        "puja_min": 153,
+        "puja_max": 544
+       },
+       {
+        "keyword": "depto en venta nueva las condes",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     },
+     {
+      "grupo": "Comprar depto · La Dehesa",
+      "keywords": [
+       {
+        "keyword": "departamentos en venta la dehesa",
+        "tramo": "100–1.000",
+        "competencia": "Alto",
+        "puja_min": 265,
+        "puja_max": 1683
+       },
+       {
+        "keyword": "departamento en venta la dehesa",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "comprar departamento la dehesa",
+        "tramo": "10–100",
+        "competencia": "Alto",
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "departamentos en venta lo barnechea",
+        "tramo": "100–1.000",
+        "competencia": "Alto",
+        "puja_min": 243,
+        "puja_max": 1128
+       },
+       {
+        "keyword": "comprar departamento lo barnechea",
+        "tramo": "10–100",
+        "competencia": "Alto",
+        "puja_min": 575,
+        "puja_max": 1837
+       },
+       {
+        "keyword": "depto en venta la dehesa",
+        "tramo": "10–100",
+        "competencia": "Alto",
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "campana": "05 · Marca CyM",
+    "keywords": 6,
+    "con_data": 2,
+    "sin_data": 4,
+    "tramos": {
+     "1.000–10.000": 0,
+     "100–1.000": 1,
+     "10–100": 1
+    },
+    "grupos": [
+     {
+      "grupo": "Marca CyM",
+      "keywords": [
+       {
+        "keyword": "cym propiedades",
+        "tramo": "100–1.000",
+        "competencia": "Bajo",
+        "puja_min": 199,
+        "puja_max": 1156
+       },
+       {
+        "keyword": "cympropiedades",
+        "tramo": "10–100",
+        "competencia": "Bajo",
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "cym propiedades chile",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "cympropiedadeschile",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "corredora cym",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       },
+       {
+        "keyword": "cym corretaje",
+        "tramo": null,
+        "competencia": null,
+        "puja_min": null,
+        "puja_max": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "fecha": "2026-12-22"
+ }
 }
