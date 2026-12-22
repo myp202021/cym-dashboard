@@ -151,8 +151,9 @@ CyM_Dashboard/
 5. Push a main → deploy automático
 
 ## Datos personales en rutas públicas (2-12-2026)
-- Sin la cookie de la clave del panel (`/api/organico-detalle?accion=login` o link directo) ninguna ruta entrega teléfono ni correo, y el nombre sale abreviado («María J.»). Helper: `api/_acceso.js`.
-- `/api/piloto-reel`: JSON sin teléfono/correo; CSV completo solo con cookie o `&k=HMAC(CYM_COOKIE_SECRET,'cym-planilla-piloto-reel')`. Copia fija completa al 2-12 en la carpeta Drive del piloto.
-- `/api/organico-detalle?mes=`: vuelve a exigir la clave (401 sin cookie; el panel muestra el login).
+- 22-12-2026 (aprobado por Christopher): las rutas con datos de contacto (`/api/sheets`, `/api/ejecutivos`, `/api/piloto-reel`, `/api/captacion`, `/api/organico-detalle`, `/api/descarga`) responden **401 sin la cookie** de la clave del panel (`/api/organico-detalle?accion=login` o link directo `?accion=entrar&t=`). Con `?publico=1` entregan las mismas filas SIN nombre, teléfono, correo, dirección ni CV: el panel (`datosApi()` en seguimiento.html) las usa cuando no hay clave, así todas las cifras se ven sin clave. Helper: `api/_acceso.js`.
+- `/api/piloto-reel`: CSV completo también con `&k=HMAC(CYM_COOKIE_SECRET,'cym-planilla-piloto-reel')` (planillas de Drive). `?accion=avisar` (cron) no cambia.
+- `/api/descarga?lista=form-vitacura|form-la-dehesa|ejecutivos-la-dehesa&mes=AAAA-MM|todos` → .xlsx (exceljs), solo con clave. Formularios: mismo filtro y mismo mes que el panel (fecha tal como la trae la planilla, UTC−5) + columna con la hora de Chile. Botones en Pagado (formularios) y Captación ejecutivos.
+- Clave del panel: `.panel-password.local` (gitignored), Vercel `CYM_PANEL_PASSWORD` y llavero macOS «MyP · CyM · clave panel seguimiento».
 - `/api/sheets`: solo las 9 pestañas que usa el panel; sin cookie, columnas de teléfono/correo vacías y nombre abreviado.
 - `/api/twilio-webhook` (GET) lee `fiscalizacion.json` del deploy; `fiscalizacion.json` y `data/piloto-whatsapp.json` quedaron sin teléfonos (copias completas en `scripts/seguimiento/raw/`, fuera de git). `/fiscalizacion.json` redirige al panel.
