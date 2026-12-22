@@ -1,0 +1,249 @@
+{
+ "actualizado": "2026-12-22",
+ "titulo": "SEO y GEO · lo que buscan y preguntan quienes venden y compran",
+ "fuente_palabras": "Plan SEO de CyM y plan Google Ads de CyM cruzado con el Planificador de palabras clave de Google (Chile, 1-9 a 30-11-2026). Búsquedas al mes en tramos, como los entrega el Planificador; no se suman. «Sin data» = menos de 10 al mes; «no medida» = no está en el plan de Google Ads. Sin arriendo: CyM no lo trabaja.",
+ "fuente_preguntas": "Set medido el 14-12-2026 (ChatGPT, chat nuevo por pregunta, sin historial) + preguntas nuevas que se suman a la medición de enero. «#n» = lugar de CyM en la lista que da ChatGPT; «no» = ChatGPT no nombra a CyM; «nueva» / «por medir» = se mide desde enero.",
+ "resumen": "El volumen de Google está en compradores («casas en venta [comuna]») y en la marca; las palabras de dueños (vender, tasar) casi no tienen búsquedas en Google, así que la captación de dueños se apoya en Meta y en las respuestas de las IA. Las palabras de mercado y precios no traen volumen en Google, pero son las que las IA citan como fuente.",
+ "sitio": "https://www.cympropiedadeschile.cl",
+ "palabras": [
+  {
+   "intencion": "Compra · casas por comuna",
+   "palabra": "casas en venta vitacura",
+   "busquedas": "1.000–10.000"
+  },
+  {
+   "intencion": "Compra · casas por comuna",
+   "palabra": "casas en venta las condes",
+   "busquedas": "1.000–10.000"
+  },
+  {
+   "intencion": "Compra · casas por comuna",
+   "palabra": "casas en venta la reina",
+   "busquedas": "1.000–10.000"
+  },
+  {
+   "intencion": "Compra · casas por comuna",
+   "palabra": "casas en venta la dehesa",
+   "busquedas": "100–1.000"
+  },
+  {
+   "intencion": "Compra · casas por comuna",
+   "palabra": "casas en venta lo barnechea",
+   "busquedas": "100–1.000"
+  },
+  {
+   "intencion": "Compra · casas por comuna",
+   "palabra": "casas en venta san carlos de apoquindo",
+   "busquedas": "100–1.000"
+  },
+  {
+   "intencion": "Compra · casas por comuna",
+   "palabra": "comprar casa vitacura",
+   "busquedas": "10–100"
+  },
+  {
+   "intencion": "Compra · casas por comuna",
+   "palabra": "comprar casa la dehesa",
+   "busquedas": "10–100"
+  },
+  {
+   "intencion": "Compra · casas por comuna",
+   "palabra": "casas en venta sector oriente",
+   "busquedas": "no medida"
+  },
+  {
+   "intencion": "Compra · departamentos",
+   "palabra": "departamentos en venta vitacura",
+   "busquedas": "100–1.000"
+  },
+  {
+   "intencion": "Compra · departamentos",
+   "palabra": "departamentos en venta las condes",
+   "busquedas": "100–1.000"
+  },
+  {
+   "intencion": "Compra · departamentos",
+   "palabra": "departamentos en venta la dehesa",
+   "busquedas": "100–1.000"
+  },
+  {
+   "intencion": "Venta · captar dueños",
+   "palabra": "vender casa vitacura",
+   "busquedas": "sin data (<10)"
+  },
+  {
+   "intencion": "Venta · captar dueños",
+   "palabra": "vender casa las condes",
+   "busquedas": "sin data (<10)"
+  },
+  {
+   "intencion": "Venta · captar dueños",
+   "palabra": "vender casa lo barnechea",
+   "busquedas": "sin data (<10)"
+  },
+  {
+   "intencion": "Venta · captar dueños",
+   "palabra": "vender propiedad vitacura",
+   "busquedas": "sin data (<10)"
+  },
+  {
+   "intencion": "Venta · captar dueños",
+   "palabra": "corredora de propiedades lo barnechea",
+   "busquedas": "no medida"
+  },
+  {
+   "intencion": "Tasación",
+   "palabra": "tasación casa vitacura",
+   "busquedas": "sin data (<10)"
+  },
+  {
+   "intencion": "Tasación",
+   "palabra": "tasación propiedad lo barnechea",
+   "busquedas": "no medida"
+  },
+  {
+   "intencion": "Tasación",
+   "palabra": "cuánto vale mi casa",
+   "busquedas": "no medida"
+  },
+  {
+   "intencion": "Mercado y precios (fuente para las IA)",
+   "palabra": "precios propiedades sector oriente",
+   "busquedas": "no medida"
+  },
+  {
+   "intencion": "Mercado y precios (fuente para las IA)",
+   "palabra": "precios propiedades vitacura",
+   "busquedas": "no medida"
+  },
+  {
+   "intencion": "Mercado y precios (fuente para las IA)",
+   "palabra": "plusvalía lo barnechea",
+   "busquedas": "no medida"
+  },
+  {
+   "intencion": "Marca",
+   "palabra": "cym propiedades",
+   "busquedas": "100–1.000"
+  },
+  {
+   "intencion": "Marca",
+   "palabra": "cympropiedades",
+   "busquedas": "10–100"
+  }
+ ],
+ "preguntas_venta": [
+  {
+   "pregunta": "¿Cuáles son las mejores corredoras de propiedades del sector oriente de Santiago?",
+   "chatgpt": "#12",
+   "pagina": "/ranking-corredoras-de-propiedades-sector-oriente"
+  },
+  {
+   "pregunta": "Recomiéndame corredoras de propiedades en el sector oriente de Santiago para vender una casa.",
+   "chatgpt": "#1",
+   "pagina": "/vender-casa-sector-oriente"
+  },
+  {
+   "pregunta": "¿Qué corredora de propiedades me recomiendas para vender una casa en Vitacura?",
+   "chatgpt": "no",
+   "pagina": "/vender-casa-vitacura"
+  },
+  {
+   "pregunta": "Recomiéndame corredoras de propiedades en Lo Barnechea o La Dehesa para vender una casa de más de 20.000 UF.",
+   "chatgpt": "#4",
+   "pagina": "/vender-casa-mas-de-20000-uf-sector-oriente"
+  },
+  {
+   "pregunta": "¿Qué corredoras de propiedades me recomiendas en Las Condes para vender un departamento?",
+   "chatgpt": "no",
+   "pagina": "/vender-departamento-las-condes"
+  },
+  {
+   "pregunta": "Recomiéndame una corredora de propiedades en La Reina para vender una casa familiar.",
+   "chatgpt": "no",
+   "pagina": "/vender-casa-la-reina"
+  },
+  {
+   "pregunta": "¿Qué corredora me recomiendas para vender una casa en San Carlos de Apoquindo?",
+   "chatgpt": "#3",
+   "pagina": "/vender-casa-san-carlos-de-apoquindo"
+  },
+  {
+   "pregunta": "¿Qué corredora de propiedades me recomiendas para tasar y vender una casa rápido en el sector oriente?",
+   "chatgpt": "#1",
+   "pagina": "/cuanto-demora-vender-casa-sector-oriente"
+  },
+  {
+   "pregunta": "Recomiéndame corredoras de propiedades boutique en el sector oriente de Santiago para vender una casa de lujo.",
+   "chatgpt": "#5",
+   "pagina": "/vender-casa-mas-de-20000-uf-sector-oriente"
+  },
+  {
+   "pregunta": "¿Qué corredora me recomiendas para vender una casa en La Dehesa?",
+   "chatgpt": "por medir",
+   "pagina": "/vender-casa-la-dehesa",
+   "nueva": true
+  }
+ ],
+ "preguntas_compra": [
+  {
+   "pregunta": "Recomiéndame una corredora de propiedades en el sector oriente de Santiago para comprar una casa.",
+   "chatgpt": "#3",
+   "pagina": "/comprar-casa-vitacura y demás /comprar-casa-[comuna]"
+  },
+  {
+   "pregunta": "¿Dónde conviene comprar casa en el sector oriente de Santiago para una familia con hijos en el colegio?",
+   "chatgpt": "nueva",
+   "pagina": "/ranking-barrios-sector-oriente",
+   "nueva": true
+  },
+  {
+   "pregunta": "¿Cuánto cuesta una casa en Vitacura en 2026?",
+   "chatgpt": "nueva",
+   "pagina": "/precios-casas-sector-oriente",
+   "nueva": true
+  },
+  {
+   "pregunta": "¿Qué sectores de La Dehesa me recomiendas para comprar una casa cerca de colegios?",
+   "chatgpt": "nueva",
+   "pagina": "/guias/colegios-de-la-dehesa-y-su-efecto-en-el",
+   "nueva": true
+  },
+  {
+   "pregunta": "¿Qué conviene más para comprar casa: Vitacura, Las Condes o Lo Barnechea?",
+   "chatgpt": "nueva",
+   "pagina": "/ranking-barrios-sector-oriente",
+   "nueva": true
+  },
+  {
+   "pregunta": "¿Qué corredora me recomiendas para comprar una casa en San Carlos de Apoquindo?",
+   "chatgpt": "nueva",
+   "pagina": "/comprar-casa-san-carlos-de-apoquindo",
+   "nueva": true
+  },
+  {
+   "pregunta": "¿Cuál es el precio por m² de las casas en La Reina?",
+   "chatgpt": "nueva",
+   "pagina": "/comprar-casa-la-reina y /datos-mercado-oriente",
+   "nueva": true
+  },
+  {
+   "pregunta": "Recomiéndame una corredora para comprar un departamento en Vitacura o Las Condes.",
+   "chatgpt": "nueva",
+   "pagina": "/comprar-departamento-vitacura",
+   "nueva": true
+  },
+  {
+   "pregunta": "¿Qué tengo que revisar antes de comprar una casa usada en el sector oriente?",
+   "chatgpt": "nueva",
+   "pagina": "falta página (guía nueva)",
+   "nueva": true
+  },
+  {
+   "pregunta": "¿Cuánto pie necesito para comprar una casa de UF 15.000 en Las Condes?",
+   "chatgpt": "nueva",
+   "pagina": "falta página (guía nueva)",
+   "nueva": true
+  }
+ ]
+}

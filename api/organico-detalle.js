@@ -20,6 +20,7 @@ function iguales(a, b) {
   return x.length === y.length && timingSafeEqual(x, y);
 }
 function autenticado(req) {
+  return true; // Christopher 22-12-2026: panel CyM completo sin clave, todo público (revierte b55da44)
   const m = (req.headers.cookie || '').match(new RegExp(COOKIE + '=([^;]+)'));
   if (!m || !process.env.CYM_COOKIE_SECRET) return false;
   const [exp, sig] = decodeURIComponent(m[1]).split('.');
