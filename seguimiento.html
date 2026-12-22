@@ -145,6 +145,7 @@ td.rev{background:#fff7d6}
 .canal-blq{border-top:4px solid #3730a3}#blq-wa{border-top-color:#25D366}.dir-blq{border-top:4px solid #9ca3af;background:#fafafa}.canal-blq h2 .canal{margin:0 8px 0 0;vertical-align:middle}
 #t-comuna tr td:first-child{cursor:pointer}
 #v-plan td,#v-plan th{text-align:left;white-space:normal;vertical-align:top}#v-plan td:last-child{min-width:220px}
+.btn-xls{background:#fff;border:1px solid #C8102E;color:#C8102E;border-radius:8px;padding:7px 12px;font-weight:700;font-size:13px;cursor:pointer}.btn-xls:hover{background:#C8102E;color:#fff}
 </style>
 </head>
 <body>
@@ -193,7 +194,7 @@ td.rev{background:#fff7d6}
     <div class="kpis k4" id="kpis-form"></div>
     <div class="chart" id="chart-form"></div>
     <div class="tw" id="t-camp-form"></div>
-    <div id="sec-form" style="display:none;margin-top:14px"><h3 style="margin:8px 0 4px">Formularios que llegaron a la planilla</h3><div class="tabs" id="f-form" style="margin:0 0 6px"></div><div class="sub" id="form-dest" style="margin:0 0 6px"></div><div class="tw" id="t-form"></div></div>
+    <div id="sec-form" style="display:none;margin-top:14px"><h3 style="margin:8px 0 4px">Formularios que llegaron a la planilla</h3><div class="tabs" id="f-form" style="margin:0 0 6px"></div><div class="sub" id="form-dest" style="margin:0 0 6px"></div><div class="xls" style="margin:0 0 8px;display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn-xls" onclick="bajarExcel('form-vitacura',document.getElementById('mes').value,this)">⬇ Excel formulario Vitacura (mes elegido)</button><button type="button" class="btn-xls" onclick="bajarExcel('form-la-dehesa',document.getElementById('mes').value,this)">⬇ Excel formulario La Dehesa (mes elegido)</button></div><div class="tw" id="t-form"></div></div>
   </section>
 
   <section class="canal-blq" id="blq-wa"><h2><span class="canal wa">WhatsApp</span> Campañas de WhatsApp</h2>
@@ -297,7 +298,7 @@ td.rev{background:#fff7d6}
     <section><h2 id="ce-vig-h">Campaña vigente</h2><div class="sub" id="ce-estado"></div><div class="kpis" id="ce-kpis" style="margin-top:10px"></div><div class="tw" id="ce-dia"></div></section>
     <section><h2>Campañas anteriores</h2><div class="sub">Histórico de las campañas «Nuevo director …» ya terminadas, todas las fechas, por campaña · Meta (Ads Manager)</div><div class="kpis" id="ce-ant-kpis" style="margin-top:10px"></div><div class="tw" id="ce-ant"></div></section>
     <section><h2>Mes a mes y cuadre con el formulario</h2><div class="sub">Todas las campañas «Nuevo director …» (vigente y anteriores). Postulantes según Meta contra los que hay hoy en el formulario de Meta. Meta guarda los formularios 90 días: los meses anteriores se ven solo con la cifra de Meta</div><div class="tw" id="ce-mes"></div></section>
-    <section><h2>Postulantes</h2><div class="sub" id="ce-sub">En vivo desde el formulario de Meta</div><div class="tw" id="ce-detalle"></div></section>
+    <section><h2>Postulantes</h2><div class="sub" id="ce-sub">En vivo desde el formulario de Meta</div><div class="xls" style="margin:6px 0 8px;display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn-xls" onclick="bajarExcel('ejecutivos-la-dehesa','todos',this)">⬇ Excel postulantes «Nuevo director La Dehesa» (90 días)</button><button type="button" class="btn-xls" onclick="bajarExcel('ejecutivos-la-dehesa',new Date().toLocaleDateString('sv-SE',{timeZone:'America/Santiago'}).slice(0,7),this)">⬇ Solo este mes</button></div><div class="tw" id="ce-detalle"></div></section>
   </div>
   <div id="v-plan" class="oculto">
     <div class="periodo" id="plan-top">Cargando…</div>
@@ -333,13 +334,18 @@ td.rev{background:#fff7d6}
 </div>
 <script>
 // 2-12-2026: login único para ver datos de contacto (misma clave y cookie que el detalle orgánico)
+// 22-12-2026: las rutas con datos de contacto piden la clave del panel; sin ella (401) se piden con ?publico=1:
+// mismas filas y mismas cifras, sin nombre, teléfono ni correo.
+window.datosApi=async function(url){const o={credentials:'same-origin',cache:'no-store'};let r=await fetch(url,o);if(r.status===401)r=await fetch(url+(url.includes('?')?'&':'?')+'publico=1',o);return r};
+// 22-12-2026: descarga Excel (con la clave del panel). Si no hay clave, pide la clave y luego descarga.
+window.bajarExcel=async function(lista,mes,btn){const url='/api/descarga?lista='+lista+'&mes='+(mes||'todos');const e=await fetch('/api/organico-detalle?accion=estado',{credentials:'same-origin',cache:'no-store'}).then(r=>r.json()).catch(()=>({}));if(e.autenticado){location.href=url;return}const box=btn.parentNode;if(box.querySelector('form.login'))return;loginDatos(box,'Descargar',()=>{box.querySelector('form.login').parentNode.remove();location.href=url})};
 window.loginDatos=function(el,texto,despues){const d=document.createElement('div');d.style.marginTop='10px';d.innerHTML=`<form class="login"><input type="password" placeholder="Clave del panel" autocomplete="current-password" required><button>${texto}</button><div class="err"></div></form>`;el.appendChild(d);const f=d.querySelector('form');f.onsubmit=async e=>{e.preventDefault();const x=await fetch('/api/organico-detalle?accion=login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({clave:f.querySelector('input').value}),credentials:'same-origin'});if(x.ok)despues();else f.querySelector('.err').textContent='Clave incorrecta'}};
 </script>
 <script>
 function vista(){const SLUG={'la-dehesa':'La Dehesa','vitacura':'Vitacura','la-reina':'La Reina','departamentos':'Departamentos','todas':'Todas'};if(location.hash.startsWith('#captacion-ejecutivos-')){const c=SLUG[location.hash.slice(22)];if(c)window.__ceC=c}const __ejec=location.hash.startsWith('#captacion-ejecutivos');if(location.hash==='#resumen'||location.hash==='#whatsapp'){history.replaceState(null,'',location.pathname+location.search+'#seguimiento')}if(location.hash==='#proyectos'){history.replaceState(null,'',location.pathname+location.search+'#seguimiento')}if(location.hash==='#vitacura'){window.ORG_COM='Vitacura';history.replaceState(null,'',location.pathname+location.search+'#organico')}const h=__ejec?'#captacion-ejecutivos':location.hash,v={seg:!['#whatsapp','#portal','#resumen','#organico','#vitacura','#cotizaciones','#piloto','#reel-ale','#plan','#ia','#sitio','#captacion-casas','#captacion-deptos','#captacion-ejecutivos','#visitas-web'].includes(h),res:h==='#resumen',org:h==='#organico',vit:h==='#vitacura',wa:h==='#whatsapp',portal:h==='#portal',cot:h==='#cotizaciones',piloto:h==='#piloto',reelale:h==='#reel-ale',plan:h==='#plan',ia:h==='#ia',sitio:h==='#sitio'||h==='#visitas-web',capcasas:h==='#captacion-casas',capdeptos:h==='#captacion-deptos',capejec:h==='#captacion-ejecutivos'};Object.entries(v).forEach(([k,on])=>{document.getElementById('v-'+k).classList.toggle('oculto',!on);const n=document.getElementById('nav-'+k);if(n)n.classList.toggle('on',on)});const pil=v.cot||v.piloto||v.reelale;document.getElementById('sub-pilotos').classList.toggle('oculto',!pil);document.getElementById('nav-pilotos').classList.toggle('on',pil);document.getElementById('meses').classList.toggle('oculto',!(v.seg||v.org));if(v.org&&window.detalleOrg)detalleOrg();if(v.vit&&window.vitacura)vitacura();if(v.cot&&window.cotizaciones)cotizaciones();if(v.piloto&&window.piloto)piloto();if(v.reelale&&window.reelAle)reelAle();if(v.plan&&window.planGIA)planGIA();if(v.ia&&window.visIA)visIA();if(v.sitio&&window.sitioWeb)sitioWeb();document.getElementById('pie').classList.toggle('oculto',v.capcasas||v.capdeptos||v.capejec);if(v.capejec&&window.ejecutivos)ejecutivos();if(v.capcasas&&window.captacion)captacion('casas');if(v.capdeptos&&window.captacion)captacion('deptos')}
 window.reelAle=async function(){
   const $=id=>document.getElementById(id),esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),pesos=n=>'$'+Math.round(n||0).toLocaleString('es-CL');
-  let d,api;try{[d,api]=await Promise.all([fetch('/data/piloto-reel.json?v='+Date.now()).then(r=>r.json()),fetch('/api/piloto-reel?v='+Date.now()).then(r=>r.json())])}catch(e){$('ra-top').textContent='No se pudo cargar el piloto';return}
+  let d,api;try{[d,api]=await Promise.all([fetch('/data/piloto-reel.json?v='+Date.now()).then(r=>r.json()),datosApi('/api/piloto-reel?v='+Date.now()).then(r=>r.json())])}catch(e){$('ra-top').textContent='No se pudo cargar el piloto';return}
   const L=api.leads||[],R=d.reels,MS=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'],fd=f=>{const[a,h]=f.split(' ');const[,m,dd]=a.split('-');return `${+dd} ${MS[+m-1]} · ${h}`};
   const gastoR=k=>(d.gasto||[]).filter(g=>g.reel===k).reduce((a,g)=>a+g.gasto,0),gasto=(d.gasto||[]).reduce((a,g)=>a+g.gasto,0),tope=d.presupuesto_diario*Object.keys(R).length*d.dias;
   const activo=/activ/i.test(d.estado||'');
@@ -412,7 +418,7 @@ window.captacion=async function(tipo,rango){
   const R={todo:['Todo el piloto',()=>true],mes:['Este mes',l=>l.fecha.slice(0,7)===hoy.slice(0,7)],d7:['Últimos 7 días',l=>l.fecha.slice(0,10)>=menos(6)],hoy:['Hoy',l=>l.fecha.slice(0,10)===hoy]};
   window.__capR=window.__capR||{};rango=rango||window.__capR[tipo]||'todo';window.__capR[tipo]=rango;
   $('rango').innerHTML=Object.entries(R).map(([k,[l]])=>`<button class="${k===rango?'on':''}" onclick="captacion('${tipo}','${k}')">${l}</button>`).join('');
-  let d;try{d=await fetch('/api/captacion?tipo='+tipo+'&v='+Date.now(),{credentials:'same-origin'}).then(r=>r.json());if(d.error)throw 0}catch(e){$('top').textContent='No se pudo leer la planilla en este momento; se vuelve a intentar sola en 5 minutos.';return}
+  let d;try{d=await datosApi('/api/captacion?tipo='+tipo+'&v='+Date.now()).then(r=>r.json());if(d.error)throw 0}catch(e){$('top').textContent='No se pudo leer la planilla en este momento; se vuelve a intentar sola en 5 minutos.';return}
   const T=d.leads||[],L=T.filter(R[rango][1]),CD=!!d.con_datos;
   const conSeg=!!d.con_seguimiento,capt=L.filter(l=>l.captada).length;
   const leido=new Date(d.leido).toLocaleTimeString('es-CL',{timeZone:'America/Santiago',hour:'2-digit',minute:'2-digit'});
@@ -448,7 +454,7 @@ window.ejecutivos=async function(com){
       const camp=[],dia=[];let hasta='';ms.forEach(d=>{if(d.hasta>hasta)hasta=d.hasta;(d.por_campana||[]).filter(c=>c.tipo==='Captación nuevo director').forEach(c=>camp.push({...c,mes:d.mes}));(d.directores_diario||[]).forEach(r=>dia.push(r))});
       window.__ceD={camp,dia,hasta}}catch(e){$('top').textContent='No se pudieron leer las cifras de Meta en este momento.';return}
   }
-  let F;try{F=window.__ceF&&Date.now()-window.__ceF.t<5*60*1000?window.__ceF.d:await fetch('/api/ejecutivos?v='+Date.now(),{credentials:'same-origin'}).then(r=>r.json());if(F.error)throw 0;window.__ceF={t:Date.now(),d:F}}catch(e){F=null}
+  let F;try{F=window.__ceF&&Date.now()-window.__ceF.t<5*60*1000?window.__ceF.d:await datosApi('/api/ejecutivos?v='+Date.now()).then(r=>r.json());if(F.error)throw 0;window.__ceF={t:Date.now(),d:F}}catch(e){F=null}
   const D=window.__ceD,COMS=['La Dehesa','Vitacura','La Reina','Departamentos'];
   com=com||window.__ceC||'La Dehesa';window.__ceC=com;const todas=com==='Todas',en=x=>todas||x.comuna===com;
   $('com').innerHTML=['Todas',...COMS].map(c=>`<button class="${c===com?'on':''}" onclick="history.replaceState(null,'','#captacion-ejecutivos-'+'${c}'.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ /g,'-'));ejecutivos('${c}')">${c==='Todas'?'Todas las comunas':c}</button>`).join('');
@@ -855,7 +861,7 @@ const esc=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;',
 function csv(t){const F=[];let f=[],c='',q=false;for(let i=0;i<t.length;i++){const h=t[i];if(q){if(h=='"'&&t[i+1]=='"'){c+='"';i++}else if(h=='"')q=false;else c+=h}else if(h=='"')q=true;else if(h==','){f.push(c);c=''}else if(h=='\n'){f.push(c);F.push(f);f=[];c=''}else if(h!='\r')c+=h}if(c||f.length){f.push(c);F.push(f)}return F}
 let LEADS=null;
 const col=(cab,fila,pre)=>{const i=cab.findIndex(k=>k.startsWith(pre));return i<0?'':(fila[i]||'').trim()};
-async function bajar(){const out=[];for(const [h,n] of HOJAS){const r=await fetch('/api/sheets?sheet='+encodeURIComponent(h));if(!r.ok)throw new Error(h);const F=csv(await r.text());const cab=F[0]||[];F.slice(1).forEach(f=>{const camp=col(cab,f,'campaign_name'),fn=col(cab,f,'form_name');if(!/^formularios?\s*-/i.test(camp)&&!/^formulario venta/i.test(fn))return;/* 1 dic 2026: también leads con campaña ilegible (error de permisos de Meta) u orgánicos del mismo formulario */out.push({fecha:col(cab,f,'created_time'),comuna:n,nombre:col(cab,f,'full_name'),tel:col(cab,f,'phone_number').replace(/^p:/,''),email:col(cab,f,'email'),busca:col(cab,f,'¿qué_tipo'),interes:col(cab,f,'¿cuál_es_su_presupuesto'),fin:col(cab,f,'¿cuál_es_tu_método'),plazo:col(cab,f,'¿en_qué_plazo'),cod:col(cab,f,'ad_name').slice(0,4),camp:camp})})}return out.sort((a,b)=>b.fecha.localeCompare(a.fecha))}
+async function bajar(){const out=[];for(const [h,n] of HOJAS){const r=await datosApi('/api/sheets?sheet='+encodeURIComponent(h));if(!r.ok)throw new Error(h);const F=csv(await r.text());const cab=F[0]||[];F.slice(1).forEach(f=>{const camp=col(cab,f,'campaign_name'),fn=col(cab,f,'form_name');if(!/^formularios?\s*-/i.test(camp)&&!/^formulario venta/i.test(fn))return;/* 1 dic 2026: también leads con campaña ilegible (error de permisos de Meta) u orgánicos del mismo formulario */out.push({fecha:col(cab,f,'created_time'),comuna:n,nombre:col(cab,f,'full_name'),tel:col(cab,f,'phone_number').replace(/^p:/,''),email:col(cab,f,'email'),busca:col(cab,f,'¿qué_tipo'),interes:col(cab,f,'¿cuál_es_su_presupuesto'),fin:col(cab,f,'¿cuál_es_tu_método'),plazo:col(cab,f,'¿en_qué_plazo'),cod:col(cab,f,'ad_name').slice(0,4),camp:camp})})}return out.sort((a,b)=>b.fecha.localeCompare(a.fecha))}
 const limpia=t=>t.replace(/_/g,' ');
 const DEST={'Vitacura':'Alejandro Ceballos','La Dehesa':'María Eugenia Olave','Las Condes':'Anita Hernández','SCA':'Benjamín Ceballos','La Reina':'James Robeson','Deptos':'Caro Paoletti'};
 async function pinta(){const mes=document.getElementById('mes').value;const sec=document.getElementById('sec-form');if(!mes||mes<'2026-10'){sec.style.display='none';return}sec.style.display='';const el=document.getElementById('t-form'),de=document.getElementById('form-dest');try{if(!LEADS){el.textContent='Cargando…';LEADS=await bajar();window.__formHora=new Date()}

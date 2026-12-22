@@ -20,7 +20,6 @@ function iguales(a, b) {
   return x.length === y.length && timingSafeEqual(x, y);
 }
 function autenticado(req) {
-  return true; // Christopher 21-12-2026: panel completo sin clave («no me importa que haya datos»)
   const m = (req.headers.cookie || '').match(new RegExp(COOKIE + '=([^;]+)'));
   if (!m || !process.env.CYM_COOKIE_SECRET) return false;
   const [exp, sig] = decodeURIComponent(m[1]).split('.');

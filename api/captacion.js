@@ -3,9 +3,10 @@
 // CYM_CAPTACION_DEPTOS_ID), no en el código: el repo es público y las planillas tienen datos de contacto. El panel las lee en vivo por gviz CSV; caché de 60 s en la función.
 //   GET /api/captacion?tipo=casas   → «Formulario 2 · Casas» (piloto La Dehesa / Lo Barnechea, directora Eugenia Olave)
 //   GET /api/captacion?tipo=deptos  → «Formulario 1 · Departamentos» (cualquier comuna, ejecutiva Caro)
-// Sin la clave del panel (cookie cym_panel) no salen teléfono, correo ni dirección, y el nombre va abreviado.
+// 22-12-2026: con la clave del panel (cookie cym_panel) → datos completos; con ?publico=1 → mismas filas sin nombre, teléfono,
+// correo ni dirección (las cifras del panel no cambian); sin clave ni publico=1 → 401.
 // Si CyM agrega una columna de seguimiento (Estado, Captada, Gestión, Resultado…), se toma sola para la conversión.
-import { autenticado, abreviar } from './_acceso.js';
+import { autenticado, publico, sinClave } from './_acceso.js';
 
 const PLANILLAS = {
   casas: { env: 'CYM_CAPTACION_CASAS_ID', nombre: 'Formulario 2 · Casas' },
@@ -71,7 +72,7 @@ function filas(csv, tipo, conDatos) {
       organico: /true|1|si/.test(norm(v(r, 'organico'))), campana: v(r, 'campana'), conjunto: v(r, 'conjunto'), anuncio: v(r, 'anuncio'),
       estado: seg || ESTADO_META[norm(v(r, 'estadoMeta'))] || bonito(v(r, 'estadoMeta')),
       captada: seg ? CAPTADA.test(norm(seg)) : false,
-      nombre: conDatos ? v(r, 'nombre') : abreviar(v(r, 'nombre')),
+      nombre: conDatos ? v(r, 'nombre') : '',
     };
     if (conDatos) { fila.telefono = v(r, 'tel').replace(/^p:/, ''); fila.correo = v(r, 'correo'); fila.direccion = v(r, 'direccion') }
     return fila;
@@ -82,7 +83,8 @@ export default async function handler(req, res) {
   const tipo = req.query.tipo;
   const P = PLANILLAS[tipo];
   if (!P) return res.status(400).json({ error: 'tipo debe ser casas o deptos' });
-  const conDatos = true; // Christopher 16-12-2026: datos completos sin clave
+  const conDatos = autenticado(req);
+  if (!conDatos && !publico(req)) return sinClave(res);
   const ID = process.env[P.env];
   if (!ID) return res.status(500).json({ error: 'Falta la variable ' + P.env });
   try {

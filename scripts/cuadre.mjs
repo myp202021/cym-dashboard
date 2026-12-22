@@ -298,7 +298,7 @@ if (pil) {
 // En vivo: /api/piloto-reel (planilla) debe tener los mismos leads que piloto-reel.json
 if (pil?.planilla && !SIN_RED) {
   try {
-    const r = await fetch(URL_PANEL + '/api/piloto-reel', { signal: AbortSignal.timeout(20000) })
+    const r = await fetch(URL_PANEL + '/api/piloto-reel?publico=1', { signal: AbortSignal.timeout(20000) })
     const L = (await r.json()).leads || []
     if (L.length !== pil.planilla.leads) err('piloto-reel.json', `la planilla en vivo (/api/piloto-reel) tiene ${L.length} leads y piloto-reel.json dice ${pil.planilla.leads}`)
     for (const k of Object.keys(pil.planilla.por_reel || {})) { const n = L.filter(l => l.reel === k).length; if (n !== pil.planilla.por_reel[k]) err('piloto-reel.json', `reel «${k}»: ${n} leads en vivo y ${pil.planilla.por_reel[k]} en el JSON`) }

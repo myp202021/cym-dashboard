@@ -3,12 +3,13 @@
 // el formulario mismo. Meta guarda los leads 90 días: lo anterior ya no se puede leer (el gasto y los resultados históricos
 // salen de data/seguimiento-<mes>.json, campañas «Nuevo director …»).
 //   GET /api/ejecutivos → { comunas:[…], leads:[…], por_mes:{comuna:{AAAA-MM:n}}, desde }
-// Sin la clave del panel (cookie cym_panel) no salen teléfono, correo ni CV, y el nombre va abreviado.
-import { autenticado, abreviar } from './_acceso.js';
+// 22-12-2026: con la clave del panel (cookie cym_panel) → datos completos; con ?publico=1 → mismas filas sin nombre, teléfono,
+// correo ni CV (las cifras del panel no cambian); sin clave ni publico=1 → 401.
+import { autenticado, publico, sinClave } from './_acceso.js';
 
 const G = 'https://graph.facebook.com/v21.0/';
 // Formulario de Meta → comuna del director que se busca (un formulario por comuna; las campañas de cada comuna lo reutilizan)
-const FORMULARIOS = [
+export const FORMULARIOS = [
   { id: '27970419952621133', comuna: 'La Dehesa', nombre: 'DIRECTOR LA DEHESA' },
   { id: '1587598006244303', comuna: 'Vitacura', nombre: 'DIRECTOR VITACURA' },
   { id: '1105797099052514', comuna: 'La Reina', nombre: 'DIRECTOR LA REINA' },
@@ -20,7 +21,7 @@ const fechaCL = v => new Date(v).toLocaleString('sv-SE', { timeZone: 'America/Sa
 const campo = (l, re) => { const f = (l.field_data || []).find(x => re.test(x.name)); return f ? String((f.values || [])[0] ?? '').trim() : '' };
 const bonito = s => { s = String(s || '').replace(/_/g, ' ').trim(); return s ? s[0].toUpperCase() + s.slice(1) : '' };
 
-async function leer(f) {
+export async function leer(f) {
   let u = `${G}${f.id}/leads?fields=created_time,platform,is_organic,field_data&limit=500&access_token=${process.env.META_TOKEN_MYP}`, o = [];
   while (u) {
     const j = await (await fetch(u)).json();
@@ -32,14 +33,15 @@ async function leer(f) {
 
 export default async function handler(req, res) {
   if (!process.env.META_TOKEN_MYP) return res.status(500).json({ error: 'Falta META_TOKEN_MYP' });
-  const conDatos = true; // Christopher 16-12-2026: datos completos sin clave
+  const conDatos = autenticado(req);
+  if (!conDatos && !publico(req)) return sinClave(res);
   try {
     if (!cache || Date.now() - cache.t > 5 * 60 * 1000) cache = { t: Date.now(), L: (await Promise.all(FORMULARIOS.map(leer))).flat() };
     const leads = cache.L.map(l => {
       const x = {
         fecha: fechaCL(l.created_time), comuna: l.comuna, formulario: l.formulario,
         origen: l.platform === 'ig' ? 'Instagram' : l.platform === 'fb' ? 'Facebook' : (bonito(l.platform) || 'Meta'), organico: !!l.is_organic,
-        nombre: conDatos ? campo(l, /full_name|nombre/) : abreviar(campo(l, /full_name|nombre/)),
+        nombre: conDatos ? campo(l, /full_name|nombre/) : '',
         experiencia: bonito(campo(l, /experiencia/)), vive_en: bonito(campo(l, /comuna/)), movilizacion: bonito(campo(l, /movilizaci/)),
         con_cv: !!campo(l, /cv|enlace/),
       };

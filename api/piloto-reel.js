@@ -4,7 +4,7 @@
 //                                          → CSV para las planillas de Drive (IMPORTDATA)
 // 2-12-2026: sin la clave del panel (cookie) o &k=HMAC('cym-planilla-piloto-reel') no salen nombre completo, teléfono ni correo.
 //   Copia fija con datos completos al 2-12 en Drive (carpeta del piloto).
-import { autenticado, claveValida, abreviar } from './_acceso.js'
+import { autenticado, claveValida, publico, sinClave } from './_acceso.js'
 const FORMS = {
   regularizacion: { id: '1837022160832128', nombre: 'Lo no regularizado baja el precio' },
   terreno: { id: '1705971284256117', nombre: 'Terreno y casa' },
@@ -97,8 +97,10 @@ export default async function handler(req, res) {
     const reels = reel && FORMS[reel] ? [reel] : Object.keys(FORMS)
     let todos = (await Promise.all(reels.map(r => leads(token, r)))).flat().sort((a, b) => b.fecha.localeCompare(a.fecha))
     if (comuna && comuna !== 'todas') todos = todos.filter(l => l.comuna_key === comuna)
+    // 22-12-2026: datos completos con la clave del panel (o la clave de la planilla de Drive); ?publico=1 → sin nombre, teléfono ni correo; si no, 401
     const conDatos = autenticado(req) || claveValida(req, 'cym-planilla-piloto-reel')
-    if (!conDatos) todos = todos.map(({ id, nombre, telefono, email, ...l }) => ({ ...l, nombre: abreviar(nombre), telefono: '', email: '' }))
+    if (!conDatos && !publico(req)) return sinClave(res)
+    if (!conDatos) todos = todos.map(({ id, nombre, telefono, email, ...l }) => ({ ...l, nombre: '', telefono: '', email: '' }))
     // Sin caché compartida: la CDN no distingue cookies y mezclaría respuestas con y sin datos
     res.setHeader('Cache-Control', 'private, no-store')
     res.setHeader('X-Robots-Tag', 'noindex')
