@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-28",
  "fuente": "Manual Google e IA CyM y Manual de redes CyM (plan de 90 días, 23-11-2026 al 17-02-2027)",
  "quien": {
   "M&P": "Muller y Pérez (cympropiedadeschile.cl, Google Ads, ficha y Bing)",
@@ -35,7 +35,7 @@
   },
   {
    "metrica": "Páginas de cympropiedadeschile.cl en Google (sitemap)",
-   "hoy": "805 de 864 indexadas (7-12) · 863 en el sitemap al 2-12",
+   "hoy": "867 de 870 indexadas (28-12) · 863 en el sitemap al 2-12",
    "meta": "Todas indexadas",
    "fecha": "7-12"
   },
@@ -191,7 +191,7 @@
      "tarea": "Informe de cierre de la semana 1",
      "quien": "M&P",
      "fecha": "16-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Quedó como borrador sin enviar; se envía con el avance de esta semana."
     },
     {
@@ -296,49 +296,49 @@
      "tarea": "Ofinet: 5 arreglos urgentes",
      "quien": "Ofinet",
      "fecha": "21-12",
-     "estado": "pendiente",
-     "nota": "Foto «¿Quieres vender tu propiedad?», error «Informe al administrador», /casas-vitacura con error, enlace oculto de Arriendo y buscador sin comunas. Soporte lo derivó el 14-12; Kharem vuelve el 21-12."
+     "estado": "atrasado",
+     "nota": "Foto «¿Quieres vender tu propiedad?», error «Informe al administrador», enlace oculto de Arriendo y buscador sin comunas. Al 28-12, /casas-vitacura ya abre el listado de Vitacura."
     },
     {
      "tarea": "Ofinet: 5 arreglos importantes",
      "quien": "Ofinet",
      "fecha": "21-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Dos Tag Manager, segundo pixel de Meta en Vende tu propiedad, default-map.asp con texto de relleno, sectores del buscador y H1 del listado."
     },
     {
      "tarea": "Ofinet: tiempos de respuesta de la mantención por escrito",
      "quien": "Ofinet",
      "fecha": "21-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Pedido a soporte de Ofinet el 11-12."
     },
     {
      "tarea": "Ofinet: cotizar la versión para quienes entran desde Instagram",
      "quien": "Ofinet",
      "fecha": "21-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Maqueta cym-maqueta-ig.vercel.app."
     },
     {
      "tarea": "Fichas dadas de baja: 301 o 410 en vez de enviar a la portada",
      "quien": "M&P",
      "fecha": "21-12",
-     "estado": "pendiente",
-     "nota": "Se suma al próximo pedido a Ofinet."
+     "estado": "terminado",
+     "nota": "Verificado el 28-12: las fichas dadas de baja responden 301 a su comuna o 410."
     },
     {
      "tarea": "Ficha de Google: quitar los servicios de arriendo y administración",
      "quien": "M&P",
      "fecha": "16-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Chocan con la regla «sin arriendo»."
     },
     {
      "tarea": "Bing Places importado desde la ficha de Google",
      "quien": "M&P",
      "fecha": "18-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Se importa la ficha de Google a Bing Places; falta un clic de verificación."
     }
    ]
@@ -504,8 +504,8 @@
      "tarea": "60 fichas de cympropiedadeschile.cl sin indexar",
      "quien": "M&P",
      "fecha": "22-12",
-     "estado": "pendiente",
-     "nota": "804 de 864 en Google (revisión 14-12). Las 60 están en el sitemap y enlazadas desde su comuna; se pide la indexación a Google en tandas de 10 al día, del 15 al 22-12."
+     "estado": "terminado",
+     "nota": "867 de 870 páginas en Google (revisión 28-12). Todas están en el sitemap y enlazadas desde su comuna; Google decide cuándo sumarlas."
     }
    ]
   },
@@ -572,8 +572,8 @@
      "tarea": "Entregar la planilla a Ofinet y acordar la fecha",
      "quien": "M&P",
      "fecha": "22-12",
-     "estado": "pendiente",
-     "nota": "Planilla de 835 redirecciones lista; se entrega a Ofinet cuando vuelva Kharem (21-12)."
+     "estado": "atrasado",
+     "nota": "Planilla de 835 redirecciones lista para entregar a Ofinet."
     },
     {
      "tarea": "Plan de Google Ads v1 (6 campañas) enviado",
@@ -601,7 +601,7 @@
      "quien": "Ale o Javier",
      "fecha": "11-12",
      "estado": "atrasado",
-     "nota": "Vincular la cuenta 641-971-7352 al administrador de M&P (921-459-4162) o crear una nueva. Su anuncio actual lleva a /casas-vitacura, que da error: conviene pausarlo."
+     "nota": "Vincular la cuenta 641-971-7352 al administrador de M&P (921-459-4162) o crear una nueva."
     },
     {
      "tarea": "Definir a qué WhatsApp van las páginas de Vitacura",
@@ -626,28 +626,28 @@
      "tarea": "Decidir fecha de migración",
      "quien": "Ale + Ofinet",
      "fecha": "22-12",
-     "estado": "pendiente",
-     "nota": "La propuesta del 15-12 no alcanza: Kharem (Ofinet) está fuera hasta el 21-12. Se fija con Ofinet a su vuelta."
+     "estado": "atrasado",
+     "nota": "Por fijar con Ofinet."
     },
     {
      "tarea": "Migración: cympropiedades.cl apunta a la web nueva",
      "quien": "Ofinet + M&P",
      "fecha": "22-12",
-     "estado": "pendiente",
-     "nota": "La fecha se acuerda con Ofinet desde el 22-12, cuando vuelve Kharem."
+     "estado": "atrasado",
+     "nota": "Depende de la fecha que se acuerde con Ofinet."
     },
     {
      "tarea": "Primer informe de mercado a prensa (Emol, DF, Ex-Ante)",
      "quien": "Ale",
      "fecha": "17-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Mandar a Emol, DF y Ex-Ante los datos de precios del sector oriente (la página «Datos del mercado oriente»). Si un medio publica citando a CyM, gana un enlace y una mención de autoridad, que es lo que hoy más le falta para que la IA la recomiende. Firma Ale como vocera."
     },
     {
      "tarea": "Medición del mes 1",
      "quien": "M&P",
      "fecha": "18-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Al cumplir el primer mes se vuelve a medir todo contra el punto de partida: búsquedas en el top 10 de Google, preguntas de IA donde aparece CyM, reseñas, páginas indexadas y contactos. Sirve para ver qué funcionó y ajustar el mes 2."
     }
    ]
@@ -743,7 +743,7 @@
      "tarea": "Confirmar los 2 enlaces en la bio de Instagram",
      "quien": "Ejecutivas",
      "fecha": "16-12",
-     "estado": "pendiente",
+     "estado": "atrasado",
      "nota": "Pedido el 2-12."
     }
    ]
@@ -861,15 +861,15 @@
  "resumen": [
   {
    "punto": "Sitio cympropiedadeschile.cl",
-   "avance": "864 páginas, 804 en Google (14-12), 799 propiedades al día, blog martes y viernes y páginas de compra por comuna",
-   "falta": "Indexar 60 fichas (tandas de 10 al día hasta el 22-12)",
+   "avance": "870 páginas, 867 en Google (28-12), 798 propiedades al día, blog martes y viernes y páginas de compra por comuna",
+   "falta": "3 páginas por entrar a Google",
    "depende": "M&P"
   },
   {
    "punto": "Web oficial cympropiedades.cl",
-   "avance": "Arreglos técnicos en línea (robots, sitemap, títulos, datos estructurados), diseño nuevo visible para todos y enlace al sitio de guías",
+   "avance": "Arreglos técnicos en línea (robots, sitemap, títulos, datos estructurados), diseño nuevo visible para todos y enlace al sitio de guías; ajustes del 21-12 verificados",
    "falta": "10 arreglos pedidos el 11-12, tiempos de respuesta y fecha de migración",
-   "depende": "Ofinet (Kharem vuelve el 21-12)"
+   "depende": "Ofinet"
   },
   {
    "punto": "Google Ads",
