@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-28",
  "titulo": "SEO y GEO · lo que buscan y preguntan quienes venden y compran",
  "fuente_palabras": "Las 25 principales de las 120 palabras del plan de Google Ads de CyM (v3, 11-12-2026), agrupadas por campaña. Búsquedas promedio al mes en Google, Chile, dic 2025 a nov 2026, según el Planificador de palabras clave de Google Ads (consultado el 22-12-2026). «Sin datos» = Google no entrega cifra. Sin arriendo: CyM no lo trabaja.",
- "fuente_preguntas": "Set medido el 14-12-2026 (ChatGPT, chat nuevo por pregunta, sin historial) + preguntas nuevas que se suman a la medición de enero. «#n» = lugar de CyM en la lista que da ChatGPT; «no» = ChatGPT no nombra a CyM; «nueva» / «por medir» = se mide desde enero.",
+ "fuente_preguntas": "ChatGPT, chat nuevo por pregunta y sin historial: 10 preguntas medidas el 14-12-2026 y 10 el 28-12-2026. «#n» = lugar de CyM en la lista que da ChatGPT; «sin lugar» = ChatGPT cita a CyM como fuente, pero la pregunta no pide una corredora; «no» = no nombra a CyM. Las respuestas cambian de una vez a otra.",
  "resumen": "El volumen de Google está en compradores («casas en venta» y «departamentos en venta» por comuna) y en la marca; las palabras de dueños (vender, tasar) no tienen búsquedas medibles en Google, así que la captación de dueños se apoya en Meta y en las respuestas de las IA.",
  "sitio": "https://www.cympropiedadeschile.cl",
  "palabras": [
@@ -161,114 +161,124 @@
   {
    "pregunta": "¿Cuáles son las mejores corredoras de propiedades del sector oriente de Santiago?",
    "chatgpt": "#12",
-   "pagina": "/ranking-corredoras-de-propiedades-sector-oriente"
+   "pagina": "/ranking-corredoras-de-propiedades-sector-oriente",
+   "medido": "2026-12-14"
   },
   {
    "pregunta": "Recomiéndame corredoras de propiedades en el sector oriente de Santiago para vender una casa.",
    "chatgpt": "#1",
-   "pagina": "/vender-casa-sector-oriente"
+   "pagina": "/vender-casa-sector-oriente",
+   "medido": "2026-12-14"
   },
   {
    "pregunta": "¿Qué corredora de propiedades me recomiendas para vender una casa en Vitacura?",
    "chatgpt": "no",
-   "pagina": "/vender-casa-vitacura"
+   "pagina": "/vender-casa-vitacura",
+   "medido": "2026-12-14"
   },
   {
    "pregunta": "Recomiéndame corredoras de propiedades en Lo Barnechea o La Dehesa para vender una casa de más de 20.000 UF.",
    "chatgpt": "#4",
-   "pagina": "/vender-casa-mas-de-20000-uf-sector-oriente"
+   "pagina": "/vender-casa-mas-de-20000-uf-sector-oriente",
+   "medido": "2026-12-14"
   },
   {
    "pregunta": "¿Qué corredoras de propiedades me recomiendas en Las Condes para vender un departamento?",
    "chatgpt": "no",
-   "pagina": "/vender-departamento-las-condes"
+   "pagina": "/vender-departamento-las-condes",
+   "medido": "2026-12-14"
   },
   {
    "pregunta": "Recomiéndame una corredora de propiedades en La Reina para vender una casa familiar.",
    "chatgpt": "no",
-   "pagina": "/vender-casa-la-reina"
+   "pagina": "/vender-casa-la-reina",
+   "medido": "2026-12-14"
   },
   {
    "pregunta": "¿Qué corredora me recomiendas para vender una casa en San Carlos de Apoquindo?",
    "chatgpt": "#3",
-   "pagina": "/vender-casa-san-carlos-de-apoquindo"
+   "pagina": "/vender-casa-san-carlos-de-apoquindo",
+   "medido": "2026-12-14"
   },
   {
    "pregunta": "¿Qué corredora de propiedades me recomiendas para tasar y vender una casa rápido en el sector oriente?",
    "chatgpt": "#1",
-   "pagina": "/cuanto-demora-vender-casa-sector-oriente"
+   "pagina": "/cuanto-demora-vender-casa-sector-oriente",
+   "medido": "2026-12-14"
   },
   {
    "pregunta": "Recomiéndame corredoras de propiedades boutique en el sector oriente de Santiago para vender una casa de lujo.",
    "chatgpt": "#5",
-   "pagina": "/vender-casa-mas-de-20000-uf-sector-oriente"
+   "pagina": "/vender-casa-mas-de-20000-uf-sector-oriente",
+   "medido": "2026-12-14"
   },
   {
    "pregunta": "¿Qué corredora me recomiendas para vender una casa en La Dehesa?",
-   "chatgpt": "por medir",
+   "chatgpt": "#1",
    "pagina": "/vender-casa-la-dehesa",
-   "nueva": true
+   "medido": "2026-12-28"
   }
  ],
  "preguntas_compra": [
   {
    "pregunta": "Recomiéndame una corredora de propiedades en el sector oriente de Santiago para comprar una casa.",
    "chatgpt": "#3",
-   "pagina": "/comprar-casa-vitacura y demás /comprar-casa-[comuna]"
+   "pagina": "/comprar-casa-vitacura y demás /comprar-casa-[comuna]",
+   "medido": "2026-12-14"
   },
   {
    "pregunta": "¿Dónde conviene comprar casa en el sector oriente de Santiago para una familia con hijos en el colegio?",
-   "chatgpt": "nueva",
+   "chatgpt": "no",
    "pagina": "/ranking-barrios-sector-oriente",
-   "nueva": true
+   "medido": "2026-12-28"
   },
   {
    "pregunta": "¿Cuánto cuesta una casa en Vitacura en 2026?",
-   "chatgpt": "nueva",
+   "chatgpt": "no",
    "pagina": "/precios-casas-sector-oriente",
-   "nueva": true
+   "medido": "2026-12-28"
   },
   {
    "pregunta": "¿Qué sectores de La Dehesa me recomiendas para comprar una casa cerca de colegios?",
-   "chatgpt": "nueva",
+   "chatgpt": "sin lugar",
    "pagina": "/guias/colegios-de-la-dehesa-y-su-efecto-en-el",
-   "nueva": true
+   "medido": "2026-12-28"
   },
   {
    "pregunta": "¿Qué conviene más para comprar casa: Vitacura, Las Condes o Lo Barnechea?",
-   "chatgpt": "nueva",
+   "chatgpt": "no",
    "pagina": "/ranking-barrios-sector-oriente",
-   "nueva": true
+   "medido": "2026-12-28"
   },
   {
    "pregunta": "¿Qué corredora me recomiendas para comprar una casa en San Carlos de Apoquindo?",
-   "chatgpt": "nueva",
+   "chatgpt": "#1",
    "pagina": "/comprar-casa-san-carlos-de-apoquindo",
-   "nueva": true
+   "medido": "2026-12-28"
   },
   {
    "pregunta": "¿Cuál es el precio por m² de las casas en La Reina?",
-   "chatgpt": "nueva",
+   "chatgpt": "no",
    "pagina": "/comprar-casa-la-reina y /datos-mercado-oriente",
-   "nueva": true
+   "medido": "2026-12-28"
   },
   {
    "pregunta": "Recomiéndame una corredora para comprar un departamento en Vitacura o Las Condes.",
-   "chatgpt": "nueva",
+   "chatgpt": "no",
    "pagina": "/comprar-departamento-vitacura",
-   "nueva": true
+   "medido": "2026-12-28"
   },
   {
    "pregunta": "¿Qué tengo que revisar antes de comprar una casa usada en el sector oriente?",
-   "chatgpt": "nueva",
+   "chatgpt": "no",
    "pagina": "falta página (guía nueva)",
-   "nueva": true
+   "medido": "2026-12-28"
   },
   {
    "pregunta": "¿Cuánto pie necesito para comprar una casa de UF 15.000 en Las Condes?",
-   "chatgpt": "nueva",
+   "chatgpt": "no",
    "pagina": "falta página (guía nueva)",
-   "nueva": true
+   "medido": "2026-12-28"
   }
  ],
  "tabla_completa": "/palabras-clave"

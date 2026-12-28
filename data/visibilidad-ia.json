@@ -178,5 +178,85 @@
    "gemini": 2,
    "claude": 2
   }
+ },
+ "complemento": {
+  "fecha": "2026-12-28",
+  "filas": [
+   {
+    "q": "¿Qué corredora me recomiendas para vender una casa en La Dehesa?",
+    "tipo": "captación",
+    "chatgpt": "#1",
+    "gemini": "#8",
+    "claude": "no"
+   },
+   {
+    "q": "¿Dónde conviene comprar casa en el sector oriente de Santiago para una familia con hijos en el colegio?",
+    "tipo": "venta",
+    "chatgpt": "no",
+    "gemini": "sin lugar",
+    "claude": "no"
+   },
+   {
+    "q": "¿Cuánto cuesta una casa en Vitacura en 2026?",
+    "tipo": "venta",
+    "chatgpt": "no",
+    "gemini": "no",
+    "claude": "no"
+   },
+   {
+    "q": "¿Qué sectores de La Dehesa me recomiendas para comprar una casa cerca de colegios?",
+    "tipo": "venta",
+    "chatgpt": "sin lugar",
+    "gemini": "sin lugar",
+    "claude": "no"
+   },
+   {
+    "q": "¿Qué conviene más para comprar casa: Vitacura, Las Condes o Lo Barnechea?",
+    "tipo": "venta",
+    "chatgpt": "no",
+    "gemini": "sin lugar",
+    "claude": "no"
+   },
+   {
+    "q": "¿Qué corredora me recomiendas para comprar una casa en San Carlos de Apoquindo?",
+    "tipo": "venta",
+    "chatgpt": "#1",
+    "gemini": "#7",
+    "claude": "#4"
+   },
+   {
+    "q": "¿Cuál es el precio por m² de las casas en La Reina?",
+    "tipo": "venta",
+    "chatgpt": "no",
+    "gemini": "no",
+    "claude": "no"
+   },
+   {
+    "q": "Recomiéndame una corredora para comprar un departamento en Vitacura o Las Condes.",
+    "tipo": "venta",
+    "chatgpt": "no",
+    "gemini": "no",
+    "claude": "no"
+   },
+   {
+    "q": "¿Qué tengo que revisar antes de comprar una casa usada en el sector oriente?",
+    "tipo": "venta",
+    "chatgpt": "no",
+    "gemini": "no",
+    "claude": "no"
+   },
+   {
+    "q": "¿Cuánto pie necesito para comprar una casa de UF 15.000 en Las Condes?",
+    "tipo": "venta",
+    "chatgpt": "no",
+    "gemini": "no",
+    "claude": "no"
+   }
+  ],
+  "totales": {
+   "chatgpt": 2,
+   "gemini": 2,
+   "claude": 1
+  }
  }
 }
