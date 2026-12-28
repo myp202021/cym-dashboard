@@ -29,7 +29,7 @@
   },
   {
    "metrica": "Preguntas a ChatGPT y Gemini donde recomiendan a CyM (Reporte SEO y GEO)",
-   "hoy": "9 de 20 (ChatGPT 7 de 10 · Gemini 2 de 10) · Claude 2 de 10 · preguntas del sector oriente (9 de venta y 1 de compra), desde el 14-12; en las 7 que se repiten del 2-12: ChatGPT 4 (antes 5), Gemini 0 (antes 1), Claude 2 (antes 3)",
+   "hoy": "9 de 20 (ChatGPT 7 de 10 · Gemini 2 de 10) · Claude 2 de 10 · preguntas del sector oriente (9 de captación y 1 de venta), desde el 14-12; en las 7 que se repiten del 2-12: ChatGPT 4 (antes 5), Gemini 0 (antes 1), Claude 2 (antes 3)",
    "meta": "7 de 20 (superada)",
    "fecha": "14-12"
   },
@@ -47,7 +47,7 @@
   },
   {
    "metrica": "Propiedades en el sitio nuevo",
-   "hoy": "798 al 28-12 (804 al 2-12)",
+   "hoy": "804 al 2-12 (798 al 28-12)",
    "meta": "Todas las publicadas",
    "fecha": "28-12"
   },
@@ -445,7 +445,7 @@
      "nota": "ChatGPT 5 de 10, Gemini 1 de 10, Claude 3 de 10."
     },
     {
-     "tarea": "Nueva medición de IA del 14-12 con preguntas del sector oriente (9 de venta y 1 de compra)",
+     "tarea": "Nueva medición de IA del 14-12 con preguntas del sector oriente (9 de captación y 1 de venta)",
      "quien": "M&P",
      "fecha": "14-12",
      "estado": "terminado",

@@ -270,12 +270,12 @@ td.rev{background:#fff7d6}
   <div id="v-seogeo" class="oculto">
     <div class="periodo" id="sg-top">Cargando…</div>
     <section><h2>25 palabras clave, por intención</h2><div class="sub" id="sg-kw-sub"></div><a class="sg-link" href="/palabras-clave">Ver las 120 palabras clave del plan, con búsquedas, competencia y costo por clic →</a><div class="chips" id="sg-kw-res" style="margin:10px 0"></div><div class="tw" id="sg-kw"></div><p class="sg-nota" id="sg-resumen"></p></section>
-    <section><h2>10 preguntas de venta</h2><div class="sub">Lugar de CyM en ChatGPT (14-12-2026) y página del sitio que la responde</div><div class="tw" id="sg-venta"></div></section>
-    <section><h2>10 preguntas de compra</h2><div class="sub">Lugar de CyM en ChatGPT (14-12-2026) o pregunta nueva, y página del sitio que la responde</div><div class="tw" id="sg-compra"></div><p class="sg-nota" id="sg-fuente-p"></p></section>
+    <section><h2>10 preguntas de captación</h2><div class="sub">Dueños del sector oriente que quieren vender. Lugar de CyM en ChatGPT (14-12-2026) y página del sitio que la responde</div><div class="tw" id="sg-venta"></div></section>
+    <section><h2>10 preguntas de venta</h2><div class="sub">Personas que buscan comprar en el sector oriente. Lugar de CyM en ChatGPT (14-12-2026) o pregunta nueva, y página del sitio que la responde</div><div class="tw" id="sg-compra"></div><p class="sg-nota" id="sg-fuente-p"></p></section>
   </div>
   <div id="v-ia" class="oculto">
     <div class="periodo" id="ia-top">Cargando…</div>
-    <section><h2>¿Recomiendan a CyM ChatGPT, Gemini y Claude?</h2><div class="sub">10 preguntas sobre el sector oriente de Santiago (9 de venta y 1 de compra), hechas en cada IA. Lugar en que aparece CyM en la lista que da la IA.</div><div class="tw" id="ia-totales"></div></section>
+    <section><h2>¿Recomiendan a CyM ChatGPT, Gemini y Claude?</h2><div class="sub">10 preguntas sobre el sector oriente de Santiago (9 de captación y 1 de venta), hechas en cada IA. Lugar en que aparece CyM en la lista que da la IA.</div><div class="tw" id="ia-totales"></div></section>
     <section><h2>Pregunta por pregunta</h2><div class="sub">Medición del 2-12 → medición más reciente. «—» = pregunta nueva, sin medición anterior. «no» = CyM no aparece. «sin lugar» = la IA nombra a CyM pero no la pone en su lista (no suma).</div><div class="tw" id="ia-filas"></div></section>
   </div>
   <div id="v-sitio" class="oculto">
@@ -923,7 +923,7 @@ document.getElementById('plan-dec').innerHTML=d.decisiones.map(x=>'<li>'+e(x)+'<
 window.seoGeo=async function(){if(window.__sgOk)return;const $=id=>document.getElementById(id),e=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let d;try{d=await fetch('/data/seo-geo.json?v='+Date.now()).then(r=>r.json())}catch(x){$('sg-top').textContent='No se pudo cargar SEO y GEO';return}window.__sgOk=1;
 const fecha=f=>f.split('-').reverse().join('-');
-$('sg-top').innerHTML='<b>'+e(d.titulo)+'</b> · propuesta del '+e(fecha(d.actualizado))+' · '+d.palabras.length+' palabras clave · '+d.preguntas_venta.length+' preguntas de venta · '+d.preguntas_compra.length+' de compra';
+$('sg-top').innerHTML='<b>'+e(d.titulo)+'</b> · propuesta del '+e(fecha(d.actualizado))+' · '+d.palabras.length+' palabras clave · '+d.preguntas_venta.length+' preguntas de captación · '+d.preguntas_compra.length+' de venta';
 const nb=b=>+String(b).replace(/\./g,'')||0;const cls=b=>nb(b)>=1000?'sg-r4':nb(b)>=100?'sg-r3':nb(b)>=10?'sg-r2':'';
 const grupos=[];d.palabras.forEach(k=>{let g=grupos.find(x=>x.n===k.intencion);if(!g)grupos.push(g={n:k.intencion,k:[]});g.k.push(k)});
 $('sg-kw-sub').textContent=d.fuente_palabras;
