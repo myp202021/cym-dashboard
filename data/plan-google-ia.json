@@ -29,15 +29,15 @@
   },
   {
    "metrica": "Preguntas a ChatGPT y Gemini donde recomiendan a CyM (Reporte SEO y GEO)",
-   "hoy": "9 de 20 (ChatGPT 7 de 10 · Gemini 2 de 10) · Claude 2 de 10 · preguntas del sector oriente, solo venta, desde el 14-12; en las 7 que se repiten del 2-12: ChatGPT 4 (antes 5), Gemini 0 (antes 1), Claude 2 (antes 3)",
-   "meta": "7 de 20",
+   "hoy": "9 de 20 (ChatGPT 7 de 10 · Gemini 2 de 10) · Claude 2 de 10 · preguntas del sector oriente (9 de venta y 1 de compra), desde el 14-12; en las 7 que se repiten del 2-12: ChatGPT 4 (antes 5), Gemini 0 (antes 1), Claude 2 (antes 3)",
+   "meta": "7 de 20 (superada)",
    "fecha": "14-12"
   },
   {
    "metrica": "Páginas de cympropiedadeschile.cl en Google (sitemap)",
    "hoy": "867 de 870 indexadas (28-12) · 863 en el sitemap al 2-12",
    "meta": "Todas indexadas",
-   "fecha": "7-12"
+   "fecha": "28-12"
   },
   {
    "metrica": "Reseñas en Google",
@@ -47,9 +47,9 @@
   },
   {
    "metrica": "Propiedades en el sitio nuevo",
-   "hoy": "804 al 2-12 (799 al 13-12)",
+   "hoy": "798 al 28-12 (804 al 2-12)",
    "meta": "Todas las publicadas",
-   "fecha": "13-12"
+   "fecha": "28-12"
   },
   {
    "metrica": "Seguidores en LinkedIn",
@@ -445,7 +445,7 @@
      "nota": "ChatGPT 5 de 10, Gemini 1 de 10, Claude 3 de 10."
     },
     {
-     "tarea": "Nueva medición de IA del 14-12 con preguntas del sector oriente (solo venta)",
+     "tarea": "Nueva medición de IA del 14-12 con preguntas del sector oriente (9 de venta y 1 de compra)",
      "quien": "M&P",
      "fecha": "14-12",
      "estado": "terminado",
@@ -899,7 +899,7 @@
  "palabras_clave_google": {
   "titulo": "Palabras clave de Google · plan Google Ads cruzado con el Planificador",
   "fuente": "CyM_Keywords_Cruce_Planificador.xlsx (enviado por Camila el 22-12-2026): plan de Google Ads de CyM cruzado con el Planificador de palabras clave de Google, Chile, 1-sep a 30-nov-2026",
-  "nota_tramos": "El Planificador, sin pauta activa, entrega tramos y no cifras exactas: 10–100, 100–1.000 y 1.000–10.000 búsquedas al mes. Por eso no se suman: se muestran por tramo.",
+  "nota_tramos": "Esta tabla usa los tramos que muestra el Planificador (10–100, 100–1.000 y 1.000–10.000 búsquedas al mes), de septiembre a noviembre de 2026. El promedio mensual de los últimos 12 meses por palabra está en /palabras-clave.",
   "nota_sin_data": "«Sin data» = menos de 10 búsquedas al mes en Google. No significa que nadie busque: es muy baja frecuencia, y estas palabras se mantienen porque se activan junto a las de más volumen.",
   "hallazgo": "Las campañas de captación (vender o tasar casa o departamento en cada comuna) tienen muy poco volumen en Google: ninguna de sus 63 palabras tiene data. La captación de dueños se apoya en Meta; en Google pesan los compradores y la marca.",
   "totales": {

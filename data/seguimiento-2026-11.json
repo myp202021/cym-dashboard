@@ -4995,9 +4995,9 @@
    {
     "comuna": "Las Condes",
     "total": 154,
-    "con_contacto": 85,
-    "sin_contacto": 69,
-    "pct_contacto": 55,
+    "con_contacto": 82,
+    "sin_contacto": 72,
+    "pct_contacto": 53,
     "casas": 149,
     "deptos": 1,
     "otros": 4,
@@ -5067,9 +5067,9 @@
    {
     "comuna": "Departamentos",
     "total": 23,
-    "con_contacto": 15,
-    "sin_contacto": 8,
-    "pct_contacto": 65,
+    "con_contacto": 14,
+    "sin_contacto": 9,
+    "pct_contacto": 61,
     "casas": 0,
     "deptos": 23,
     "otros": 0,
@@ -5148,29 +5148,29 @@
    {
     "tipo": "Casa",
     "total": 245,
-    "con_contacto": 131,
-    "sin_contacto": 114,
+    "con_contacto": 129,
+    "sin_contacto": 116,
     "pct_contacto": 53
    },
    {
     "tipo": "Depto",
     "total": 24,
-    "con_contacto": 15,
-    "sin_contacto": 9,
-    "pct_contacto": 62
+    "con_contacto": 14,
+    "sin_contacto": 10,
+    "pct_contacto": 58
    },
    {
     "tipo": "Sin dato",
     "total": 34,
-    "con_contacto": 19,
-    "sin_contacto": 15,
-    "pct_contacto": 56
+    "con_contacto": 18,
+    "sin_contacto": 16,
+    "pct_contacto": 53
    }
   ],
   "total": 303,
-  "con_contacto": 165,
-  "sin_contacto": 138,
-  "pct_contacto": 54,
+  "con_contacto": 161,
+  "sin_contacto": 142,
+  "pct_contacto": 53,
   "top_codigos": [
    {
     "codigo": "6160",

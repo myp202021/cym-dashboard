@@ -243,6 +243,9 @@ def organico_xlsx():
     top = Counter()
     for d in det.values(): top.update(d['codigos'])
     if dif: print('  ⚠ orgánico, diferencias resumen vs detalle:', '; '.join(dif))
+    # 28-12-2026: «con contacto» exige un número; un guion o vacío cuenta como sin teléfono
+    for f in privado:
+        if f['estado'] == 'Con contacto' and len(re.sub(r'\D', '', f['celular'] or '')) < 8: f['estado'] = 'Sin contacto'; f['recontactada'] = ''; f['busca_arriendo'] = False
     for f in privado:
         f['lista_comuna'] = f['comuna']; f['tipo'], f['comuna'] = resolver(f['codigo'], f['comuna'])
         # «busca arriendo» no es lead de venta: va como «Otros (arriendo)», no como casa ni depto (el panel lo cuenta en «otros»)
@@ -259,6 +262,7 @@ def organico_xlsx():
                     pct_contacto=round(100 * v['con'] / (v['con'] + v['sin'])), casas=v['casas'], deptos=v['deptos'], otros=v['otros'],
                     top_codigos=[dict(codigo=c, n=n) for c, n in v['codigos'].most_common(3)]) for k, v in g.items()]
         res.sort(key=lambda x: (x['comuna'] == 'Sin dato', -x['total']))
+    con = sum(f['estado'] == 'Con contacto' for f in privado) if len(privado) == total else con
     pt = defaultdict(lambda: dict(con=0, sin=0))
     for f in privado: pt[f['tipo']]['con' if f['estado'] == 'Con contacto' else 'sin'] += 1
     por_tipo = sorted([dict(tipo=k, total=v['con'] + v['sin'], con_contacto=v['con'], sin_contacto=v['sin'],
@@ -496,7 +500,7 @@ def main():
                 N_ = int(max(fc_)[8:10]); fp_ = json.load(open(dp_, encoding='utf-8'))['filas']
                 s_ = [f for f in fp_ if (f.get('fecha') or '')[:7] == pm_ and int(f['fecha'][8:10]) <= N_]
                 if len(s_) and all(f.get('fecha') for f in fp_):
-                    o_['mes_anterior_mismos_dias'] = dict(dias=N_, total=len(s_), con_contacto=sum(f['estado'] == 'Con contacto' for f in s_),
+                    o_['mes_anterior_mismos_dias'] = dict(dias=N_, total=len(s_), con_contacto=sum(f['estado'] == 'Con contacto' and len(re.sub(r'\D', '', f.get('celular') or '')) >= 8 for f in s_),
                                                           fuente=f'lista orgánica de {MESES[(m_ - 2) % 12]}, contactos con fecha 1 al {N_}-{(m_ - 2) % 12 + 1}')
     except Exception as e: print('  aviso: no se pudo calcular orgánico mismos días:', e)
     # 15-12-2026: conservar la comparación orgánica con los mismos días del mes anterior (cuadre con la PPT)

@@ -3591,9 +3591,9 @@
    {
     "comuna": "La Dehesa",
     "total": 39,
-    "con_contacto": 26,
-    "sin_contacto": 13,
-    "pct_contacto": 67,
+    "con_contacto": 25,
+    "sin_contacto": 14,
+    "pct_contacto": 64,
     "casas": 35,
     "deptos": 2,
     "otros": 2,
@@ -3712,9 +3712,9 @@
    {
     "tipo": "Casa",
     "total": 159,
-    "con_contacto": 84,
-    "sin_contacto": 75,
-    "pct_contacto": 53
+    "con_contacto": 83,
+    "sin_contacto": 76,
+    "pct_contacto": 52
    },
    {
     "tipo": "Depto",
@@ -3739,8 +3739,8 @@
    }
   ],
   "total": 201,
-  "con_contacto": 109,
-  "sin_contacto": 92,
+  "con_contacto": 108,
+  "sin_contacto": 93,
   "pct_contacto": 54,
   "top_codigos": [
    {
@@ -3788,7 +3788,7 @@
   "mes_anterior_mismos_dias": {
    "dias": 27,
    "total": 283,
-   "con_contacto": 152,
+   "con_contacto": 148,
    "fuente": "lista orgánica de noviembre, contactos con fecha 1 al 27-11"
   }
  }
