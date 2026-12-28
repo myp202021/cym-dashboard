@@ -13,7 +13,8 @@ const N={'Casa':'casas','Depto':'departamentos','Otros (arriendo)':'de arriendo'
 const FN=J('scripts/seguimiento/raw/organico-detalle-2026-11.json').filas.filter(x=>x.fecha<='2026-11-27');must(FN.length===O.mes_anterior_mismos_dias.total,'detalle noviembre')
 const dos=L=>{const c={};for(const x of L)if(x.codigo)c[x.codigo]=(c[x.codigo]||0)+1;const t=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,2);return {t,n:t[0][1]+t[1][1],resto:L.length-t[0][1]-t[1][1]}}
 const dn=dos(FN),dd=dos(F);must(dn.t[0][0]==='6160'&&dn.t[1][0]==='6045','virales de noviembre')
-module.exports={dn,dd,upLeads:pct(D.kpi.leads,M.kpi.leads),upGasto:pct(D.kpi.gasto,M.kpi.gasto),sem:ent('2026-12-21','2026-12-27'),semAnt:ent('2026-12-14','2026-12-20'),top,
+const ej=J('ppt-semanal/28dic2026/ejecutivos.json');must(ej.total===D.directores_por_comuna.find(c=>c.comuna==='La Dehesa').leads,'postulantes La Dehesa')
+module.exports={ej,dn,dd,upLeads:pct(D.kpi.leads,M.kpi.leads),upGasto:pct(D.kpi.gasto,M.kpi.gasto),sem:ent('2026-12-21','2026-12-27'),semAnt:ent('2026-12-14','2026-12-20'),top,
 tipos:tp.slice(0,-1).join(', ')+' y '+tp.at(-1),hechas:plan.filter(t=>t.estado==='terminado').length,cym:new Set(cym.map(t=>/directoriocorredores/.test(t.tarea||t.nombre||'')?'directoriocorredores':(t.tarea||t.nombre))).size,
 idx:idx.indexadas,sitemap:idx.sitemap,props:idx.propiedades,gsc:{clicNov:15,imprNov:793,clicDic:56,imprDic:3681},
 v:p=>{const x=seo.find(s=>s.palabra===p);must(x,'palabra '+p);return x.busquedas}}
